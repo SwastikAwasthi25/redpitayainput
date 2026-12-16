@@ -2,7 +2,17 @@
        
 Handoff checkpoint: 16 December 2026. This index tracks the existing engineering evidence for the standalone four-input ADC validation, not the ADC–VDIF recorder. The project owner reports supervisor permission for public release of the requested evidence. The index does not establish scientific signoff.
 
-**Transfer status:** the original ADC captures and review JSON/CSV files reside on the acquisition workstation and have not yet been uploaded. The reported review fingerprints below are for matching original files, not newly measured or independently downloaded files. The intended evidence destination is `evidence/characterization_20261213/` on the default branch. Do not treat the inventory as proof that the files are already available.
+**Transfer status: published to `main` on 16 December 2026.** The acquisition workstation completed collection and pushed the original evidence in [commit f3a6560](https://github.com/SwastikAwasthi25/redpitayainput/commit/f3a656036e2af3ad08a82be353b48f03bc17006c). The [evidence bundle](../evidence/characterization_20261213/) contains 785 committed files, including 400 primary capture CSVs, historical comparison captures, mapping and checkerboard evidence, 18 companion scripts, review reports and the spectrum archive. The transfer manifest contains 784 entries (excluding itself). Collection checks passed on the acquisition workstation; the published manifest's five requested review hashes and spectrum archive hash match the recorded identities. This is not a fresh independent reanalysis of every published capture.
+
+### Recipient verification
+
+Clone or update the repository (use a clean checkout if local changes exist), then run from the repository root:
+
+```bash
+python scripts/verify_handoff_manifest.py evidence/characterization_20261213
+```
+
+Expected: `HANDOFF_LISTED_FILES_HASH_MATCH=784`. See [collection status](../evidence/characterization_20261213/collection_status.json), [transfer manifest](../evidence/characterization_20261213/SHA256SUMS.csv), [original review and capture directories](../evidence/characterization_20261213/pipeline/), [companion scripts](../evidence/characterization_20261213/companion/scripts/) and [spectrum archive directory](../evidence/characterization_20261213/companion/spectrum/). Original scripts may require path adaptation; review before execution. Do not run acquisition/programming scripts merely to inspect evidence. The transferred bundle is preserved unchanged.
 
 ## Primary capture inventory
 
