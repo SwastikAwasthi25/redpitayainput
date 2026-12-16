@@ -1,0 +1,725 @@
+{
+    "classification":  "CURRENT_SINGLE_INPUT_LEAKAGE_PILOT",
+    "leakage":  [
+                    {
+                        "victim_channel":  0,
+                        "observed_mean_tone_ratio_db":  -57.740444722575347,
+                        "observed_max_over_min_ratio_db":  -56.210392656064236
+                    },
+                    {
+                        "victim_channel":  2,
+                        "observed_mean_tone_ratio_db":  -59.532852087984494,
+                        "observed_max_over_min_ratio_db":  -58.187731016638708
+                    },
+                    {
+                        "victim_channel":  3,
+                        "observed_mean_tone_ratio_db":  -76.365016206423988,
+                        "observed_max_over_min_ratio_db":  -70.30697278787143
+                    }
+                ],
+    "limitations":  [
+                        "Fixed bin 33 projection, nominal sample rate, source and termination uncalibrated.",
+                        "Observed victim tone includes noise and fixture coupling; not a calibrated ADC-only crosstalk value.",
+                        "ILA captures sequential, no cross-domain phase alignment."
+                    ],
+    "setup":  {
+                  "physical_input":  "IN2",
+                  "direct_connection_no_splitter_operator_confirmed":  true,
+                  "other_three_50ohm_operator_confirmed":  true,
+                  "safe_input_range_operator_confirmed":  true,
+                  "generator_settings_operator_confirmed":  true,
+                  "generator_set_dbm":  -16,
+                  "generator_set_offset_v":  0,
+                  "generator_set_frequency_hz":  1007080,
+                  "scope_connected":  false,
+                  "measured_vpp":  null,
+                  "measured_offset_v":  null,
+                  "measured_frequency_hz":  null,
+                  "nominal_sample_rate_hz":  125000000,
+                  "tone_bin":  33,
+                  "operator_note":  "Current post-restoration session, IN2 directly driven, IN1 IN3 IN4 terminated, no scope",
+                  "utc":  "2026-12-13T07:58:43.4560397Z",
+                  "release":  "corrected_202",
+                  "hardware_setup_independently_verified":  false,
+                  "classification":  "CURRENT_SINGLE_INPUT_LEAKAGE_PILOT"
+              },
+    "capture_results":  [
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  1,
+                                "file":  "map_ila1_01.csv",
+                                "sha256":  "C1412C9B548EFBC14987FE33682A97CC9E95223342AAB6F8BC51F91D67ADDAD2",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  60077,
+                                "last_counter":  64172,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  0.79946519679504091,
+                                                     "mean_codes":  48.22509765625,
+                                                     "population_std_codes":  4.82684701838589,
+                                                     "min":  31,
+                                                     "max":  64,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  743.06922113855694,
+                                                     "mean_codes":  12.750244140625,
+                                                     "population_std_codes":  525.45373238551656,
+                                                     "min":  -739,
+                                                     "max":  766,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  1,
+                                "file":  "map_ila2_01.csv",
+                                "sha256":  "C64E4F899846DC1F6C769A397594A7202FE32E6D68FA1A1795F88593FDB59BE2",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  8180,
+                                "last_counter":  12275,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.74094798356981417,
+                                                     "mean_codes":  43.664794921875,
+                                                     "population_std_codes":  4.9764769769862509,
+                                                     "min":  23,
+                                                     "max":  60,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.12924089225921018,
+                                                     "mean_codes":  49.283447265625,
+                                                     "population_std_codes":  4.6902574630274518,
+                                                     "min":  32,
+                                                     "max":  64,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  2,
+                                "file":  "map_ila1_02.csv",
+                                "sha256":  "731942A9BC78507FA4888D9D37FF10F4F86F340F6A1CEB46DBFE7CC5FC573680",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  24000,
+                                "last_counter":  28095,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  0.93957310465208277,
+                                                     "mean_codes":  48.78759765625,
+                                                     "population_std_codes":  4.8438812976392711,
+                                                     "min":  31,
+                                                     "max":  65,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  742.81255359120746,
+                                                     "mean_codes":  13.657958984375,
+                                                     "population_std_codes":  525.2735717191714,
+                                                     "min":  -739,
+                                                     "max":  765,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  2,
+                                "file":  "map_ila2_02.csv",
+                                "sha256":  "12E17D2B2F5CD2A325B9BA95ED233DFBB6641A0421732615679C4C3DB042C62D",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  54290,
+                                "last_counter":  58385,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.81727266083627292,
+                                                     "mean_codes":  44.426025390625,
+                                                     "population_std_codes":  4.9930514631253118,
+                                                     "min":  23,
+                                                     "max":  62,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.13605635120179166,
+                                                     "mean_codes":  48.239501953125,
+                                                     "population_std_codes":  4.812501232345225,
+                                                     "min":  31,
+                                                     "max":  65,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  3,
+                                "file":  "map_ila1_03.csv",
+                                "sha256":  "B90FDEEFAD7437F8E27A95292AE8688EB1AA7F5D2B3AFDA73A637E8271DF534A",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  21697,
+                                "last_counter":  25792,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  1.0102353314383974,
+                                                     "mean_codes":  48.505126953125,
+                                                     "population_std_codes":  4.7759849568546233,
+                                                     "min":  30,
+                                                     "max":  68,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  742.964438628186,
+                                                     "mean_codes":  13.245361328125,
+                                                     "population_std_codes":  525.37969677571937,
+                                                     "min":  -739,
+                                                     "max":  767,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  3,
+                                "file":  "map_ila2_03.csv",
+                                "sha256":  "12EE166D59994C84B7810D69AC8049E3DD2841D46D3D037402AC7E4B96414CC8",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  28040,
+                                "last_counter":  32135,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.87808262479599763,
+                                                     "mean_codes":  45.540283203125,
+                                                     "population_std_codes":  4.9964184748723754,
+                                                     "min":  27,
+                                                     "max":  65,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.040321601264010236,
+                                                     "mean_codes":  49.568603515625,
+                                                     "population_std_codes":  4.6939726772898762,
+                                                     "min":  32,
+                                                     "max":  67,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  4,
+                                "file":  "map_ila1_04.csv",
+                                "sha256":  "6FCD4D9AD385AC4E21C9884650B75E1FCB9D39E2FB5D77EE837AF1A19EF611CA",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  14868,
+                                "last_counter":  18963,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  1.018372509333769,
+                                                     "mean_codes":  48.83544921875,
+                                                     "population_std_codes":  4.7691097088859271,
+                                                     "min":  35,
+                                                     "max":  67,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  743.15017375000491,
+                                                     "mean_codes":  13.6630859375,
+                                                     "population_std_codes":  525.51188657748457,
+                                                     "min":  -741,
+                                                     "max":  767,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  4,
+                                "file":  "map_ila2_04.csv",
+                                "sha256":  "B5C665A774E6EF153BE9F1B2896E7A1B06E580E040BA4FD638FB66F0832260F9",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  36907,
+                                "last_counter":  41002,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.84290299115453193,
+                                                     "mean_codes":  45.417236328125,
+                                                     "population_std_codes":  5.0541487617469043,
+                                                     "min":  26,
+                                                     "max":  65,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.2267239219705002,
+                                                     "mean_codes":  49.516357421875,
+                                                     "population_std_codes":  4.8346412351124464,
+                                                     "min":  32,
+                                                     "max":  67,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  5,
+                                "file":  "map_ila1_05.csv",
+                                "sha256":  "753E5CCF44165EFE3B1C0080EC8AF49EDF9195F3DB630D9FDBF13A9268854785",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  48319,
+                                "last_counter":  52414,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  1.024460012476238,
+                                                     "mean_codes":  48.0029296875,
+                                                     "population_std_codes":  4.7864546030366935,
+                                                     "min":  30,
+                                                     "max":  71,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  742.78372226700492,
+                                                     "mean_codes":  13.5830078125,
+                                                     "population_std_codes":  525.25231097065682,
+                                                     "min":  -743,
+                                                     "max":  767,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  5,
+                                "file":  "map_ila2_05.csv",
+                                "sha256":  "E15834E87E41D675D54F2C35FDC75916C22BE406F9DB3FBC0A296A085B848D27",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  63798,
+                                "last_counter":  2357,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.91508078095473977,
+                                                     "mean_codes":  44.49755859375,
+                                                     "population_std_codes":  4.9687494002047963,
+                                                     "min":  27,
+                                                     "max":  61,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.1227428425101998,
+                                                     "mean_codes":  49.381103515625,
+                                                     "population_std_codes":  4.8303771398828959,
+                                                     "min":  29,
+                                                     "max":  66,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  6,
+                                "file":  "map_ila1_06.csv",
+                                "sha256":  "4E55BE9247DDC19DC1B6F16787252FEDA05F8D8CF6143C088B6D883359B9A84B",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  61763,
+                                "last_counter":  322,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  1.0384843490241478,
+                                                     "mean_codes":  49.14453125,
+                                                     "population_std_codes":  4.9541461265059024,
+                                                     "min":  34,
+                                                     "max":  67,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  742.755685738231,
+                                                     "mean_codes":  12.887939453125,
+                                                     "population_std_codes":  525.2354372489,
+                                                     "min":  -741,
+                                                     "max":  769,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  6,
+                                "file":  "map_ila2_06.csv",
+                                "sha256":  "4FE89D17964044B272FF88D2AC7F3AE3E3070EC6BA52888AE1D278EB93719848",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  24313,
+                                "last_counter":  28408,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.807566220960765,
+                                                     "mean_codes":  43.83251953125,
+                                                     "population_std_codes":  4.9516980495419229,
+                                                     "min":  24,
+                                                     "max":  62,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.07941680657617714,
+                                                     "mean_codes":  48.83837890625,
+                                                     "population_std_codes":  4.7555735915402524,
+                                                     "min":  31,
+                                                     "max":  65,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  7,
+                                "file":  "map_ila1_07.csv",
+                                "sha256":  "64C244BB8118E78A422E92075D4E11B70DD63240EFD41044A6E09E446898AA20",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  39471,
+                                "last_counter":  43566,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  0.97508099286101946,
+                                                     "mean_codes":  48.364501953125,
+                                                     "population_std_codes":  4.8178946677250076,
+                                                     "min":  31,
+                                                     "max":  65,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  743.22117162081111,
+                                                     "mean_codes":  13.448974609375,
+                                                     "population_std_codes":  525.56238557080758,
+                                                     "min":  -740,
+                                                     "max":  767,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  7,
+                                "file":  "map_ila2_07.csv",
+                                "sha256":  "E5E82508F6B46C1306275B72296B2A64DD3699157609CA4FCD685A5426CF06FF",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  27394,
+                                "last_counter":  31489,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.71438796358122114,
+                                                     "mean_codes":  44.827392578125,
+                                                     "population_std_codes":  4.9109990588513321,
+                                                     "min":  28,
+                                                     "max":  63,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.14371073943452822,
+                                                     "mean_codes":  49.26171875,
+                                                     "population_std_codes":  4.6619469526849446,
+                                                     "min":  32,
+                                                     "max":  66,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  8,
+                                "file":  "map_ila1_08.csv",
+                                "sha256":  "901AE9C054D73EE662CA80BB82F6411A3E945169E2C523E23EF131CE1A185FC5",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  62945,
+                                "last_counter":  1504,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  1.1490167299863487,
+                                                     "mean_codes":  48.6162109375,
+                                                     "population_std_codes":  4.8933120512088095,
+                                                     "min":  31,
+                                                     "max":  66,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  742.91489274091771,
+                                                     "mean_codes":  13.44287109375,
+                                                     "population_std_codes":  525.34475116453939,
+                                                     "min":  -739,
+                                                     "max":  766,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  8,
+                                "file":  "map_ila2_08.csv",
+                                "sha256":  "24EE10E813DEA1FE62DC51C8B46A0B4145B09B89579FA6BE28108457A5EC2C76",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  37743,
+                                "last_counter":  41838,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.69027981163470031,
+                                                     "mean_codes":  44.597900390625,
+                                                     "population_std_codes":  5.01079747093868,
+                                                     "min":  25,
+                                                     "max":  62,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.034433131044034983,
+                                                     "mean_codes":  49.243896484375,
+                                                     "population_std_codes":  4.6556036519751673,
+                                                     "min":  35,
+                                                     "max":  67,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  9,
+                                "file":  "map_ila1_09.csv",
+                                "sha256":  "7A6F6AA7131A6D771D24DDE8A5314353AFC199FD878308BE131EC1B1CEC141A4",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  28675,
+                                "last_counter":  32770,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  0.83766881201162646,
+                                                     "mean_codes":  48.92626953125,
+                                                     "population_std_codes":  4.7197777595166395,
+                                                     "min":  32,
+                                                     "max":  66,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  742.98083440925313,
+                                                     "mean_codes":  13.94873046875,
+                                                     "population_std_codes":  525.39297913817347,
+                                                     "min":  -739,
+                                                     "max":  766,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  9,
+                                "file":  "map_ila2_09.csv",
+                                "sha256":  "DC0A72E3E18E84BE3A5A32ABCD44F3063A2F60F7819C382B7A6C7FA9ED1487C3",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  14029,
+                                "last_counter":  18124,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.59924421082658152,
+                                                     "mean_codes":  44.950439453125,
+                                                     "population_std_codes":  5.00773179559054,
+                                                     "min":  25,
+                                                     "max":  63,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.07573591360172266,
+                                                     "mean_codes":  50.588134765625,
+                                                     "population_std_codes":  4.7784454435347721,
+                                                     "min":  33,
+                                                     "max":  68,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  10,
+                                "file":  "map_ila1_10.csv",
+                                "sha256":  "58493E3D4C7ADDB9D3C1D5541F921B005E809E74DC83888B75A53DD858E730A4",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  55066,
+                                "last_counter":  59161,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "tone_peak_codes":  0.84443497637084353,
+                                                     "mean_codes":  48.66748046875,
+                                                     "population_std_codes":  4.8325250075749508,
+                                                     "min":  32,
+                                                     "max":  66,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "tone_peak_codes":  742.76408179262626,
+                                                     "mean_codes":  13.41015625,
+                                                     "population_std_codes":  525.24053059048629,
+                                                     "min":  -744,
+                                                     "max":  764,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  10,
+                                "file":  "map_ila2_10.csv",
+                                "sha256":  "0047236940F90E1DCABBB9F2400266F543D609CBAECEC2A6097F5D4A2ACD661E",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  38407,
+                                "last_counter":  42502,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "tone_peak_codes":  0.83416353608834759,
+                                                     "mean_codes":  44.694580078125,
+                                                     "population_std_codes":  4.8801285042708527,
+                                                     "min":  25,
+                                                     "max":  62,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "tone_peak_codes":  0.14064371824937602,
+                                                     "mean_codes":  49.13134765625,
+                                                     "population_std_codes":  4.7125718806929227,
+                                                     "min":  32,
+                                                     "max":  69,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            }
+                        ],
+    "channel_summary":  [
+                            {
+                                "channel":  0,
+                                "records":  10,
+                                "tone_mean":  0.96367920149495134,
+                                "tone_min":  0.79946519679504091,
+                                "tone_max":  1.1490167299863487
+                            },
+                            {
+                                "channel":  1,
+                                "records":  10,
+                                "tone_mean":  742.94167756768,
+                                "tone_min":  742.755685738231,
+                                "tone_max":  743.22117162081111
+                            },
+                            {
+                                "channel":  2,
+                                "records":  10,
+                                "tone_mean":  0.78399287844029719,
+                                "tone_min":  0.59924421082658152,
+                                "tone_max":  0.91508078095473977
+                            },
+                            {
+                                "channel":  3,
+                                "records":  10,
+                                "tone_mean":  0.11290259181115511,
+                                "tone_min":  0.034433131044034983,
+                                "tone_max":  0.2267239219705002
+                            }
+                        ],
+    "candidate_channel":  1,
+    "minimum_dominance_ratio":  646.42721585703589,
+    "candidate_pass":  true,
+    "clipped_channel_records":  0,
+    "gate":  "expected physical mapping, driven peak 400 to 1100 codes, \u003e=5x largest victim peak, no rail hits",
+    "scientific_signoff":  false,
+    "publication_authorized":  false
+}

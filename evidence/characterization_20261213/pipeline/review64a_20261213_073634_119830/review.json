@@ -1,0 +1,423 @@
+{
+  "classification": "TERMINATED_INPUT_ENGINEERING_COMPARISON",
+  "previous": {
+    "setup": {
+      "all_four_50ohm_operator_confirmed": true,
+      "generator_disconnected_operator_confirmed": true,
+      "operator_note": "All four inputs terminated with verified 50 ohm SMA loads",
+      "utc": "2026-12-12T10:29:03.8522101Z",
+      "release": "corrected_202",
+      "hardware_setup_independently_verified": false
+    },
+    "review_sha256": "532B205D0DC547E3DCBAF34512997908E7A161B8C3A5F2913AD990A2A0B668A5",
+    "channel_summary": [
+      {
+        "rms_codes": 23.5410677696036,
+        "mean_dc_codes": 45.91861572265625,
+        "non_dc_windowed_power_codes2": 594.1423083114747,
+        "first_3_non_dc_bins_fraction": 0.23806318869957457,
+        "below_1mhz_fraction": 0.891761666361726,
+        "peaks": [
+          {
+            "bin": 8,
+            "nominal_frequency_hz": 244140.625,
+            "five_bin_ac_power_fraction": 0.5591353228229529
+          },
+          {
+            "bin": 2,
+            "nominal_frequency_hz": 61035.15625,
+            "five_bin_ac_power_fraction": 0.24662967834739186
+          },
+          {
+            "bin": 24,
+            "nominal_frequency_hz": 732421.875,
+            "five_bin_ac_power_fraction": 0.06091648629387226
+          },
+          {
+            "bin": 40,
+            "nominal_frequency_hz": 1220703.125,
+            "five_bin_ac_power_fraction": 0.020861060903326
+          },
+          {
+            "bin": 57,
+            "nominal_frequency_hz": 1739501.953125,
+            "five_bin_ac_power_fraction": 0.011127761871621221
+          }
+        ],
+        "channel": 0,
+        "dc_min_codes": 41.14404296875,
+        "dc_max_codes": 51.5693359375,
+        "dc_between_record_std_codes": 2.3756410489961577,
+        "bin8_five_bin_power_codes2": 332.2059513605108,
+        "bin8_five_bin_fraction": 0.5591353228229529
+      },
+      {
+        "rms_codes": 31.201301356708097,
+        "mean_dc_codes": 17.03082275390625,
+        "non_dc_windowed_power_codes2": 864.2822453397532,
+        "first_3_non_dc_bins_fraction": 0.021816401969330344,
+        "below_1mhz_fraction": 0.8805615097609365,
+        "peaks": [
+          {
+            "bin": 8,
+            "nominal_frequency_hz": 244140.625,
+            "five_bin_ac_power_fraction": 0.7671903664571216
+          },
+          {
+            "bin": 24,
+            "nominal_frequency_hz": 732421.875,
+            "five_bin_ac_power_fraction": 0.08502331044864973
+          },
+          {
+            "bin": 1,
+            "nominal_frequency_hz": 30517.578125,
+            "five_bin_ac_power_fraction": 0.021816401969330344
+          },
+          {
+            "bin": 40,
+            "nominal_frequency_hz": 1220703.125,
+            "five_bin_ac_power_fraction": 0.02940981695154493
+          },
+          {
+            "bin": 57,
+            "nominal_frequency_hz": 1739501.953125,
+            "five_bin_ac_power_fraction": 0.014848704894897894
+          }
+        ],
+        "channel": 1,
+        "dc_min_codes": 12.090087890625,
+        "dc_max_codes": 23.003662109375,
+        "dc_between_record_std_codes": 2.528615402116484,
+        "bin8_five_bin_power_codes2": 663.0690125245891,
+        "bin8_five_bin_fraction": 0.7671903664571216
+      },
+      {
+        "rms_codes": 11.648022809184942,
+        "mean_dc_codes": 48.577197265625,
+        "non_dc_windowed_power_codes2": 46.36285440932699,
+        "first_3_non_dc_bins_fraction": 0.28870037290678424,
+        "below_1mhz_fraction": 0.4923894618744778,
+        "peaks": [
+          {
+            "bin": 1,
+            "nominal_frequency_hz": 30517.578125,
+            "five_bin_ac_power_fraction": 0.28870037290678424
+          },
+          {
+            "bin": 8,
+            "nominal_frequency_hz": 244140.625,
+            "five_bin_ac_power_fraction": 0.11013278039419154
+          },
+          {
+            "bin": 24,
+            "nominal_frequency_hz": 732421.875,
+            "five_bin_ac_power_fraction": 0.015863495342408003
+          },
+          {
+            "bin": 13,
+            "nominal_frequency_hz": 396728.515625,
+            "five_bin_ac_power_fraction": 0.01853955393252337
+          },
+          {
+            "bin": 40,
+            "nominal_frequency_hz": 1220703.125,
+            "five_bin_ac_power_fraction": 0.00620886623473771
+          }
+        ],
+        "channel": 2,
+        "dc_min_codes": 42.739501953125,
+        "dc_max_codes": 54.39501953125,
+        "dc_between_record_std_codes": 3.1188263618126175,
+        "bin8_five_bin_power_codes2": 5.106070063110285,
+        "bin8_five_bin_fraction": 0.11013278039419154
+      },
+      {
+        "rms_codes": 5.9873046412084525,
+        "mean_dc_codes": 52.8416748046875,
+        "non_dc_windowed_power_codes2": 36.869938984641294,
+        "first_3_non_dc_bins_fraction": 0.32125353613752955,
+        "below_1mhz_fraction": 0.4202830967906914,
+        "peaks": [
+          {
+            "bin": 1,
+            "nominal_frequency_hz": 30517.578125,
+            "five_bin_ac_power_fraction": 0.32125353613752955
+          },
+          {
+            "bin": 6,
+            "nominal_frequency_hz": 183105.46875,
+            "five_bin_ac_power_fraction": 0.05709512472901988
+          },
+          {
+            "bin": 14,
+            "nominal_frequency_hz": 427246.09375,
+            "five_bin_ac_power_fraction": 0.011474673047017691
+          },
+          {
+            "bin": 26,
+            "nominal_frequency_hz": 793457.03125,
+            "five_bin_ac_power_fraction": 0.00448791093815771
+          },
+          {
+            "bin": 19,
+            "nominal_frequency_hz": 579833.984375,
+            "five_bin_ac_power_fraction": 0.006224701909195685
+          }
+        ],
+        "channel": 3,
+        "dc_min_codes": 46.497314453125,
+        "dc_max_codes": 58.431884765625,
+        "dc_between_record_std_codes": 2.9573864848173774,
+        "bin8_five_bin_power_codes2": 1.2743553643201107,
+        "bin8_five_bin_fraction": 0.03456353331235405
+      }
+    ]
+  },
+  "current": {
+    "setup": {
+      "all_four_50ohm_operator_confirmed": true,
+      "generator_disconnected_operator_confirmed": true,
+      "operator_note": "Step64 post-restoration low-noise session, all four inputs 50 ohm terminated, generator physically disconnected, no PL reprogramming",
+      "utc": "2026-12-13T07:30:25.6331437Z",
+      "release": "corrected_202",
+      "hardware_setup_independently_verified": false
+    },
+    "review_sha256": "2E98D70E20BDA3D0C8BB6CF49E68FEF35222D3351C89F636EBBC98100C496F76",
+    "channel_summary": [
+      {
+        "rms_codes": 5.97789684783553,
+        "mean_dc_codes": 46.3677001953125,
+        "non_dc_windowed_power_codes2": 35.7463676473989,
+        "first_3_non_dc_bins_fraction": 0.3719502632036898,
+        "below_1mhz_fraction": 0.40563514632001296,
+        "peaks": [
+          {
+            "bin": 2,
+            "nominal_frequency_hz": 61035.15625,
+            "five_bin_ac_power_fraction": 0.3809929614667018
+          },
+          {
+            "bin": 7,
+            "nominal_frequency_hz": 213623.046875,
+            "five_bin_ac_power_fraction": 0.010943522305006058
+          },
+          {
+            "bin": 12,
+            "nominal_frequency_hz": 366210.9375,
+            "five_bin_ac_power_fraction": 0.00451024404563105
+          },
+          {
+            "bin": 21,
+            "nominal_frequency_hz": 640869.140625,
+            "five_bin_ac_power_fraction": 0.0029221806902615874
+          },
+          {
+            "bin": 79,
+            "nominal_frequency_hz": 2410888.671875,
+            "five_bin_ac_power_fraction": 0.0019043324633243417
+          }
+        ],
+        "channel": 0,
+        "dc_min_codes": 41.142578125,
+        "dc_max_codes": 52.167724609375,
+        "dc_between_record_std_codes": 2.4892257956551833,
+        "bin8_five_bin_power_codes2": 0.24856144512352113,
+        "bin8_five_bin_fraction": 0.0069534741984227265
+      },
+      {
+        "rms_codes": 6.082814939720357,
+        "mean_dc_codes": 10.572509765625,
+        "non_dc_windowed_power_codes2": 36.92082464841129,
+        "first_3_non_dc_bins_fraction": 0.37206359952918044,
+        "below_1mhz_fraction": 0.40491261054732425,
+        "peaks": [
+          {
+            "bin": 2,
+            "nominal_frequency_hz": 61035.15625,
+            "five_bin_ac_power_fraction": 0.3807023745144202
+          },
+          {
+            "bin": 8,
+            "nominal_frequency_hz": 244140.625,
+            "five_bin_ac_power_fraction": 0.008461204294284333
+          },
+          {
+            "bin": 16,
+            "nominal_frequency_hz": 488281.25,
+            "five_bin_ac_power_fraction": 0.0027193692560329575
+          },
+          {
+            "bin": 38,
+            "nominal_frequency_hz": 1159667.96875,
+            "five_bin_ac_power_fraction": 0.0021801785382991722
+          },
+          {
+            "bin": 47,
+            "nominal_frequency_hz": 1434326.171875,
+            "five_bin_ac_power_fraction": 0.002083510340546977
+          }
+        ],
+        "channel": 1,
+        "dc_min_codes": 6.046875,
+        "dc_max_codes": 16.661865234375,
+        "dc_between_record_std_codes": 2.466110784059355,
+        "bin8_five_bin_power_codes2": 0.31239464006365647,
+        "bin8_five_bin_fraction": 0.008461204294284333
+      },
+      {
+        "rms_codes": 6.648964037143971,
+        "mean_dc_codes": 44.69241943359375,
+        "non_dc_windowed_power_codes2": 42.26133342815619,
+        "first_3_non_dc_bins_fraction": 0.447097316119143,
+        "below_1mhz_fraction": 0.4825721291722088,
+        "peaks": [
+          {
+            "bin": 2,
+            "nominal_frequency_hz": 61035.15625,
+            "five_bin_ac_power_fraction": 0.4564171551589572
+          },
+          {
+            "bin": 8,
+            "nominal_frequency_hz": 244140.625,
+            "five_bin_ac_power_fraction": 0.008271149553326166
+          },
+          {
+            "bin": 16,
+            "nominal_frequency_hz": 488281.25,
+            "five_bin_ac_power_fraction": 0.0034472868883565085
+          },
+          {
+            "bin": 108,
+            "nominal_frequency_hz": 3295898.4375,
+            "five_bin_ac_power_fraction": 0.0020296865650311635
+          },
+          {
+            "bin": 34,
+            "nominal_frequency_hz": 1037597.65625,
+            "five_bin_ac_power_fraction": 0.0019398849698891744
+          }
+        ],
+        "channel": 2,
+        "dc_min_codes": 37.4638671875,
+        "dc_max_codes": 50.4501953125,
+        "dc_between_record_std_codes": 3.544892623633558,
+        "bin8_five_bin_power_codes2": 0.3495498091072623,
+        "bin8_five_bin_fraction": 0.008271149553326166
+      },
+      {
+        "rms_codes": 6.5171245937288385,
+        "mean_dc_codes": 48.91986083984375,
+        "non_dc_windowed_power_codes2": 40.46853936226455,
+        "first_3_non_dc_bins_fraction": 0.4646959570419459,
+        "below_1mhz_fraction": 0.4974945554201233,
+        "peaks": [
+          {
+            "bin": 2,
+            "nominal_frequency_hz": 61035.15625,
+            "five_bin_ac_power_fraction": 0.47429008102895953
+          },
+          {
+            "bin": 7,
+            "nominal_frequency_hz": 213623.046875,
+            "five_bin_ac_power_fraction": 0.012370372708820389
+          },
+          {
+            "bin": 16,
+            "nominal_frequency_hz": 488281.25,
+            "five_bin_ac_power_fraction": 0.0027427253334136306
+          },
+          {
+            "bin": 737,
+            "nominal_frequency_hz": 22491455.078125,
+            "five_bin_ac_power_fraction": 0.0018230691936600447
+          },
+          {
+            "bin": 31,
+            "nominal_frequency_hz": 946044.921875,
+            "five_bin_ac_power_fraction": 0.0016611620876650205
+          }
+        ],
+        "channel": 3,
+        "dc_min_codes": 41.5087890625,
+        "dc_max_codes": 54.780029296875,
+        "dc_between_record_std_codes": 3.6108287384502082,
+        "bin8_five_bin_power_codes2": 0.2579122661104636,
+        "bin8_five_bin_fraction": 0.006373154805556374
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "channel": 0,
+      "old_rms_codes": 23.5410677696036,
+      "new_rms_codes": 5.97789684783553,
+      "rms_reduction_percent": 74.60651782518448,
+      "old_dc_codes": 45.91861572265625,
+      "new_dc_codes": 46.3677001953125,
+      "new_dc_min_codes": 41.142578125,
+      "new_dc_max_codes": 52.167724609375,
+      "old_bin8_band_power_codes2": 332.2059513605108,
+      "new_bin8_band_power_codes2": 0.24856144512352113,
+      "old_bin8_band_fraction": 0.5591353228229529,
+      "new_bin8_band_fraction": 0.0069534741984227265
+    },
+    {
+      "channel": 1,
+      "old_rms_codes": 31.201301356708097,
+      "new_rms_codes": 6.082814939720357,
+      "rms_reduction_percent": 80.50461142572635,
+      "old_dc_codes": 17.03082275390625,
+      "new_dc_codes": 10.572509765625,
+      "new_dc_min_codes": 6.046875,
+      "new_dc_max_codes": 16.661865234375,
+      "old_bin8_band_power_codes2": 663.0690125245891,
+      "new_bin8_band_power_codes2": 0.31239464006365647,
+      "old_bin8_band_fraction": 0.7671903664571216,
+      "new_bin8_band_fraction": 0.008461204294284333
+    },
+    {
+      "channel": 2,
+      "old_rms_codes": 11.648022809184942,
+      "new_rms_codes": 6.648964037143971,
+      "rms_reduction_percent": 42.917659537024676,
+      "old_dc_codes": 48.577197265625,
+      "new_dc_codes": 44.69241943359375,
+      "new_dc_min_codes": 37.4638671875,
+      "new_dc_max_codes": 50.4501953125,
+      "old_bin8_band_power_codes2": 5.106070063110285,
+      "new_bin8_band_power_codes2": 0.3495498091072623,
+      "old_bin8_band_fraction": 0.11013278039419154,
+      "new_bin8_band_fraction": 0.008271149553326166
+    },
+    {
+      "channel": 3,
+      "old_rms_codes": 5.9873046412084525,
+      "new_rms_codes": 6.5171245937288385,
+      "rms_reduction_percent": -8.849056199242433,
+      "old_dc_codes": 52.8416748046875,
+      "new_dc_codes": 48.91986083984375,
+      "new_dc_min_codes": 41.5087890625,
+      "new_dc_max_codes": 54.780029296875,
+      "old_bin8_band_power_codes2": 1.2743553643201107,
+      "new_bin8_band_power_codes2": 0.2579122661104636,
+      "old_bin8_band_fraction": 0.03456353331235405,
+      "new_bin8_band_fraction": 0.006373154805556374
+    }
+  ],
+  "nominal_sample_rate_hz": 125000000.0,
+  "fft_window": "periodic Hann",
+  "bin_spacing_hz": 30517.578125,
+  "bin8_band_bins": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "bin8_band_note": "integrated windowed PSD; includes local broadband noise, not isolated spur amplitude",
+  "hardware_setup_independently_verified": false,
+  "calibrated_voltage_offset_verified": false,
+  "root_cause_established": false,
+  "scientific_signoff": false,
+  "publication_authorized": false
+}

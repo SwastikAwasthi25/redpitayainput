@@ -1,0 +1,481 @@
+{
+  "classification": "PRELIMINARY_UNCALIBRATED_FOUR_CHANNEL_SYSTEM_PILOT",
+  "setup": {
+    "physical_inputs": [
+      "IN1",
+      "IN2",
+      "IN3",
+      "IN4"
+    ],
+    "topology": "QualifiedFourWaySplitter",
+    "generator_set_dbm": -4,
+    "generator_set_offset_v": 0,
+    "generator_set_frequency_hz": 1000000,
+    "scope_connected": false,
+    "measured_vpp": null,
+    "measured_offset_v": null,
+    "measured_frequency_hz": null,
+    "safe_input_and_termination_operator_confirmed": true,
+    "operator_note": "Three cascaded two-way splitters, all four inputs driven, 1 MHz, -4 dBm, no scope",
+    "utc": "2026-12-12T13:14:51.5667064Z",
+    "release": "corrected_202",
+    "classification": "UNCALIBRATED_FOUR_CHANNEL_SYSTEM_PILOT"
+  },
+  "sample_rate_nominal_hz": 125000000.0,
+  "captures": [
+    {
+      "file": "dynamic_ila1_01.csv",
+      "sha256": "0CE6549B1BAE025984D9EC93FCAFE0E37A4692DAC463985DC93EBB51BDFD231C",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_01.csv",
+      "sha256": "2D1A8FCD4C64CF1913BAE81EBECC113AD43111B4C956D714714CF3CB5B3836A1",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_02.csv",
+      "sha256": "7F52EDA4398B419A7BDA63FB999A4D5EB2F37A6B65BB7A853391E548836B0BB5",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_02.csv",
+      "sha256": "9AC525EE58D1CA93F89AAF65570D355729E259BE3D113FD8F2F58C9D5791611E",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_03.csv",
+      "sha256": "26B0DB35D306E99339062B74FDEAB5A26311E8E78A70BD900C57B1946CF959D5",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_03.csv",
+      "sha256": "FB38B40210A9F1F0B7A7F8FE8502BB7D4D175CAE7737D04199CBCA98CF278483",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_04.csv",
+      "sha256": "C8AE33765F61299DF29F594FF17D342A59E9A9D2456A1D2D7802EA8763A90C59",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_04.csv",
+      "sha256": "B9DC76E99430512BC1EC22C077860E986D86DE7607F3CAC21C2338B5A9096284",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_05.csv",
+      "sha256": "D0D49C9CE81D08332724CBDDBA114101A47AB84C4B366467D66FADB8417B7FB2",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_05.csv",
+      "sha256": "04AB3771E9F8E2F90399E782E03334DEA238BF1AB30249000F52AE1985F53F38",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_06.csv",
+      "sha256": "2B22B990A5B471FEAC9FF0E96CC2070187E8CF85DB638E4962897C69169AC40C",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_06.csv",
+      "sha256": "8D5BCB24AB542CB9DC97BC8FFD0EAB8D4E85332230E32B4F8A077C091644C042",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_07.csv",
+      "sha256": "9671899CA52D798E4D215DA8CD4209B5A43FDD4E8DA4BFD6E90F09DE4519727F",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_07.csv",
+      "sha256": "E347460EAECC28D5CB20A85B8732DEDD9C3CD2D93F60641D36B89ED79A58E37E",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_08.csv",
+      "sha256": "8362DDED9157B0C9AED6683565A9A3B9B933C459B109307CA2D77986FC4C3F68",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_08.csv",
+      "sha256": "0D527E47739876953BCF792900830DCE0749592334F2C2C0E326374D6AA923B3",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_09.csv",
+      "sha256": "7EDBC5359F035880585E926FE2451DD10764DA0A5D01480F3B9A9731BE57DD27",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_09.csv",
+      "sha256": "47F156C2FA984D666758233136857C56B499E0CB4C05D18E3F76E9F461EC85CD",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_10.csv",
+      "sha256": "AC2C6492BFED368BED53C6CF6C4EFDD7B1D5A77141EBA40515BF0A373147F9F3",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_10.csv",
+      "sha256": "A480AEFA3BC8F0EC22DDB96F78884921491F83DC9A76055784629320DB22C6DB",
+      "ila": 2
+    }
+  ],
+  "records": [],
+  "summary": [
+    {
+      "channel": 0,
+      "valid_records": 0,
+      "metrics": {}
+    },
+    {
+      "channel": 1,
+      "valid_records": 0,
+      "metrics": {}
+    },
+    {
+      "channel": 2,
+      "valid_records": 0,
+      "metrics": {}
+    },
+    {
+      "channel": 3,
+      "valid_records": 0,
+      "metrics": {}
+    }
+  ],
+  "errors": [
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_01.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 0.7698924779781166,
+      "minimum": -1008,
+      "maximum": 1092
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_01.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.043977522487771,
+      "minimum": -1055,
+      "maximum": 1071
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_01.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.2048308735097515,
+      "minimum": -984,
+      "maximum": 1072
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_01.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 0.8654135504846817,
+      "minimum": -950,
+      "maximum": 1053
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_02.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.2576012562685448,
+      "minimum": -1001,
+      "maximum": 1098
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_02.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.2732054953697878,
+      "minimum": -1047,
+      "maximum": 1078
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_02.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.4162671605524886,
+      "minimum": -983,
+      "maximum": 1086
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_02.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.0596498837632613,
+      "minimum": -945,
+      "maximum": 1063
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_03.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.597334613947144,
+      "minimum": -1004,
+      "maximum": 1093
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_03.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.8028878754487765,
+      "minimum": -1053,
+      "maximum": 1078
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_03.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.045392740923964,
+      "minimum": -983,
+      "maximum": 1074
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_03.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 0.746753165659018,
+      "minimum": -947,
+      "maximum": 1058
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_04.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.6666582158510554,
+      "minimum": -1004,
+      "maximum": 1094
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_04.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.8523976680497016,
+      "minimum": -1047,
+      "maximum": 1078
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_04.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 0.9515795047600252,
+      "minimum": -989,
+      "maximum": 1070
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_04.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.3628380232252846,
+      "minimum": -951,
+      "maximum": 1052
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_05.csv",
+      "error": "STOP_FIT_OUTSIDE_SEARCH",
+      "nominal_tone_peak_codes": 1.0171603980635135,
+      "minimum": -1000,
+      "maximum": 1101
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_05.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.6009795782933496,
+      "minimum": -1050,
+      "maximum": 1081
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_05.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.578629193517526,
+      "minimum": -990,
+      "maximum": 1070
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_05.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.0874063478496079,
+      "minimum": -950,
+      "maximum": 1053
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_06.csv",
+      "error": "STOP_FIT_OUTSIDE_SEARCH",
+      "nominal_tone_peak_codes": 1.4725369686076706,
+      "minimum": -1004,
+      "maximum": 1093
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_06.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.41186136276531,
+      "minimum": -1050,
+      "maximum": 1079
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_06.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.4128059057330014,
+      "minimum": -990,
+      "maximum": 1075
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_06.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.1786849355771878,
+      "minimum": -954,
+      "maximum": 1054
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_07.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.2708282107957478,
+      "minimum": -1006,
+      "maximum": 1091
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_07.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.510180610811207,
+      "minimum": -1045,
+      "maximum": 1076
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_07.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 0.6572531708883074,
+      "minimum": -986,
+      "maximum": 1074
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_07.csv",
+      "error": "STOP_FIT_OUTSIDE_SEARCH",
+      "nominal_tone_peak_codes": 0.4355516609813287,
+      "minimum": -946,
+      "maximum": 1062
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_08.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.255159208087031,
+      "minimum": -1004,
+      "maximum": 1091
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_08.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.177090566224339,
+      "minimum": -1052,
+      "maximum": 1086
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_08.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.3867178944392182,
+      "minimum": -980,
+      "maximum": 1080
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_08.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.2992681399037624,
+      "minimum": -948,
+      "maximum": 1057
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_09.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.3518548652581308,
+      "minimum": -1003,
+      "maximum": 1091
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_09.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.2104172617963,
+      "minimum": -1056,
+      "maximum": 1077
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_09.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 0.9368501432411003,
+      "minimum": -991,
+      "maximum": 1075
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_09.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.0806030505152606,
+      "minimum": -948,
+      "maximum": 1055
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_10.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.018918343194652,
+      "minimum": -1004,
+      "maximum": 1099
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_10.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 1.1173514945230252,
+      "minimum": -1049,
+      "maximum": 1079
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_10.csv",
+      "error": "STOP_PILOT_SIGNAL",
+      "nominal_tone_peak_codes": 0.776410850876853,
+      "minimum": -986,
+      "maximum": 1078
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_10.csv",
+      "error": "STOP_FIT_OUTSIDE_SEARCH",
+      "nominal_tone_peak_codes": 0.2959704994607964,
+      "minimum": -944,
+      "maximum": 1066
+    }
+  ],
+  "scientific_signoff": false,
+  "publication_authorized": false,
+  "limitations": [
+    "Generator settings only; voltage, clock and source purity not independently measured.",
+    "New topology: not directly comparable in amplitude to single-input baseline; no calibrated gain/bandwidth or crosstalk claim.",
+    "SNR excludes H2-H10; SFDR is Hann FFT bin estimate; ENOB not full-scale.",
+    "Both pairs captured sequentially, not synchronized across pairs.",
+    "Per-channel peak acceptance is a pilot guard, not hardware electrical protection."
+  ]
+}

@@ -1,0 +1,4265 @@
+{
+  "classification": "PRELIMINARY_UNCALIBRATED_FOUR_CHANNEL_SYSTEM_LOW_LEVEL_PILOT",
+  "setup": {
+    "physical_inputs": [
+      "IN1",
+      "IN2",
+      "IN3",
+      "IN4"
+    ],
+    "topology": "QualifiedFourWaySplitter",
+    "generator_set_dbm": -10,
+    "generator_set_offset_v": 0,
+    "generator_set_frequency_hz": 30000000,
+    "scope_connected": false,
+    "measured_vpp": null,
+    "measured_offset_v": null,
+    "measured_frequency_hz": null,
+    "safe_input_and_termination_operator_confirmed": true,
+    "operator_note": "Post-restoration low-noise session, cascaded splitters, all four inputs, 30 MHz, -10 dBm, no scope",
+    "utc": "2026-12-13T06:48:55.1983184Z",
+    "release": "corrected_202",
+    "classification": "UNCALIBRATED_FOUR_CHANNEL_SYSTEM_LOW_LEVEL_PILOT"
+  },
+  "sample_rate_nominal_hz": 125000000.0,
+  "captures": [
+    {
+      "file": "dynamic_ila1_01.csv",
+      "sha256": "BA59033E748BEC632B378AF3BBD1417F2CD4B43D1DD5B1296CCC16E2570C9BA2",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_01.csv",
+      "sha256": "32EC037A82404447899356000FB9C2D8B8C240702DB1969BC68FF66415E7DC16",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_02.csv",
+      "sha256": "EE1CCCFFA0D71EFE5C8F8B57671707AAFCE659778BC749E1FD3677A63D5C8AB9",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_02.csv",
+      "sha256": "F570596573F1D58136C60E3F8F20E03680C8BDDA9F861FEC319FA4DE5FE655FA",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_03.csv",
+      "sha256": "F0568D1AB88DFC3480AEFDCFE4259FF8E44EE8570460AD2A11EC12159471724B",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_03.csv",
+      "sha256": "360C9FEB0B311257BFD8B83E56CC9FB2D554F9F1DAEF666D21DC85BB1D6976AD",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_04.csv",
+      "sha256": "FC83E31D4BA3AF8B1627F874268C9D7DB5EAD02E615E1E2C41CF14C7897E89DC",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_04.csv",
+      "sha256": "72B7BDC6AB0419A984C393E52E06AA37C461125205E8ED39A7C93E7B35009AA2",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_05.csv",
+      "sha256": "1EF76530CC0C72B5FF96C4C4F2182186E05251D4923B8D4C06DABFA69BB76E79",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_05.csv",
+      "sha256": "4BBA4788E52254811F10A25A37FE9A01FEE4FA120A11C1FAD1E11B2A30423FA8",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_06.csv",
+      "sha256": "A9EF3E77383725A2D00790E0D035EA01E1A5E63057AE3658990CC8FF0B155C83",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_06.csv",
+      "sha256": "B778409FA8F99DC9D8D6718D85A935021323FBB0C396D3D9962DC5F857FEF06E",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_07.csv",
+      "sha256": "C5298CE195436678655EBE8F717BADF9B3E1B617275FE547AA0CF52AF5CF57C1",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_07.csv",
+      "sha256": "976891013D717BA79D7BDC8EEEC822A96B5C6011CFA9BD02125612EC1F772F98",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_08.csv",
+      "sha256": "B50FD73B469EF2E163FBC8043A41B703B7D12C448C0CD69DFC8C78CB9DE557F4",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_08.csv",
+      "sha256": "8B001D13CE1D96584912BE17C19371B9C4BB8590D8FFC04D9F53C0A3959420C4",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_09.csv",
+      "sha256": "3B0451BF13539C8C91A6D39F8B7DC2DF477785728853E4A1AC1058D513D768E6",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_09.csv",
+      "sha256": "F38446647B75B979D2649889890112B5CAE352CCFA8DEB24E3CE76AE326997F0",
+      "ila": 2
+    },
+    {
+      "file": "dynamic_ila1_10.csv",
+      "sha256": "BDC8511DDE3CB6EE50C46C7283C2F15743D7AEAE69A728EC47041830134560E0",
+      "ila": 1
+    },
+    {
+      "file": "dynamic_ila2_10.csv",
+      "sha256": "3FB00D537B8F644AEF9645E6E5E278D18B48D665E76B7DC7419A421993BB5BCD",
+      "ila": 2
+    }
+  ],
+  "records": [
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_01.csv",
+      "sha256": "BA59033E748BEC632B378AF3BBD1417F2CD4B43D1DD5B1296CCC16E2570C9BA2",
+      "minimum": -494,
+      "maximum": 593,
+      "fitted_frequency_nominal_hz": 30000398.131970454,
+      "peak_dbfs": -23.74096957529701,
+      "peak_codes": 532.5267949188694,
+      "fit_sinad_db": 37.37929254940077,
+      "snr_excluding_h2_h10_db": 37.44206614824321,
+      "thd_h2_h10_projected_dbc": -55.81071437920151,
+      "sfdr_hann_bin_estimate_db": 53.625410039406745,
+      "residual_rms_codes": 5.091688653543448,
+      "nonharmonic_residual_rms_codes": 5.055023275647356,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.1093560671361296,
+      "bin8_244khz_peak_codes": 0.9746034732341179,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000796.26394091,
+          "sampled_alias_hz": 60000796.2639409,
+          "projected_power_codes2": 0.011805804705039271
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001194.39591137,
+          "sampled_alias_hz": 34998805.604088634,
+          "projected_power_codes2": 0.011395403217449796
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001592.52788182,
+          "sampled_alias_hz": 4998407.472118199,
+          "projected_power_codes2": 0.08696250380804037
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001990.65985227,
+          "sampled_alias_hz": 25001990.659852266,
+          "projected_power_codes2": 0.06091612806634468
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002388.79182273,
+          "sampled_alias_hz": 55002388.79182273,
+          "projected_power_codes2": 0.04417467642295338
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002786.92379317,
+          "sampled_alias_hz": 39997213.0762068,
+          "projected_power_codes2": 0.1149724377331818
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003185.05576363,
+          "sampled_alias_hz": 9996814.944236398,
+          "projected_power_codes2": 0.008900794064272886
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003583.1877341,
+          "sampled_alias_hz": 20003583.187734127,
+          "projected_power_codes2": 0.01455500102689659
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003981.31970453,
+          "sampled_alias_hz": 50003981.31970453,
+          "projected_power_codes2": 0.018350278242390772
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.1093560671361296
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.9746034732341179
+        },
+        {
+          "hz": 29785156.25,
+          "peak_codes": 0.648335753233867
+        },
+        {
+          "hz": 30151367.1875,
+          "peak_codes": 0.588545685261387
+        },
+        {
+          "hz": 122070.3125,
+          "peak_codes": 0.5390215772268907
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.91682600488385
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_01.csv",
+      "sha256": "BA59033E748BEC632B378AF3BBD1417F2CD4B43D1DD5B1296CCC16E2570C9BA2",
+      "minimum": -540,
+      "maximum": 575,
+      "fitted_frequency_nominal_hz": 30000397.311103947,
+      "peak_dbfs": -23.565728007979093,
+      "peak_codes": 543.3798671045321,
+      "fit_sinad_db": 37.92000852493207,
+      "snr_excluding_h2_h10_db": 37.98016274574735,
+      "thd_h2_h10_projected_dbc": -56.53523297485605,
+      "sfdr_hann_bin_estimate_db": 55.87129785605591,
+      "residual_rms_codes": 4.881891456803267,
+      "nonharmonic_residual_rms_codes": 4.848198670280925,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 0.8740547764242625,
+      "bin8_244khz_peak_codes": 0.7324370369690592,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000794.622207895,
+          "sampled_alias_hz": 60000794.622207895,
+          "projected_power_codes2": 0.11451166463842145
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001191.93331183,
+          "sampled_alias_hz": 34998808.06668818,
+          "projected_power_codes2": 0.06962800490343495
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001589.24441579,
+          "sampled_alias_hz": 4998410.75558421,
+          "projected_power_codes2": 0.00627111963541904
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001986.55551973,
+          "sampled_alias_hz": 25001986.55551973,
+          "projected_power_codes2": 0.0887797059360802
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002383.86662367,
+          "sampled_alias_hz": 55002383.86662367,
+          "projected_power_codes2": 0.0014431763943753648
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002781.17772764,
+          "sampled_alias_hz": 39997218.82227236,
+          "projected_power_codes2": 0.008260657344983236
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003178.48883158,
+          "sampled_alias_hz": 9996821.51116842,
+          "projected_power_codes2": 0.0024576895970956853
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003575.7999355,
+          "sampled_alias_hz": 20003575.79993552,
+          "projected_power_codes2": 0.005432376431127679
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003973.11103946,
+          "sampled_alias_hz": 50003973.11103946,
+          "projected_power_codes2": 0.031049454614051817
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.8740547764242625
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.7324370369690592
+        },
+        {
+          "hz": 30212402.34375,
+          "peak_codes": 0.606309313151444
+        },
+        {
+          "hz": 29846191.40625,
+          "peak_codes": 0.5489803912108412
+        },
+        {
+          "hz": 122070.3125,
+          "peak_codes": 0.5443679390854101
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 6.006645934374099
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_01.csv",
+      "sha256": "32EC037A82404447899356000FB9C2D8B8C240702DB1969BC68FF66415E7DC16",
+      "minimum": -510,
+      "maximum": 608,
+      "fitted_frequency_nominal_hz": 30000389.275134683,
+      "peak_dbfs": -23.533282994557716,
+      "peak_codes": 545.4133876857078,
+      "fit_sinad_db": 37.45234360688269,
+      "snr_excluding_h2_h10_db": 37.53100654970022,
+      "thd_h2_h10_projected_dbc": -54.911756929121005,
+      "sfdr_hann_bin_estimate_db": 53.46537392362087,
+      "residual_rms_codes": 5.171227159864474,
+      "nonharmonic_residual_rms_codes": 5.124605856689722,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.1573296983069452,
+      "bin8_244khz_peak_codes": 0.7061608617110624,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000778.550269365,
+          "sampled_alias_hz": 60000778.550269365,
+          "projected_power_codes2": 0.25854464916192776
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001167.82540405,
+          "sampled_alias_hz": 34998832.17459595,
+          "projected_power_codes2": 0.01145035194252579
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001557.10053873,
+          "sampled_alias_hz": 4998442.899461269,
+          "projected_power_codes2": 0.004602545297988707
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001946.3756734,
+          "sampled_alias_hz": 25001946.375673413,
+          "projected_power_codes2": 0.07756470631167611
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002335.6508081,
+          "sampled_alias_hz": 55002335.650808096,
+          "projected_power_codes2": 0.05471813213210065
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002724.92594278,
+          "sampled_alias_hz": 39997275.07405722,
+          "projected_power_codes2": 0.006914172534732088
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003114.20107746,
+          "sampled_alias_hz": 9996885.798922539,
+          "projected_power_codes2": 0.013500872052749793
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003503.47621214,
+          "sampled_alias_hz": 20003503.476212144,
+          "projected_power_codes2": 0.030848571874344578
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003892.7513468,
+          "sampled_alias_hz": 50003892.75134683,
+          "projected_power_codes2": 0.02186115119334966
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.1573296983069452
+        },
+        {
+          "hz": 122070.3125,
+          "peak_codes": 0.9126808030829184
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.7858902471563399
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.7061608617110624
+        },
+        {
+          "hz": 1190185.546875,
+          "peak_codes": 0.5276448331661856
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.9289607320403155
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_01.csv",
+      "sha256": "32EC037A82404447899356000FB9C2D8B8C240702DB1969BC68FF66415E7DC16",
+      "minimum": -495,
+      "maximum": 599,
+      "fitted_frequency_nominal_hz": 30000397.193368647,
+      "peak_dbfs": -23.692988128338015,
+      "peak_codes": 535.4766493631479,
+      "fit_sinad_db": 37.438307178823706,
+      "snr_excluding_h2_h10_db": 37.48239335711311,
+      "thd_h2_h10_projected_dbc": -57.395150207438654,
+      "sfdr_hann_bin_estimate_db": 49.10339895576516,
+      "residual_rms_codes": 5.085225082409708,
+      "nonharmonic_residual_rms_codes": 5.059479860601439,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.8774595524001498,
+      "bin8_244khz_peak_codes": 0.2714904685448408,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000794.386737294,
+          "sampled_alias_hz": 60000794.38673729,
+          "projected_power_codes2": 0.11630934660053638
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001191.58010595,
+          "sampled_alias_hz": 34998808.41989404,
+          "projected_power_codes2": 0.000533598838429379
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001588.77347459,
+          "sampled_alias_hz": 4998411.226525426,
+          "projected_power_codes2": 0.008398245431095953
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001985.96684322,
+          "sampled_alias_hz": 25001985.966843218,
+          "projected_power_codes2": 0.027612516331711176
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002383.1602119,
+          "sampled_alias_hz": 55002383.16021189,
+          "projected_power_codes2": 0.030348466504345053
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002780.35358053,
+          "sampled_alias_hz": 39997219.646419466,
+          "projected_power_codes2": 0.009523620253781367
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003177.54694918,
+          "sampled_alias_hz": 9996822.453050852,
+          "projected_power_codes2": 0.011619692483333046
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003574.7403178,
+          "sampled_alias_hz": 20003574.74031782,
+          "projected_power_codes2": 0.016313057675858163
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003971.93368644,
+          "sampled_alias_hz": 50003971.933686435,
+          "projected_power_codes2": 0.04051913481816985
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.8774595524001498
+        },
+        {
+          "hz": 122070.3125,
+          "peak_codes": 1.07533947866429
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.5695211298132732
+        },
+        {
+          "hz": 36895751.953125,
+          "peak_codes": 0.5448160995972687
+        },
+        {
+          "hz": 29846191.40625,
+          "peak_codes": 0.5135866402819254
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.926629099472377
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_02.csv",
+      "sha256": "EE1CCCFFA0D71EFE5C8F8B57671707AAFCE659778BC749E1FD3677A63D5C8AB9",
+      "minimum": -496,
+      "maximum": 594,
+      "fitted_frequency_nominal_hz": 30000400.355431587,
+      "peak_dbfs": -23.744747234395597,
+      "peak_codes": 532.2952392147431,
+      "fit_sinad_db": 37.40597738144306,
+      "snr_excluding_h2_h10_db": 37.483297904372236,
+      "thd_h2_h10_projected_dbc": -54.93947557247405,
+      "sfdr_hann_bin_estimate_db": 53.87885091373364,
+      "residual_rms_codes": 5.073862747677832,
+      "nonharmonic_residual_rms_codes": 5.028896400271642,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.0769859464079834,
+      "bin8_244khz_peak_codes": 1.0769859464079834,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000800.71086317,
+          "sampled_alias_hz": 60000800.71086317,
+          "projected_power_codes2": 0.014000279001093425
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001201.06629476,
+          "sampled_alias_hz": 34998798.93370524,
+          "projected_power_codes2": 0.17017902063666673
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001601.42172635,
+          "sampled_alias_hz": 4998398.578273654,
+          "projected_power_codes2": 0.0743665527457481
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002001.77715793,
+          "sampled_alias_hz": 25002001.777157933,
+          "projected_power_codes2": 0.08100738281134998
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002402.13258952,
+          "sampled_alias_hz": 55002402.13258952,
+          "projected_power_codes2": 0.030168565678960514
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002802.4880211,
+          "sampled_alias_hz": 39997197.511978865,
+          "projected_power_codes2": 0.02375717523998325
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003202.8434527,
+          "sampled_alias_hz": 9996797.156547308,
+          "projected_power_codes2": 0.01012178085729902
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003603.1988843,
+          "sampled_alias_hz": 20003603.19888431,
+          "projected_power_codes2": 0.018517124990266653
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004003.55431587,
+          "sampled_alias_hz": 50004003.554315865,
+          "projected_power_codes2": 0.032166295646389356
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.0769859464079834
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.6594621672211732
+        },
+        {
+          "hz": 35003662.109375,
+          "peak_codes": 0.585325406760917
+        },
+        {
+          "hz": 29907226.5625,
+          "peak_codes": 0.5398295726485468
+        },
+        {
+          "hz": 30242919.921875,
+          "peak_codes": 0.5301281031196546
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.921258701236389
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_02.csv",
+      "sha256": "EE1CCCFFA0D71EFE5C8F8B57671707AAFCE659778BC749E1FD3677A63D5C8AB9",
+      "minimum": -537,
+      "maximum": 568,
+      "fitted_frequency_nominal_hz": 30000404.51496398,
+      "peak_dbfs": -23.56691638457678,
+      "peak_codes": 543.305528634603,
+      "fit_sinad_db": 37.74705140645729,
+      "snr_excluding_h2_h10_db": 37.811612034920245,
+      "thd_h2_h10_projected_dbc": -56.057457351247564,
+      "sfdr_hann_bin_estimate_db": 54.86538388640564,
+      "residual_rms_codes": 4.979394740518454,
+      "nonharmonic_residual_rms_codes": 4.942521018047785,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 0.9812392911914268,
+      "bin8_244khz_peak_codes": 0.9812392911914268,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000809.02992796,
+          "sampled_alias_hz": 60000809.02992797,
+          "projected_power_codes2": 0.06691881450381226
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001213.54489194,
+          "sampled_alias_hz": 34998786.45510805,
+          "projected_power_codes2": 0.03682904374133008
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001618.05985592,
+          "sampled_alias_hz": 4998381.940144062,
+          "projected_power_codes2": 0.009349044627751974
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002022.5748199,
+          "sampled_alias_hz": 25002022.574819893,
+          "projected_power_codes2": 0.10357349026026536
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002427.08978388,
+          "sampled_alias_hz": 55002427.08978388,
+          "projected_power_codes2": 0.011232181609211571
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002831.60474786,
+          "sampled_alias_hz": 39997168.39525211,
+          "projected_power_codes2": 0.024922787239104446
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003236.11971185,
+          "sampled_alias_hz": 9996763.880288124,
+          "projected_power_codes2": 0.05487257626009791
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003640.6346758,
+          "sampled_alias_hz": 20003640.6346758,
+          "projected_power_codes2": 0.002386614988321621
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004045.1496398,
+          "sampled_alias_hz": 50004045.149639785,
+          "projected_power_codes2": 0.05577341482883631
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.9812392911914268
+        },
+        {
+          "hz": 24993896.484375,
+          "peak_codes": 0.5425024961400515
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.5403004646772221
+        },
+        {
+          "hz": 14465332.03125,
+          "peak_codes": 0.5327459239966427
+        },
+        {
+          "hz": 29632568.359375,
+          "peak_codes": 0.4888303198642042
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.977915516022806
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_02.csv",
+      "sha256": "F570596573F1D58136C60E3F8F20E03680C8BDDA9F861FEC319FA4DE5FE655FA",
+      "minimum": -511,
+      "maximum": 604,
+      "fitted_frequency_nominal_hz": 30000404.947882682,
+      "peak_dbfs": -23.530021781603494,
+      "peak_codes": 545.6182075992958,
+      "fit_sinad_db": 37.6362248807189,
+      "snr_excluding_h2_h10_db": 37.726150320981354,
+      "thd_h2_h10_projected_dbc": -54.52012740318102,
+      "sfdr_hann_bin_estimate_db": 56.9071398158765,
+      "residual_rms_codes": 5.064803640572047,
+      "nonharmonic_residual_rms_codes": 5.012637983503682,
+      "largest_residual_bin_hz": 122070.3125,
+      "largest_residual_bin_peak_codes": 0.778989966182502,
+      "bin8_244khz_peak_codes": 0.4168930621943225,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000809.895765364,
+          "sampled_alias_hz": 60000809.895765364,
+          "projected_power_codes2": 0.25249266679895566
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001214.84364805,
+          "sampled_alias_hz": 34998785.156351954,
+          "projected_power_codes2": 0.00562701593645444
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001619.79153073,
+          "sampled_alias_hz": 4998380.208469272,
+          "projected_power_codes2": 0.03999037346374076
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002024.73941344,
+          "sampled_alias_hz": 25002024.73941344,
+          "projected_power_codes2": 0.08727254348711447
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002429.6872961,
+          "sampled_alias_hz": 55002429.68729609,
+          "projected_power_codes2": 0.042750874991480975
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002834.63517877,
+          "sampled_alias_hz": 39997165.364821196,
+          "projected_power_codes2": 0.035386508825577215
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003239.58306146,
+          "sampled_alias_hz": 9996760.416938543,
+          "projected_power_codes2": 0.003711562734858284
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003644.53094417,
+          "sampled_alias_hz": 20003644.53094417,
+          "projected_power_codes2": 0.023096594247246523
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004049.4788269,
+          "sampled_alias_hz": 50004049.47882688,
+          "projected_power_codes2": 0.03536822340257904
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 122070.3125,
+          "peak_codes": 0.778989966182502
+        },
+        {
+          "hz": 29846191.40625,
+          "peak_codes": 0.6467036043293543
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.6025338700835717
+        },
+        {
+          "hz": 183105.46875,
+          "peak_codes": 0.5974649004060388
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.5927438690895818
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.9595057941393526
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_02.csv",
+      "sha256": "F570596573F1D58136C60E3F8F20E03680C8BDDA9F861FEC319FA4DE5FE655FA",
+      "minimum": -496,
+      "maximum": 604,
+      "fitted_frequency_nominal_hz": 30000404.921102904,
+      "peak_dbfs": -23.689402331410317,
+      "peak_codes": 535.6977558932156,
+      "fit_sinad_db": 37.48810530246687,
+      "snr_excluding_h2_h10_db": 37.5212462922276,
+      "thd_h2_h10_projected_dbc": -58.678853627429234,
+      "sfdr_hann_bin_estimate_db": 51.05593638286523,
+      "residual_rms_codes": 5.058241543156314,
+      "nonharmonic_residual_rms_codes": 5.038978607659223,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.5001096606938604,
+      "bin8_244khz_peak_codes": 0.2973207484284958,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000809.84220581,
+          "sampled_alias_hz": 60000809.84220581,
+          "projected_power_codes2": 0.03862022647114469
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001214.76330872,
+          "sampled_alias_hz": 34998785.236691296,
+          "projected_power_codes2": 0.0004020766494555809
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001619.68441162,
+          "sampled_alias_hz": 4998380.315588385,
+          "projected_power_codes2": 0.0005248386983220504
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002024.6055145,
+          "sampled_alias_hz": 25002024.605514497,
+          "projected_power_codes2": 0.06701780443215512
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002429.52661744,
+          "sampled_alias_hz": 55002429.52661744,
+          "projected_power_codes2": 0.016673255730609224
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002834.44772032,
+          "sampled_alias_hz": 39997165.55227971,
+          "projected_power_codes2": 0.0025417607431278606
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003239.36882323,
+          "sampled_alias_hz": 9996760.63117677,
+          "projected_power_codes2": 0.01432272063524528
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003644.2899261,
+          "sampled_alias_hz": 20003644.28992611,
+          "projected_power_codes2": 0.018867259101920657
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004049.211029,
+          "sampled_alias_hz": 50004049.21102899,
+          "projected_power_codes2": 0.03553215800311232
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.5001096606938604
+        },
+        {
+          "hz": 29846191.40625,
+          "peak_codes": 0.6459975532436565
+        },
+        {
+          "hz": 30181884.765625,
+          "peak_codes": 0.5656335230472265
+        },
+        {
+          "hz": 518798.828125,
+          "peak_codes": 0.5219128829974368
+        },
+        {
+          "hz": 53833007.8125,
+          "peak_codes": 0.48708449990474567
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.934901213034364
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_03.csv",
+      "sha256": "F0568D1AB88DFC3480AEFDCFE4259FF8E44EE8570460AD2A11EC12159471724B",
+      "minimum": -497,
+      "maximum": 592,
+      "fitted_frequency_nominal_hz": 30000399.32157992,
+      "peak_dbfs": -23.744497928969967,
+      "peak_codes": 532.3105175571098,
+      "fit_sinad_db": 37.39649326307914,
+      "snr_excluding_h2_h10_db": 37.50289554956438,
+      "thd_h2_h10_projected_dbc": -53.557919294328514,
+      "sfdr_hann_bin_estimate_db": 52.79280697416726,
+      "residual_rms_codes": 5.079551714476125,
+      "nonharmonic_residual_rms_codes": 5.017706699619355,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.2204632269295312,
+      "bin8_244khz_peak_codes": 1.2204632269295312,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000798.64315984,
+          "sampled_alias_hz": 60000798.64315984,
+          "projected_power_codes2": 0.025120044277934996
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001197.96473977,
+          "sampled_alias_hz": 34998802.03526023,
+          "projected_power_codes2": 0.10591656305262458
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001597.28631967,
+          "sampled_alias_hz": 4998402.713680327,
+          "projected_power_codes2": 0.1235077901756369
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001996.60789958,
+          "sampled_alias_hz": 25001996.607899576,
+          "projected_power_codes2": 0.17711489186434948
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002395.92947954,
+          "sampled_alias_hz": 55002395.92947954,
+          "projected_power_codes2": 0.030241478987013504
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002795.25105944,
+          "sampled_alias_hz": 39997204.74894059,
+          "projected_power_codes2": 0.06853877898633486
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003194.57263935,
+          "sampled_alias_hz": 9996805.427360654,
+          "projected_power_codes2": 0.02856170317942458
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003593.8942193,
+          "sampled_alias_hz": 20003593.89421928,
+          "projected_power_codes2": 0.01675325519418537
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003993.21579915,
+          "sampled_alias_hz": 50003993.21579915,
+          "projected_power_codes2": 0.04871059091487231
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.2204632269295312
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.8911041935539669
+        },
+        {
+          "hz": 732421.875,
+          "peak_codes": 0.694258546095634
+        },
+        {
+          "hz": 10406494.140625,
+          "peak_codes": 0.5530683085438987
+        },
+        {
+          "hz": 1556396.484375,
+          "peak_codes": 0.5168714602259636
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.919683266292216
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_03.csv",
+      "sha256": "F0568D1AB88DFC3480AEFDCFE4259FF8E44EE8570460AD2A11EC12159471724B",
+      "minimum": -544,
+      "maximum": 568,
+      "fitted_frequency_nominal_hz": 30000406.0587931,
+      "peak_dbfs": -23.568812158912795,
+      "peak_codes": 543.1869602061363,
+      "fit_sinad_db": 37.706575420717606,
+      "snr_excluding_h2_h10_db": 37.768528760612014,
+      "thd_h2_h10_projected_dbc": -56.19471113860768,
+      "sfdr_hann_bin_estimate_db": 53.563346188261455,
+      "residual_rms_codes": 5.001560964363989,
+      "nonharmonic_residual_rms_codes": 4.966013545547072,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.1396776363043064,
+      "bin8_244khz_peak_codes": 1.1396776363043064,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000812.1175862,
+          "sampled_alias_hz": 60000812.117586195,
+          "projected_power_codes2": 0.13312423273100038
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001218.17637931,
+          "sampled_alias_hz": 34998781.82362068,
+          "projected_power_codes2": 0.020916589651740286
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001624.2351724,
+          "sampled_alias_hz": 4998375.764827609,
+          "projected_power_codes2": 0.03467331335421088
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002030.29396552,
+          "sampled_alias_hz": 25002030.29396552,
+          "projected_power_codes2": 0.026320022833596732
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002436.35275862,
+          "sampled_alias_hz": 55002436.352758616,
+          "projected_power_codes2": 0.04607342846138194
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002842.4115517,
+          "sampled_alias_hz": 39997157.588448286,
+          "projected_power_codes2": 0.048981595594195335
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003248.4703448,
+          "sampled_alias_hz": 9996751.529655218,
+          "projected_power_codes2": 0.004904867317162657
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003654.5291379,
+          "sampled_alias_hz": 20003654.52913791,
+          "projected_power_codes2": 0.0073226721181060125
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004060.58793104,
+          "sampled_alias_hz": 50004060.58793104,
+          "projected_power_codes2": 0.0320048236312432
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.1396776363043064
+        },
+        {
+          "hz": 61614990.234375,
+          "peak_codes": 0.5485781357851054
+        },
+        {
+          "hz": 30578613.28125,
+          "peak_codes": 0.532437479691375
+        },
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.5259479637543685
+        },
+        {
+          "hz": 30334472.65625,
+          "peak_codes": 0.5206784678160834
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.971191930351763
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_03.csv",
+      "sha256": "360C9FEB0B311257BFD8B83E56CC9FB2D554F9F1DAEF666D21DC85BB1D6976AD",
+      "minimum": -510,
+      "maximum": 609,
+      "fitted_frequency_nominal_hz": 30000390.52891989,
+      "peak_dbfs": -23.532095689531776,
+      "peak_codes": 545.4879472696854,
+      "fit_sinad_db": 37.448434934025805,
+      "snr_excluding_h2_h10_db": 37.54810750806004,
+      "thd_h2_h10_projected_dbc": -53.89026228049178,
+      "sfdr_hann_bin_estimate_db": 51.05079588311775,
+      "residual_rms_codes": 5.1742619890284605,
+      "nonharmonic_residual_rms_codes": 5.1152255232992,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.528429336864922,
+      "bin8_244khz_peak_codes": 0.6179433451758034,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000781.05783978,
+          "sampled_alias_hz": 60000781.05783978,
+          "projected_power_codes2": 0.21202545277070828
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001171.58675966,
+          "sampled_alias_hz": 34998828.41324034,
+          "projected_power_codes2": 0.09864596883667079
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001562.11567956,
+          "sampled_alias_hz": 4998437.884320438,
+          "projected_power_codes2": 0.00266377585290714
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001952.64459944,
+          "sampled_alias_hz": 25001952.644599438,
+          "projected_power_codes2": 0.07259923971390658
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002343.1735193,
+          "sampled_alias_hz": 55002343.17351931,
+          "projected_power_codes2": 0.043661082979342736
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002733.70243922,
+          "sampled_alias_hz": 39997266.29756081,
+          "projected_power_codes2": 0.05554062999467399
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003124.23135912,
+          "sampled_alias_hz": 9996875.768640876,
+          "projected_power_codes2": 0.002893425939702454
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003514.760279,
+          "sampled_alias_hz": 20003514.760279,
+          "projected_power_codes2": 0.027206017463264745
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003905.2891989,
+          "sampled_alias_hz": 50003905.289198875,
+          "projected_power_codes2": 0.0922193833420012
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.528429336864922
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.6179433451758034
+        },
+        {
+          "hz": 49987792.96875,
+          "peak_codes": 0.5475318791706111
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.533696042903482
+        },
+        {
+          "hz": 62347412.109375,
+          "peak_codes": 0.5268063714056003
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.928311450834852
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_03.csv",
+      "sha256": "360C9FEB0B311257BFD8B83E56CC9FB2D554F9F1DAEF666D21DC85BB1D6976AD",
+      "minimum": -495,
+      "maximum": 598,
+      "fitted_frequency_nominal_hz": 30000385.39869781,
+      "peak_dbfs": -23.687596739272884,
+      "peak_codes": 535.8091264306952,
+      "fit_sinad_db": 37.37056029265814,
+      "snr_excluding_h2_h10_db": 37.445747704625056,
+      "thd_h2_h10_projected_dbc": -55.02449151298868,
+      "sfdr_hann_bin_estimate_db": 49.9436107930226,
+      "residual_rms_codes": 5.128225267784312,
+      "nonharmonic_residual_rms_codes": 5.084025540059873,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.705412991450297,
+      "bin8_244khz_peak_codes": 0.25338492902091025,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000770.79739562,
+          "sampled_alias_hz": 60000770.79739562,
+          "projected_power_codes2": 0.3041254064400719
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001156.19609343,
+          "sampled_alias_hz": 34998843.80390656,
+          "projected_power_codes2": 0.0485362665803032
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001541.59479123,
+          "sampled_alias_hz": 4998458.405208766,
+          "projected_power_codes2": 0.009481373219729573
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001926.99348906,
+          "sampled_alias_hz": 25001926.993489057,
+          "projected_power_codes2": 0.05233684152399384
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002312.39218685,
+          "sampled_alias_hz": 55002312.39218685,
+          "projected_power_codes2": 0.0019482081488972325
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002697.79088464,
+          "sampled_alias_hz": 39997302.209115386,
+          "projected_power_codes2": 0.017134485206831442
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003083.18958247,
+          "sampled_alias_hz": 9996916.810417533,
+          "projected_power_codes2": 0.0048667882536336995
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003468.58828026,
+          "sampled_alias_hz": 20003468.58828026,
+          "projected_power_codes2": 0.010751418179372293
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003853.9869781,
+          "sampled_alias_hz": 50003853.98697811,
+          "projected_power_codes2": 0.002197917607564971
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.705412991450297
+        },
+        {
+          "hz": 122070.3125,
+          "peak_codes": 1.1278590539451003
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.8863832392705908
+        },
+        {
+          "hz": 335693.359375,
+          "peak_codes": 0.5059047010491384
+        },
+        {
+          "hz": 41656494.140625,
+          "peak_codes": 0.5044189151065038
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.9153754638967015
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_04.csv",
+      "sha256": "FC83E31D4BA3AF8B1627F874268C9D7DB5EAD02E615E1E2C41CF14C7897E89DC",
+      "minimum": -494,
+      "maximum": 593,
+      "fitted_frequency_nominal_hz": 30000389.59726646,
+      "peak_dbfs": -23.73891429351136,
+      "peak_codes": 532.6528179480455,
+      "fit_sinad_db": 37.29320106688827,
+      "snr_excluding_h2_h10_db": 37.336577864263134,
+      "thd_h2_h10_projected_dbc": -57.320139689472356,
+      "sfdr_hann_bin_estimate_db": 53.508696697765416,
+      "residual_rms_codes": 5.143623570332065,
+      "nonharmonic_residual_rms_codes": 5.118000664180327,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.1246293001561964,
+      "bin8_244khz_peak_codes": 1.1246293001561964,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000779.19453292,
+          "sampled_alias_hz": 60000779.19453293,
+          "projected_power_codes2": 0.010726137852879947
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001168.79179938,
+          "sampled_alias_hz": 34998831.20820063,
+          "projected_power_codes2": 0.027469524534328802
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001558.38906585,
+          "sampled_alias_hz": 4998441.610934138,
+          "projected_power_codes2": 0.02766248571416863
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001947.98633233,
+          "sampled_alias_hz": 25001947.986332327,
+          "projected_power_codes2": 0.10003091245751469
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002337.58359876,
+          "sampled_alias_hz": 55002337.58359876,
+          "projected_power_codes2": 0.014949123164314567
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002727.1808652,
+          "sampled_alias_hz": 39997272.81913483,
+          "projected_power_codes2": 0.054278171582853224
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003116.7781317,
+          "sampled_alias_hz": 9996883.221868277,
+          "projected_power_codes2": 0.0007938877317431722
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003506.37539816,
+          "sampled_alias_hz": 20003506.37539816,
+          "projected_power_codes2": 0.019995606938713932
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003895.97266465,
+          "sampled_alias_hz": 50003895.972664654,
+          "projected_power_codes2": 0.007026784748784128
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.1246293001561964
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.8082040099446399
+        },
+        {
+          "hz": 457763.671875,
+          "peak_codes": 0.5957600114414292
+        },
+        {
+          "hz": 29876708.984375,
+          "peak_codes": 0.5031467793442261
+        },
+        {
+          "hz": 3845214.84375,
+          "peak_codes": 0.4989731467479481
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.902525094167488
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_04.csv",
+      "sha256": "FC83E31D4BA3AF8B1627F874268C9D7DB5EAD02E615E1E2C41CF14C7897E89DC",
+      "minimum": -541,
+      "maximum": 568,
+      "fitted_frequency_nominal_hz": 30000389.47953116,
+      "peak_dbfs": -23.567953138395097,
+      "peak_codes": 543.2406831795327,
+      "fit_sinad_db": 37.50853671353978,
+      "snr_excluding_h2_h10_db": 37.58640450168071,
+      "thd_h2_h10_projected_dbc": -55.011677161953685,
+      "sfdr_hann_bin_estimate_db": 52.89405129506419,
+      "residual_rms_codes": 5.117412825013496,
+      "nonharmonic_residual_rms_codes": 5.07174096020586,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.2310897685691862,
+      "bin8_244khz_peak_codes": 1.2310897685691862,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000778.95906232,
+          "sampled_alias_hz": 60000778.95906232,
+          "projected_power_codes2": 0.16681445240489584
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001168.43859349,
+          "sampled_alias_hz": 34998831.56140649,
+          "projected_power_codes2": 0.05911626270534863
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001557.91812465,
+          "sampled_alias_hz": 4998442.081875354,
+          "projected_power_codes2": 0.015480871342021928
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001947.39765579,
+          "sampled_alias_hz": 25001947.397655785,
+          "projected_power_codes2": 0.039110933397127824
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002336.87718698,
+          "sampled_alias_hz": 55002336.877186984,
+          "projected_power_codes2": 0.031656366879874095
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002726.35671812,
+          "sampled_alias_hz": 39997273.64328188,
+          "projected_power_codes2": 0.05922904888715292
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003115.8362493,
+          "sampled_alias_hz": 9996884.163750708,
+          "projected_power_codes2": 0.035532138029770885
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003505.31578046,
+          "sampled_alias_hz": 20003505.31578046,
+          "projected_power_codes2": 0.009656073289549243
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003894.79531157,
+          "sampled_alias_hz": 50003894.79531157,
+          "projected_power_codes2": 0.0487615072470125
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.2310897685691862
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.124035793173231
+        },
+        {
+          "hz": 34942626.953125,
+          "peak_codes": 0.6523281279390727
+        },
+        {
+          "hz": 30151367.1875,
+          "peak_codes": 0.5473754966164632
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.5387579166706581
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.9382951351395
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_04.csv",
+      "sha256": "72B7BDC6AB0419A984C393E52E06AA37C461125205E8ED39A7C93E7B35009AA2",
+      "minimum": -513,
+      "maximum": 604,
+      "fitted_frequency_nominal_hz": 30000406.38092488,
+      "peak_dbfs": -23.530729144471444,
+      "peak_codes": 545.5737752658092,
+      "fit_sinad_db": 37.4864529145523,
+      "snr_excluding_h2_h10_db": 37.53850087735901,
+      "thd_h2_h10_projected_dbc": -56.726256662728865,
+      "sfdr_hann_bin_estimate_db": 53.4422343325339,
+      "residual_rms_codes": 5.152474402115111,
+      "nonharmonic_residual_rms_codes": 5.12169184300021,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.1607582251907145,
+      "bin8_244khz_peak_codes": 0.8134370334813855,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000812.76184976,
+          "sampled_alias_hz": 60000812.76184976,
+          "projected_power_codes2": 0.017353423492439405
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001219.14277464,
+          "sampled_alias_hz": 34998780.85722536,
+          "projected_power_codes2": 0.017239568869118458
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001625.52369952,
+          "sampled_alias_hz": 4998374.476300478,
+          "projected_power_codes2": 0.02951461665359023
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002031.9046244,
+          "sampled_alias_hz": 25002031.904624403,
+          "projected_power_codes2": 0.030738222746448753
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002438.28554928,
+          "sampled_alias_hz": 55002438.28554928,
+          "projected_power_codes2": 0.023005345984640088
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002844.66647416,
+          "sampled_alias_hz": 39997155.33352584,
+          "projected_power_codes2": 0.016810826491162657
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003251.04739904,
+          "sampled_alias_hz": 9996748.952600956,
+          "projected_power_codes2": 0.040508847484904575
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003657.4283239,
+          "sampled_alias_hz": 20003657.428323925,
+          "projected_power_codes2": 0.08348795853569915
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004063.8092488,
+          "sampled_alias_hz": 50004063.809248805,
+          "projected_power_codes2": 0.057606319538568984
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.1607582251907145
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.8134370334813855
+        },
+        {
+          "hz": 29876708.984375,
+          "peak_codes": 0.6427043747452382
+        },
+        {
+          "hz": 366210.9375,
+          "peak_codes": 0.5414068659472688
+        },
+        {
+          "hz": 48187255.859375,
+          "peak_codes": 0.5047726843277056
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.934626729992077
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_04.csv",
+      "sha256": "72B7BDC6AB0419A984C393E52E06AA37C461125205E8ED39A7C93E7B35009AA2",
+      "minimum": -499,
+      "maximum": 597,
+      "fitted_frequency_nominal_hz": 30000405.102000188,
+      "peak_dbfs": -23.69274782333594,
+      "peak_codes": 535.4914641377678,
+      "fit_sinad_db": 37.53240569631873,
+      "snr_excluding_h2_h10_db": 37.59055322873818,
+      "thd_h2_h10_projected_dbc": -56.29397724164627,
+      "sfdr_hann_bin_estimate_db": 49.181529723323536,
+      "residual_rms_codes": 5.030570848641845,
+      "nonharmonic_residual_rms_codes": 4.997006256440998,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.8606987518156743,
+      "bin8_244khz_peak_codes": 0.5095880716400742,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000810.204000376,
+          "sampled_alias_hz": 60000810.20400038,
+          "projected_power_codes2": 0.2178190581694501
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001215.30600056,
+          "sampled_alias_hz": 34998784.69399944,
+          "projected_power_codes2": 0.03302298280515444
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001620.40800075,
+          "sampled_alias_hz": 4998379.591999233,
+          "projected_power_codes2": 0.0028217932453753025
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002025.51000094,
+          "sampled_alias_hz": 25002025.510000944,
+          "projected_power_codes2": 0.022284648816507293
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002430.61200112,
+          "sampled_alias_hz": 55002430.61200112,
+          "projected_power_codes2": 0.005236076999258238
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002835.7140013,
+          "sampled_alias_hz": 39997164.2859987,
+          "projected_power_codes2": 0.00969508228992081
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003240.8160015,
+          "sampled_alias_hz": 9996759.183998466,
+          "projected_power_codes2": 0.004585335393610553
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003645.9180017,
+          "sampled_alias_hz": 20003645.91800171,
+          "projected_power_codes2": 0.026678834092264687
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004051.0200019,
+          "sampled_alias_hz": 50004051.02000189,
+          "projected_power_codes2": 0.01442772448311885
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.8606987518156743
+        },
+        {
+          "hz": 396728.515625,
+          "peak_codes": 0.7349023664802387
+        },
+        {
+          "hz": 274658.203125,
+          "peak_codes": 0.7203741320072562
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.6767564420078619
+        },
+        {
+          "hz": 30822753.90625,
+          "peak_codes": 0.5173447319831219
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.942260082444973
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_05.csv",
+      "sha256": "1EF76530CC0C72B5FF96C4C4F2182186E05251D4923B8D4C06DABFA69BB76E79",
+      "minimum": -496,
+      "maximum": 595,
+      "fitted_frequency_nominal_hz": 30000399.705233395,
+      "peak_dbfs": -23.743033862699892,
+      "peak_codes": 532.4002497079315,
+      "fit_sinad_db": 37.54055285741994,
+      "snr_excluding_h2_h10_db": 37.62945368641647,
+      "thd_h2_h10_projected_dbc": -54.47371245188042,
+      "sfdr_hann_bin_estimate_db": 54.20063126015861,
+      "residual_rms_codes": 4.996841913858105,
+      "nonharmonic_residual_rms_codes": 4.94595964264551,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.038022309221081,
+      "bin8_244khz_peak_codes": 1.038022309221081,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000799.41046679,
+          "sampled_alias_hz": 60000799.41046679,
+          "projected_power_codes2": 0.004161443075395214
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001199.11570019,
+          "sampled_alias_hz": 34998800.884299815,
+          "projected_power_codes2": 0.14627604382155082
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001598.82093358,
+          "sampled_alias_hz": 4998401.17906642,
+          "projected_power_codes2": 0.05815466257732718
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001998.52616698,
+          "sampled_alias_hz": 25001998.526166975,
+          "projected_power_codes2": 0.18049588377184628
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002398.23140037,
+          "sampled_alias_hz": 55002398.23140037,
+          "projected_power_codes2": 0.011299735905444482
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002797.9366338,
+          "sampled_alias_hz": 39997202.063366175,
+          "projected_power_codes2": 0.0895024656842636
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003197.64186716,
+          "sampled_alias_hz": 9996802.35813284,
+          "projected_power_codes2": 0.005149120259177652
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003597.34710056,
+          "sampled_alias_hz": 20003597.347100556,
+          "projected_power_codes2": 0.007774862394415629
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003997.05233395,
+          "sampled_alias_hz": 50003997.05233395,
+          "projected_power_codes2": 0.0030981079216045194
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.038022309221081
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.6112613715916517
+        },
+        {
+          "hz": 24993896.484375,
+          "peak_codes": 0.5849459797393479
+        },
+        {
+          "hz": 35003662.109375,
+          "peak_codes": 0.5845942269860259
+        },
+        {
+          "hz": 31311035.15625,
+          "peak_codes": 0.5321401187896262
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.943613431465107
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_05.csv",
+      "sha256": "1EF76530CC0C72B5FF96C4C4F2182186E05251D4923B8D4C06DABFA69BB76E79",
+      "minimum": -541,
+      "maximum": 569,
+      "fitted_frequency_nominal_hz": 30000404.052611466,
+      "peak_dbfs": -23.56924225924991,
+      "peak_codes": 543.1600638120635,
+      "fit_sinad_db": 37.743625951646884,
+      "snr_excluding_h2_h10_db": 37.80922802860212,
+      "thd_h2_h10_projected_dbc": -55.98505292057367,
+      "sfdr_hann_bin_estimate_db": 57.07691538419061,
+      "residual_rms_codes": 4.980025141129234,
+      "nonharmonic_residual_rms_codes": 4.942554096736396,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 0.7604699568206811,
+      "bin8_244khz_peak_codes": 0.7604699568206811,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000808.10522293,
+          "sampled_alias_hz": 60000808.10522294,
+          "projected_power_codes2": 0.11881779478267551
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001212.1578344,
+          "sampled_alias_hz": 34998787.84216559,
+          "projected_power_codes2": 0.07299072561026668
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001616.21044587,
+          "sampled_alias_hz": 4998383.789554119,
+          "projected_power_codes2": 0.020972143259667488
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002020.26305732,
+          "sampled_alias_hz": 25002020.26305732,
+          "projected_power_codes2": 0.01249391786661172
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002424.3156688,
+          "sampled_alias_hz": 55002424.31566879,
+          "projected_power_codes2": 0.02305075404422849
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002828.36828026,
+          "sampled_alias_hz": 39997171.63171971,
+          "projected_power_codes2": 0.002395390798192598
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003232.42089173,
+          "sampled_alias_hz": 9996767.579108238,
+          "projected_power_codes2": 0.01821324282403944
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003636.4735032,
+          "sampled_alias_hz": 20003636.473503172,
+          "projected_power_codes2": 0.05514278571630231
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004040.52611464,
+          "sampled_alias_hz": 50004040.52611464,
+          "projected_power_codes2": 0.047732652211525506
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.7604699568206811
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.6789405185928129
+        },
+        {
+          "hz": 29724121.09375,
+          "peak_codes": 0.5480345763470172
+        },
+        {
+          "hz": 732421.875,
+          "peak_codes": 0.5194596408526219
+        },
+        {
+          "hz": 4058837.890625,
+          "peak_codes": 0.49650016540432745
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.977346503595829
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_05.csv",
+      "sha256": "4BBA4788E52254811F10A25A37FE9A01FEE4FA120A11C1FAD1E11B2A30423FA8",
+      "minimum": -507,
+      "maximum": 604,
+      "fitted_frequency_nominal_hz": 30000396.001105137,
+      "peak_dbfs": -23.535951417036763,
+      "peak_codes": 545.2458550702399,
+      "fit_sinad_db": 37.66528649958743,
+      "snr_excluding_h2_h10_db": 37.748819578297976,
+      "thd_h2_h10_projected_dbc": -54.86624432526612,
+      "sfdr_hann_bin_estimate_db": 55.780463864358964,
+      "residual_rms_codes": 5.044441035955807,
+      "nonharmonic_residual_rms_codes": 4.996160667275762,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 0.8862763890021916,
+      "bin8_244khz_peak_codes": 0.5538444183749044,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000792.002210274,
+          "sampled_alias_hz": 60000792.002210274,
+          "projected_power_codes2": 0.19275916695173434
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001188.00331542,
+          "sampled_alias_hz": 34998811.99668458,
+          "projected_power_codes2": 0.07250015692031553
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001584.00442055,
+          "sampled_alias_hz": 4998415.995579451,
+          "projected_power_codes2": 0.0282607594491691
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001980.00552568,
+          "sampled_alias_hz": 25001980.00552568,
+          "projected_power_codes2": 0.061174865199681454
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002376.00663084,
+          "sampled_alias_hz": 55002376.00663084,
+          "projected_power_codes2": 0.03460637311933992
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002772.00773597,
+          "sampled_alias_hz": 39997227.99226403,
+          "projected_power_codes2": 0.04079358398664416
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003168.0088411,
+          "sampled_alias_hz": 9996831.991158903,
+          "projected_power_codes2": 0.006718896572639043
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003564.0099462,
+          "sampled_alias_hz": 20003564.009946227,
+          "projected_power_codes2": 0.01855113755533392
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003960.01105136,
+          "sampled_alias_hz": 50003960.01105136,
+          "projected_power_codes2": 0.02939901224664433
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.8862763890021916
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.6508470877696323
+        },
+        {
+          "hz": 29754638.671875,
+          "peak_codes": 0.5620753663614271
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.5538444183749044
+        },
+        {
+          "hz": 35034179.6875,
+          "peak_codes": 0.5161944909086099
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.964333305579308
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_05.csv",
+      "sha256": "4BBA4788E52254811F10A25A37FE9A01FEE4FA120A11C1FAD1E11B2A30423FA8",
+      "minimum": -495,
+      "maximum": 604,
+      "fitted_frequency_nominal_hz": 30000399.002102185,
+      "peak_dbfs": -23.687035147459813,
+      "peak_codes": 535.8437706363156,
+      "fit_sinad_db": 37.15403120372366,
+      "snr_excluding_h2_h10_db": 37.17559039676361,
+      "thd_h2_h10_projected_dbc": -60.206324442046586,
+      "sfdr_hann_bin_estimate_db": 49.63811339558467,
+      "residual_rms_codes": 5.258012669622614,
+      "nonharmonic_residual_rms_codes": 5.244977972203731,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.7665767748585264,
+      "bin8_244khz_peak_codes": 0.42885986450161584,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000798.00420437,
+          "sampled_alias_hz": 60000798.00420436,
+          "projected_power_codes2": 0.052783654892673455
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001197.00630654,
+          "sampled_alias_hz": 34998802.99369347,
+          "projected_power_codes2": 0.002012442449050523
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001596.00840874,
+          "sampled_alias_hz": 4998403.991591275,
+          "projected_power_codes2": 0.004285564717699754
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001995.01051092,
+          "sampled_alias_hz": 25001995.01051092,
+          "projected_power_codes2": 0.023794342645461777
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002394.0126131,
+          "sampled_alias_hz": 55002394.01261309,
+          "projected_power_codes2": 0.008490659481383075
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002793.01471528,
+          "sampled_alias_hz": 39997206.985284686,
+          "projected_power_codes2": 0.015981399969958773
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003192.01681748,
+          "sampled_alias_hz": 9996807.98318255,
+          "projected_power_codes2": 0.014126205459857676
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003591.01891965,
+          "sampled_alias_hz": 20003591.018919647,
+          "projected_power_codes2": 0.0009594610777936972
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003990.02102184,
+          "sampled_alias_hz": 50003990.02102184,
+          "projected_power_codes2": 0.014469574315683093
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.7665767748585264
+        },
+        {
+          "hz": 152587.890625,
+          "peak_codes": 1.0091544054776556
+        },
+        {
+          "hz": 50781250.0,
+          "peak_codes": 0.5238208244553546
+        },
+        {
+          "hz": 6378173.828125,
+          "peak_codes": 0.48993456808962144
+        },
+        {
+          "hz": 25512695.3125,
+          "peak_codes": 0.47830339311262743
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.879407176698283
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_06.csv",
+      "sha256": "A9EF3E77383725A2D00790E0D035EA01E1A5E63057AE3658990CC8FF0B155C83",
+      "minimum": -501,
+      "maximum": 593,
+      "fitted_frequency_nominal_hz": 30000401.026474927,
+      "peak_dbfs": -23.742393546357047,
+      "peak_codes": 532.4394992449318,
+      "fit_sinad_db": 37.571109627556844,
+      "snr_excluding_h2_h10_db": 37.65159433204878,
+      "thd_h2_h10_projected_dbc": -54.931999406066026,
+      "sfdr_hann_bin_estimate_db": 54.71835493317256,
+      "residual_rms_codes": 4.97966110055964,
+      "nonharmonic_residual_rms_codes": 4.933731965157214,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 0.9780307727852735,
+      "bin8_244khz_peak_codes": 0.9780307727852735,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000802.05294985,
+          "sampled_alias_hz": 60000802.052949846,
+          "projected_power_codes2": 0.026055650370564717
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001203.07942477,
+          "sampled_alias_hz": 34998796.92057523,
+          "projected_power_codes2": 0.06595693419522053
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001604.1058997,
+          "sampled_alias_hz": 4998395.894100308,
+          "projected_power_codes2": 0.04744153132181742
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002005.13237464,
+          "sampled_alias_hz": 25002005.132374644,
+          "projected_power_codes2": 0.12516532240362407
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002406.15884954,
+          "sampled_alias_hz": 55002406.15884954,
+          "projected_power_codes2": 0.016964357148075905
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002807.1853245,
+          "sampled_alias_hz": 39997192.81467551,
+          "projected_power_codes2": 0.04430560570880566
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003208.2117994,
+          "sampled_alias_hz": 9996791.788200617,
+          "projected_power_codes2": 0.011277980504402147
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003609.23827434,
+          "sampled_alias_hz": 20003609.238274336,
+          "projected_power_codes2": 0.037384472098197355
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004010.2647493,
+          "sampled_alias_hz": 50004010.26474929,
+          "projected_power_codes2": 0.08076171866207732
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.9780307727852735
+        },
+        {
+          "hz": 91552.734375,
+          "peak_codes": 0.6285489632742111
+        },
+        {
+          "hz": 49987792.96875,
+          "peak_codes": 0.5071232988515643
+        },
+        {
+          "hz": 29632568.359375,
+          "peak_codes": 0.4979667684578423
+        },
+        {
+          "hz": 35369873.046875,
+          "peak_codes": 0.495940399427319
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.948689306903131
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_06.csv",
+      "sha256": "A9EF3E77383725A2D00790E0D035EA01E1A5E63057AE3658990CC8FF0B155C83",
+      "minimum": -544,
+      "maximum": 571,
+      "fitted_frequency_nominal_hz": 30000401.191835154,
+      "peak_dbfs": -23.56973050950051,
+      "peak_codes": 543.129532617814,
+      "fit_sinad_db": 37.80251347138981,
+      "snr_excluding_h2_h10_db": 37.873866468041705,
+      "thd_h2_h10_projected_dbc": -55.68186206541408,
+      "sfdr_hann_bin_estimate_db": 58.010143379067344,
+      "residual_rms_codes": 4.946098338341324,
+      "nonharmonic_residual_rms_codes": 4.905633477316049,
+      "largest_residual_bin_hz": 59997558.59375,
+      "largest_residual_bin_peak_codes": 0.6829615423657204,
+      "bin8_244khz_peak_codes": 0.5031799398351181,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000802.38367031,
+          "sampled_alias_hz": 60000802.3836703,
+          "projected_power_codes2": 0.17500667733145878
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001203.57550547,
+          "sampled_alias_hz": 34998796.424494535,
+          "projected_power_codes2": 0.05066019392986344
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001604.76734062,
+          "sampled_alias_hz": 4998395.2326593995,
+          "projected_power_codes2": 0.023530686059355987
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002005.9591758,
+          "sampled_alias_hz": 25002005.959175795,
+          "projected_power_codes2": 0.07261389562458775
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002407.15101093,
+          "sampled_alias_hz": 55002407.15101093,
+          "projected_power_codes2": 0.025246560019910384
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002808.34284607,
+          "sampled_alias_hz": 39997191.657153964,
+          "projected_power_codes2": 0.014361127606074178
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003209.53468123,
+          "sampled_alias_hz": 9996790.465318799,
+          "projected_power_codes2": 0.008397451706254638
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003610.7265164,
+          "sampled_alias_hz": 20003610.726516426,
+          "projected_power_codes2": 0.010938915833810615
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004011.9183516,
+          "sampled_alias_hz": 50004011.91835159,
+          "projected_power_codes2": 0.017893450667539723
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.6829615423657204
+        },
+        {
+          "hz": 122070.3125,
+          "peak_codes": 0.6051043139932628
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.6032261788282187
+        },
+        {
+          "hz": 52490234.375,
+          "peak_codes": 0.5633813053710334
+        },
+        {
+          "hz": 3234863.28125,
+          "peak_codes": 0.5110012162998316
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.98712848361957
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_06.csv",
+      "sha256": "B778409FA8F99DC9D8D6718D85A935021323FBB0C396D3D9962DC5F857FEF06E",
+      "minimum": -515,
+      "maximum": 605,
+      "fitted_frequency_nominal_hz": 30000400.337240484,
+      "peak_dbfs": -23.52873108062451,
+      "peak_codes": 545.6992910933332,
+      "fit_sinad_db": 37.4368832412932,
+      "snr_excluding_h2_h10_db": 37.46907446342248,
+      "thd_h2_h10_projected_dbc": -58.75343737476534,
+      "sfdr_hann_bin_estimate_db": 52.569387926571935,
+      "residual_rms_codes": 5.18315539721186,
+      "nonharmonic_residual_rms_codes": 5.163981391359744,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.283760454229612,
+      "bin8_244khz_peak_codes": 0.40726599248741624,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000800.67448097,
+          "sampled_alias_hz": 60000800.674480975,
+          "projected_power_codes2": 0.01867900349729534
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001201.01172145,
+          "sampled_alias_hz": 34998798.98827857,
+          "projected_power_codes2": 0.007013508018420081
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001601.34896193,
+          "sampled_alias_hz": 4998398.651038051,
+          "projected_power_codes2": 0.012033330174734966
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002001.68620244,
+          "sampled_alias_hz": 25002001.686202437,
+          "projected_power_codes2": 0.04772914171981728
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002402.0234429,
+          "sampled_alias_hz": 55002402.023442894,
+          "projected_power_codes2": 0.025832444502216508
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002802.36068335,
+          "sampled_alias_hz": 39997197.63931668,
+          "projected_power_codes2": 0.006024011414068058
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003202.69792387,
+          "sampled_alias_hz": 9996797.302076101,
+          "projected_power_codes2": 0.013096702171438514
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003603.03516436,
+          "sampled_alias_hz": 20003603.035164356,
+          "projected_power_codes2": 0.029243039113370572
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004003.3724049,
+          "sampled_alias_hz": 50004003.37240487,
+          "projected_power_codes2": 0.03874488072535146
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.283760454229612
+        },
+        {
+          "hz": 152587.890625,
+          "peak_codes": 0.6190837013647075
+        },
+        {
+          "hz": 274658.203125,
+          "peak_codes": 0.5723031437410172
+        },
+        {
+          "hz": 29846191.40625,
+          "peak_codes": 0.5410917375533024
+        },
+        {
+          "hz": 11749267.578125,
+          "peak_codes": 0.5210411249071577
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.926392564998872
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_06.csv",
+      "sha256": "B778409FA8F99DC9D8D6718D85A935021323FBB0C396D3D9962DC5F857FEF06E",
+      "minimum": -496,
+      "maximum": 597,
+      "fitted_frequency_nominal_hz": 30000402.937406708,
+      "peak_dbfs": -23.691054876723683,
+      "peak_codes": 535.5958457096303,
+      "fit_sinad_db": 37.3456601146733,
+      "snr_excluding_h2_h10_db": 37.39631110094864,
+      "thd_h2_h10_projected_dbc": -56.70292504340338,
+      "sfdr_hann_bin_estimate_db": 49.6279530507725,
+      "residual_rms_codes": 5.140900474802607,
+      "nonharmonic_residual_rms_codes": 5.111009014228445,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.7678261234797916,
+      "bin8_244khz_peak_codes": 0.26736522425560116,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000805.874813415,
+          "sampled_alias_hz": 60000805.87481341,
+          "projected_power_codes2": 0.1580366914242947
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001208.81222013,
+          "sampled_alias_hz": 34998791.18777987,
+          "projected_power_codes2": 0.007579105690294609
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001611.74962683,
+          "sampled_alias_hz": 4998388.250373185,
+          "projected_power_codes2": 0.010037423410159414
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002014.68703353,
+          "sampled_alias_hz": 25002014.687033534,
+          "projected_power_codes2": 0.08362264250279725
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002417.62444025,
+          "sampled_alias_hz": 55002417.62444025,
+          "projected_power_codes2": 0.010008966563889998
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002820.56184694,
+          "sampled_alias_hz": 39997179.43815303,
+          "projected_power_codes2": 0.012045542703696033
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003223.49925366,
+          "sampled_alias_hz": 9996776.50074637,
+          "projected_power_codes2": 0.01075479457335373
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003626.43666035,
+          "sampled_alias_hz": 20003626.43666035,
+          "projected_power_codes2": 0.007370151225916652
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004029.37406707,
+          "sampled_alias_hz": 50004029.37406707,
+          "projected_power_codes2": 0.00698923020684597
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.7678261234797916
+        },
+        {
+          "hz": 152587.890625,
+          "peak_codes": 0.8673740653777292
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.5737677725708249
+        },
+        {
+          "hz": 305175.78125,
+          "peak_codes": 0.5608432827529244
+        },
+        {
+          "hz": 2380371.09375,
+          "peak_codes": 0.5175050902130727
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.911239221706529
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_07.csv",
+      "sha256": "C5298CE195436678655EBE8F717BADF9B3E1B617275FE547AA0CF52AF5CF57C1",
+      "minimum": -495,
+      "maximum": 592,
+      "fitted_frequency_nominal_hz": 30000398.462690912,
+      "peak_dbfs": -23.743763778337147,
+      "peak_codes": 532.3555115226732,
+      "fit_sinad_db": 37.457849346918465,
+      "snr_excluding_h2_h10_db": 37.5194222005898,
+      "thd_h2_h10_projected_dbc": -55.97254969367606,
+      "sfdr_hann_bin_estimate_db": 54.440954229948,
+      "residual_rms_codes": 5.044223133470688,
+      "nonharmonic_residual_rms_codes": 5.008591900355574,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.0096109291643685,
+      "bin8_244khz_peak_codes": 1.0096109291643685,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000796.925381824,
+          "sampled_alias_hz": 60000796.925381824,
+          "projected_power_codes2": 0.0015988059205683
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001195.38807273,
+          "sampled_alias_hz": 34998804.61192727,
+          "projected_power_codes2": 0.07735112411162415
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001593.85076365,
+          "sampled_alias_hz": 4998406.149236351,
+          "projected_power_codes2": 0.10042069449077812
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001992.31345457,
+          "sampled_alias_hz": 25001992.31345457,
+          "projected_power_codes2": 0.10490221295104049
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002390.77614546,
+          "sampled_alias_hz": 55002390.77614546,
+          "projected_power_codes2": 0.015362318326030161
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002789.23883635,
+          "sampled_alias_hz": 39997210.76116365,
+          "projected_power_codes2": 0.03730817226280619
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003187.7015273,
+          "sampled_alias_hz": 9996812.298472703,
+          "projected_power_codes2": 0.005354830688812644
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003586.1642182,
+          "sampled_alias_hz": 20003586.164218187,
+          "projected_power_codes2": 0.007964303135324232
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003984.62690914,
+          "sampled_alias_hz": 50003984.62690914,
+          "projected_power_codes2": 0.007931734046407417
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.0096109291643685
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.9955520626984842
+        },
+        {
+          "hz": 29785156.25,
+          "peak_codes": 0.624151604640741
+        },
+        {
+          "hz": 5004882.8125,
+          "peak_codes": 0.5311596089939825
+        },
+        {
+          "hz": 30364990.234375,
+          "peak_codes": 0.5077265646693708
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.929875306797088
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_07.csv",
+      "sha256": "C5298CE195436678655EBE8F717BADF9B3E1B617275FE547AA0CF52AF5CF57C1",
+      "minimum": -538,
+      "maximum": 569,
+      "fitted_frequency_nominal_hz": 30000391.490007132,
+      "peak_dbfs": -23.567703366396444,
+      "peak_codes": 543.2563048680142,
+      "fit_sinad_db": 37.734739599229876,
+      "snr_excluding_h2_h10_db": 37.793629071255204,
+      "thd_h2_h10_projected_dbc": -56.44161756961506,
+      "sfdr_hann_bin_estimate_db": 54.53824850681975,
+      "residual_rms_codes": 4.986006008430326,
+      "nonharmonic_residual_rms_codes": 4.952315718671595,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.0188080080920991,
+      "bin8_244khz_peak_codes": 1.0188080080920991,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000782.980014265,
+          "sampled_alias_hz": 60000782.980014265,
+          "projected_power_codes2": 0.1181604711064707
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001174.4700214,
+          "sampled_alias_hz": 34998825.5299786,
+          "projected_power_codes2": 0.008975981064846148
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001565.96002853,
+          "sampled_alias_hz": 4998434.039971471,
+          "projected_power_codes2": 0.06867770560979757
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001957.45003566,
+          "sampled_alias_hz": 25001957.45003566,
+          "projected_power_codes2": 0.03522377214180002
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002348.9400428,
+          "sampled_alias_hz": 55002348.940042794,
+          "projected_power_codes2": 0.0463181582369042
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002740.43004993,
+          "sampled_alias_hz": 39997259.569950104,
+          "projected_power_codes2": 0.02911906492405055
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003131.92005706,
+          "sampled_alias_hz": 9996868.079942942,
+          "projected_power_codes2": 0.006266944470595194
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003523.41006416,
+          "sampled_alias_hz": 20003523.41006416,
+          "projected_power_codes2": 0.010054864328643841
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003914.9000713,
+          "sampled_alias_hz": 50003914.90007132,
+          "projected_power_codes2": 0.012027976818453887
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.0188080080920991
+        },
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.7534530967894534
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.5377836923594166
+        },
+        {
+          "hz": 43823242.1875,
+          "peak_codes": 0.48794369195411613
+        },
+        {
+          "hz": 30242919.921875,
+          "peak_codes": 0.44476035117683205
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.975870365320578
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_07.csv",
+      "sha256": "976891013D717BA79D7BDC8EEEC822A96B5C6011CFA9BD02125612EC1F772F98",
+      "minimum": -509,
+      "maximum": 604,
+      "fitted_frequency_nominal_hz": 30000394.50490095,
+      "peak_dbfs": -23.535134580381172,
+      "peak_codes": 545.2971333804607,
+      "fit_sinad_db": 37.404953786471204,
+      "snr_excluding_h2_h10_db": 37.479331824108904,
+      "thd_h2_h10_projected_dbc": -55.1054856838405,
+      "sfdr_hann_bin_estimate_db": 52.169489387375194,
+      "residual_rms_codes": 5.198409976279342,
+      "nonharmonic_residual_rms_codes": 5.154085581699748,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.3432558642510366,
+      "bin8_244khz_peak_codes": 0.6045431233266995,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000789.0098019,
+          "sampled_alias_hz": 60000789.009801894,
+          "projected_power_codes2": 0.284740619298117
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001183.51470284,
+          "sampled_alias_hz": 34998816.48529714,
+          "projected_power_codes2": 0.0036548009640748206
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001578.0196038,
+          "sampled_alias_hz": 4998421.980396211,
+          "projected_power_codes2": 0.0156448166901302
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001972.52450475,
+          "sampled_alias_hz": 25001972.52450475,
+          "projected_power_codes2": 0.022769224375059235
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002367.02940568,
+          "sampled_alias_hz": 55002367.02940568,
+          "projected_power_codes2": 0.0018285251810427148
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002761.53430668,
+          "sampled_alias_hz": 39997238.465693355,
+          "projected_power_codes2": 0.04998069597133682
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003156.0392076,
+          "sampled_alias_hz": 9996843.960792422,
+          "projected_power_codes2": 0.04804658294091398
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003550.54410857,
+          "sampled_alias_hz": 20003550.54410857,
+          "projected_power_codes2": 0.0231010329085808
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003945.0490095,
+          "sampled_alias_hz": 50003945.0490095,
+          "projected_power_codes2": 0.009101799666095275
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.3432558642510366
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.8080934146055369
+        },
+        {
+          "hz": 152587.890625,
+          "peak_codes": 0.7826040061854055
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.6045431233266995
+        },
+        {
+          "hz": 396728.515625,
+          "peak_codes": 0.5534892722882155
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.921088668849038
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_07.csv",
+      "sha256": "976891013D717BA79D7BDC8EEEC822A96B5C6011CFA9BD02125612EC1F772F98",
+      "minimum": -496,
+      "maximum": 598,
+      "fitted_frequency_nominal_hz": 30000396.53356803,
+      "peak_dbfs": -23.692034587620725,
+      "peak_codes": 535.5354374479047,
+      "fit_sinad_db": 37.18583273975395,
+      "snr_excluding_h2_h10_db": 37.22137789883709,
+      "thd_h2_h10_projected_dbc": -58.073631687925214,
+      "sfdr_hann_bin_estimate_db": 48.57929203376882,
+      "residual_rms_codes": 5.235782285821663,
+      "nonharmonic_residual_rms_codes": 5.214399740126827,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.9944521095388887,
+      "bin8_244khz_peak_codes": 0.05037037334130854,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000793.06713606,
+          "sampled_alias_hz": 60000793.06713605,
+          "projected_power_codes2": 0.04753980063647556
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001189.60070407,
+          "sampled_alias_hz": 34998810.399295926,
+          "projected_power_codes2": 0.00786197231626867
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001586.13427211,
+          "sampled_alias_hz": 4998413.865727901,
+          "projected_power_codes2": 0.005446560936956045
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001982.66784015,
+          "sampled_alias_hz": 25001982.667840153,
+          "projected_power_codes2": 0.04349607082355908
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002379.20140815,
+          "sampled_alias_hz": 55002379.20140815,
+          "projected_power_codes2": 0.034063984467914685
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002775.7349762,
+          "sampled_alias_hz": 39997224.26502383,
+          "projected_power_codes2": 0.034340333295450935
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003172.26854423,
+          "sampled_alias_hz": 9996827.731455803,
+          "projected_power_codes2": 0.013605568453353704
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003568.8021122,
+          "sampled_alias_hz": 20003568.80211222,
+          "projected_power_codes2": 0.026522372731492546
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003965.3356803,
+          "sampled_alias_hz": 50003965.335680306,
+          "projected_power_codes2": 0.010574831027727999
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.9944521095388887
+        },
+        {
+          "hz": 335693.359375,
+          "peak_codes": 0.6627014574566975
+        },
+        {
+          "hz": 427246.09375,
+          "peak_codes": 0.5329846320355308
+        },
+        {
+          "hz": 57708740.234375,
+          "peak_codes": 0.5249028954583588
+        },
+        {
+          "hz": 32714843.75,
+          "peak_codes": 0.5079826471951366
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.884689823879394
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_08.csv",
+      "sha256": "B50FD73B469EF2E163FBC8043A41B703B7D12C448C0CD69DFC8C78CB9DE557F4",
+      "minimum": -496,
+      "maximum": 591,
+      "fitted_frequency_nominal_hz": 30000397.32929505,
+      "peak_dbfs": -23.743294130446277,
+      "peak_codes": 532.3842968760482,
+      "fit_sinad_db": 37.418812172594905,
+      "snr_excluding_h2_h10_db": 37.486625199034,
+      "thd_h2_h10_projected_dbc": -55.51738640927839,
+      "sfdr_hann_bin_estimate_db": 54.95325280542655,
+      "residual_rms_codes": 5.067218488838299,
+      "nonharmonic_residual_rms_codes": 5.027811411336102,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 0.9518370308249213,
+      "bin8_244khz_peak_codes": 0.9518370308249213,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000794.6585901,
+          "sampled_alias_hz": 60000794.65859011,
+          "projected_power_codes2": 0.014584895673928391
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001191.98788516,
+          "sampled_alias_hz": 34998808.01211482,
+          "projected_power_codes2": 0.06966936700524089
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001589.3171802,
+          "sampled_alias_hz": 4998410.682819784,
+          "projected_power_codes2": 0.07332763626564896
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001986.64647526,
+          "sampled_alias_hz": 25001986.646475255,
+          "projected_power_codes2": 0.06237715083025168
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002383.97577032,
+          "sampled_alias_hz": 55002383.975770324,
+          "projected_power_codes2": 0.04891133407617186
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002781.30506536,
+          "sampled_alias_hz": 39997218.69493461,
+          "projected_power_codes2": 0.078919920333456
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003178.6343604,
+          "sampled_alias_hz": 9996821.365639567,
+          "projected_power_codes2": 0.006555123664623132
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003575.9636555,
+          "sampled_alias_hz": 20003575.96365547,
+          "projected_power_codes2": 0.0036493056647023763
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003973.2929505,
+          "sampled_alias_hz": 50003973.29295051,
+          "projected_power_codes2": 0.03982089214914601
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.9518370308249213
+        },
+        {
+          "hz": 91552.734375,
+          "peak_codes": 0.7162131539029061
+        },
+        {
+          "hz": 457763.671875,
+          "peak_codes": 0.5337728980703735
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.5282449739741434
+        },
+        {
+          "hz": 15014648.4375,
+          "peak_codes": 0.5183799838331296
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.923390726344669
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_08.csv",
+      "sha256": "B50FD73B469EF2E163FBC8043A41B703B7D12C448C0CD69DFC8C78CB9DE557F4",
+      "minimum": -540,
+      "maximum": 573,
+      "fitted_frequency_nominal_hz": 30000394.787996475,
+      "peak_dbfs": -23.57003544195952,
+      "peak_codes": 543.1104654958798,
+      "fit_sinad_db": 37.69662128709827,
+      "snr_excluding_h2_h10_db": 37.76440644967741,
+      "thd_h2_h10_projected_dbc": -55.79696647801474,
+      "sfdr_hann_bin_estimate_db": 56.27216664948699,
+      "residual_rms_codes": 5.006590942586795,
+      "nonharmonic_residual_rms_codes": 4.967671293360487,
+      "largest_residual_bin_hz": 366210.9375,
+      "largest_residual_bin_peak_codes": 0.8342185429033255,
+      "bin8_244khz_peak_codes": 0.6553536109721427,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000789.57599295,
+          "sampled_alias_hz": 60000789.57599294,
+          "projected_power_codes2": 0.15677053452336118
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001184.36398941,
+          "sampled_alias_hz": 34998815.63601059,
+          "projected_power_codes2": 0.03953147419926504
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001579.1519859,
+          "sampled_alias_hz": 4998420.848014116,
+          "projected_power_codes2": 0.014078739472858703
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001973.93998238,
+          "sampled_alias_hz": 25001973.939982384,
+          "projected_power_codes2": 0.05728701039874862
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002368.72797883,
+          "sampled_alias_hz": 55002368.727978826,
+          "projected_power_codes2": 0.0716614084919371
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002763.5159753,
+          "sampled_alias_hz": 39997236.4840247,
+          "projected_power_codes2": 0.027029880800907225
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003158.3039718,
+          "sampled_alias_hz": 9996841.696028233,
+          "projected_power_codes2": 0.01749215640740768
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003553.0919683,
+          "sampled_alias_hz": 20003553.091968298,
+          "projected_power_codes2": 0.0019799255290375442
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003947.87996477,
+          "sampled_alias_hz": 50003947.87996477,
+          "projected_power_codes2": 0.002363657690757001
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 366210.9375,
+          "peak_codes": 0.8342185429033255
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.7146886866288596
+        },
+        {
+          "hz": 29602050.78125,
+          "peak_codes": 0.6757473180446688
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.6553536109721427
+        },
+        {
+          "hz": 457763.671875,
+          "peak_codes": 0.5587356001397953
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.969538419783766
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_08.csv",
+      "sha256": "8B001D13CE1D96584912BE17C19371B9C4BB8590D8FFC04D9F53C0A3959420C4",
+      "minimum": -507,
+      "maximum": 608,
+      "fitted_frequency_nominal_hz": 30000403.00322274,
+      "peak_dbfs": -23.53382646375142,
+      "peak_codes": 545.3792626722263,
+      "fit_sinad_db": 37.553780578490084,
+      "snr_excluding_h2_h10_db": 37.625869933265285,
+      "thd_h2_h10_projected_dbc": -55.388907125092,
+      "sfdr_hann_bin_estimate_db": 55.13354618803487,
+      "residual_rms_codes": 5.110867167377953,
+      "nonharmonic_residual_rms_codes": 5.068624587128347,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 0.9550394491240684,
+      "bin8_244khz_peak_codes": 0.7786268727302283,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000806.00644548,
+          "sampled_alias_hz": 60000806.00644548,
+          "projected_power_codes2": 0.19454019379186122
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001209.00966822,
+          "sampled_alias_hz": 34998790.99033177,
+          "projected_power_codes2": 0.018219245755573325
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001612.01289096,
+          "sampled_alias_hz": 4998387.987109035,
+          "projected_power_codes2": 0.03670860624549709
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002015.0161137,
+          "sampled_alias_hz": 25002015.0161137,
+          "projected_power_codes2": 0.05244869032944709
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002418.01933643,
+          "sampled_alias_hz": 55002418.01933643,
+          "projected_power_codes2": 0.01634536671529993
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002821.0225592,
+          "sampled_alias_hz": 39997178.977440834,
+          "projected_power_codes2": 0.007428642346671326
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003224.02578193,
+          "sampled_alias_hz": 9996775.97421807,
+          "projected_power_codes2": 0.019224039014307703
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003627.02900463,
+          "sampled_alias_hz": 20003627.029004633,
+          "projected_power_codes2": 0.027831533813199826
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004030.0322274,
+          "sampled_alias_hz": 50004030.0322274,
+          "projected_power_codes2": 0.057261679328084236
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.9550394491240684
+        },
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.7786268727302283
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.6985585602349549
+        },
+        {
+          "hz": 47546386.71875,
+          "peak_codes": 0.5928520289887881
+        },
+        {
+          "hz": 29876708.984375,
+          "peak_codes": 0.5781742290189844
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.945810727323935
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_08.csv",
+      "sha256": "8B001D13CE1D96584912BE17C19371B9C4BB8590D8FFC04D9F53C0A3959420C4",
+      "minimum": -492,
+      "maximum": 602,
+      "fitted_frequency_nominal_hz": 30000397.86175794,
+      "peak_dbfs": -23.693056935100895,
+      "peak_codes": 535.4724075099307,
+      "fit_sinad_db": 37.246461364439575,
+      "snr_excluding_h2_h10_db": 37.29227642060173,
+      "thd_h2_h10_projected_dbc": -57.03710963454262,
+      "sfdr_hann_bin_estimate_db": 49.29286744946201,
+      "residual_rms_codes": 5.198751166528641,
+      "nonharmonic_residual_rms_codes": 5.171401749455823,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.836934726546459,
+      "bin8_244khz_peak_codes": 0.11806678168028512,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000795.72351588,
+          "sampled_alias_hz": 60000795.72351588,
+          "projected_power_codes2": 0.11812577725183807
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001193.58527382,
+          "sampled_alias_hz": 34998806.4147262,
+          "projected_power_codes2": 0.014386791098385978
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001591.44703177,
+          "sampled_alias_hz": 4998408.552968234,
+          "projected_power_codes2": 0.01652171631051509
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001989.30878973,
+          "sampled_alias_hz": 25001989.30878973,
+          "projected_power_codes2": 0.056950795016676894
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002387.17054763,
+          "sampled_alias_hz": 55002387.170547634,
+          "projected_power_codes2": 0.00536781163047282
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002785.03230557,
+          "sampled_alias_hz": 39997214.9676944,
+          "projected_power_codes2": 0.0055350007324793775
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003182.89406353,
+          "sampled_alias_hz": 9996817.105936468,
+          "projected_power_codes2": 0.005771872965379974
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003580.75582147,
+          "sampled_alias_hz": 20003580.755821466,
+          "projected_power_codes2": 0.005747098781470996
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003978.61757946,
+          "sampled_alias_hz": 50003978.61757946,
+          "projected_power_codes2": 0.05521077342094164
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.836934726546459
+        },
+        {
+          "hz": 152587.890625,
+          "peak_codes": 1.0482885699167392
+        },
+        {
+          "hz": 29632568.359375,
+          "peak_codes": 0.6034496938969383
+        },
+        {
+          "hz": 29846191.40625,
+          "peak_codes": 0.49030496726106265
+        },
+        {
+          "hz": 274658.203125,
+          "peak_codes": 0.4652790994828082
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.8947610239932855
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_09.csv",
+      "sha256": "3B0451BF13539C8C91A6D39F8B7DC2DF477785728853E4A1AC1058D513D768E6",
+      "minimum": -497,
+      "maximum": 592,
+      "fitted_frequency_nominal_hz": 30000404.789470837,
+      "peak_dbfs": -23.74817904237217,
+      "peak_codes": 532.0849701117978,
+      "fit_sinad_db": 37.28627779435921,
+      "snr_excluding_h2_h10_db": 37.36273652426989,
+      "thd_h2_h10_projected_dbc": -54.86802339105171,
+      "sfdr_hann_bin_estimate_db": 53.18836325255405,
+      "residual_rms_codes": 5.142237178128629,
+      "nonharmonic_residual_rms_codes": 5.097170576472132,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.165635669817685,
+      "bin8_244khz_peak_codes": 1.165635669817685,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000809.57894167,
+          "sampled_alias_hz": 60000809.57894167,
+          "projected_power_codes2": 0.03499097247177509
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001214.36841252,
+          "sampled_alias_hz": 34998785.631587476,
+          "projected_power_codes2": 0.021486837863621287
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001619.15788335,
+          "sampled_alias_hz": 4998380.842116654,
+          "projected_power_codes2": 0.0103563844968819
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002023.94735417,
+          "sampled_alias_hz": 25002023.947354168,
+          "projected_power_codes2": 0.17822687081807054
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002428.73682505,
+          "sampled_alias_hz": 55002428.73682505,
+          "projected_power_codes2": 0.03008708063813552
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002833.52629587,
+          "sampled_alias_hz": 39997166.4737041,
+          "projected_power_codes2": 0.12014065695998455
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003238.3157667,
+          "sampled_alias_hz": 9996761.684233308,
+          "projected_power_codes2": 0.017657143424623795
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003643.10523754,
+          "sampled_alias_hz": 20003643.105237544,
+          "projected_power_codes2": 0.034013247028156536
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004047.89470834,
+          "sampled_alias_hz": 50004047.894708335,
+          "projected_power_codes2": 0.01449611677379208
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.165635669817685
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.7210416339069831
+        },
+        {
+          "hz": 91552.734375,
+          "peak_codes": 0.603540529065594
+        },
+        {
+          "hz": 29876708.984375,
+          "peak_codes": 0.5613179762578676
+        },
+        {
+          "hz": 5187988.28125,
+          "peak_codes": 0.5060479459196892
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.901375048896879
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_09.csv",
+      "sha256": "3B0451BF13539C8C91A6D39F8B7DC2DF477785728853E4A1AC1058D513D768E6",
+      "minimum": -539,
+      "maximum": 572,
+      "fitted_frequency_nominal_hz": 30000396.50842854,
+      "peak_dbfs": -23.564154392084063,
+      "peak_codes": 543.4783197320138,
+      "fit_sinad_db": 37.668848631249965,
+      "snr_excluding_h2_h10_db": 37.72512290763407,
+      "thd_h2_h10_projected_dbc": -56.5716993076182,
+      "sfdr_hann_bin_estimate_db": 55.69866885419546,
+      "residual_rms_codes": 5.026026737579435,
+      "nonharmonic_residual_rms_codes": 4.993569294095814,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 0.891761628716233,
+      "bin8_244khz_peak_codes": 0.891761628716233,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000793.01685708,
+          "sampled_alias_hz": 60000793.01685709,
+          "projected_power_codes2": 0.1864751475121706
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001189.52528563,
+          "sampled_alias_hz": 34998810.47471437,
+          "projected_power_codes2": 0.0561609969749937
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001586.03371416,
+          "sampled_alias_hz": 4998413.966285825,
+          "projected_power_codes2": 0.0021976000019169437
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001982.5421427,
+          "sampled_alias_hz": 25001982.54214269,
+          "projected_power_codes2": 0.058134990856820876
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002379.05057126,
+          "sampled_alias_hz": 55002379.05057126,
+          "projected_power_codes2": 0.0028004689883191886
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002775.5589998,
+          "sampled_alias_hz": 39997224.44100022,
+          "projected_power_codes2": 0.007817169898884774
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003172.06742832,
+          "sampled_alias_hz": 9996827.93257165,
+          "projected_power_codes2": 0.006188635991318629
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003568.57585686,
+          "sampled_alias_hz": 20003568.575856864,
+          "projected_power_codes2": 0.0015079945560487764
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003965.0842854,
+          "sampled_alias_hz": 50003965.08428538,
+          "projected_power_codes2": 0.003927467146335689
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.891761628716233
+        },
+        {
+          "hz": 30517.578125,
+          "peak_codes": 0.6725547378502764
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.6104178477041362
+        },
+        {
+          "hz": 29663085.9375,
+          "peak_codes": 0.565091238440945
+        },
+        {
+          "hz": 31799316.40625,
+          "peak_codes": 0.5346727320650541
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.964925021802321
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_09.csv",
+      "sha256": "F38446647B75B979D2649889890112B5CAE352CCFA8DEB24E3CE76AE326997F0",
+      "minimum": -509,
+      "maximum": 605,
+      "fitted_frequency_nominal_hz": 30000403.594553284,
+      "peak_dbfs": -23.537748612686997,
+      "peak_codes": 545.133050032413,
+      "fit_sinad_db": 37.59927013980401,
+      "snr_excluding_h2_h10_db": 37.683025970450174,
+      "thd_h2_h10_projected_dbc": -54.78877336443435,
+      "sfdr_hann_bin_estimate_db": 54.86064242125181,
+      "residual_rms_codes": 5.081875348312694,
+      "nonharmonic_residual_rms_codes": 5.033107618624177,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 0.9850774827691617,
+      "bin8_244khz_peak_codes": 0.36374411152960073,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000807.18910657,
+          "sampled_alias_hz": 60000807.18910657,
+          "projected_power_codes2": 0.20750445597833206
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001210.78365986,
+          "sampled_alias_hz": 34998789.216340125,
+          "projected_power_codes2": 0.00633013787617286
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001614.37821314,
+          "sampled_alias_hz": 4998385.621786863,
+          "projected_power_codes2": 0.016742133183952273
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002017.9727664,
+          "sampled_alias_hz": 25002017.9727664,
+          "projected_power_codes2": 0.0010669253250267657
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002421.56731972,
+          "sampled_alias_hz": 55002421.56731972,
+          "projected_power_codes2": 0.0707174191196365
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002825.16187298,
+          "sampled_alias_hz": 39997174.83812702,
+          "projected_power_codes2": 0.08365322082576931
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003228.75642627,
+          "sampled_alias_hz": 9996771.243573725,
+          "projected_power_codes2": 0.03907108570639725
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003632.35097957,
+          "sampled_alias_hz": 20003632.350979567,
+          "projected_power_codes2": 0.05369038949201456
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004035.9455328,
+          "sampled_alias_hz": 50004035.9455328,
+          "projected_power_codes2": 0.014508987628229227
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.9850774827691617
+        },
+        {
+          "hz": 30273437.5,
+          "peak_codes": 0.6546402895012425
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.5937828427503568
+        },
+        {
+          "hz": 671386.71875,
+          "peak_codes": 0.5145416749930036
+        },
+        {
+          "hz": 40008544.921875,
+          "peak_codes": 0.48351735998307616
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.95336713285781
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_09.csv",
+      "sha256": "F38446647B75B979D2649889890112B5CAE352CCFA8DEB24E3CE76AE326997F0",
+      "minimum": -495,
+      "maximum": 599,
+      "fitted_frequency_nominal_hz": 30000393.19224809,
+      "peak_dbfs": -23.69403173408202,
+      "peak_codes": 535.4123159488047,
+      "fit_sinad_db": 37.393453926341834,
+      "snr_excluding_h2_h10_db": 37.446261466637424,
+      "thd_h2_h10_projected_dbc": -56.570714664009174,
+      "sfdr_hann_bin_estimate_db": 51.29477467096634,
+      "residual_rms_codes": 5.110938590192089,
+      "nonharmonic_residual_rms_codes": 5.079959919698957,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 1.4586450528054478,
+      "bin8_244khz_peak_codes": 0.3517513160853543,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000786.38449618,
+          "sampled_alias_hz": 60000786.38449618,
+          "projected_power_codes2": 0.17870236039364726
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001179.57674427,
+          "sampled_alias_hz": 34998820.42325574,
+          "projected_power_codes2": 0.0058702934283478775
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001572.76899236,
+          "sampled_alias_hz": 4998427.231007636,
+          "projected_power_codes2": 0.01707005252524785
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001965.96124047,
+          "sampled_alias_hz": 25001965.96124047,
+          "projected_power_codes2": 0.010170392285241029
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002359.15348855,
+          "sampled_alias_hz": 55002359.15348855,
+          "projected_power_codes2": 0.011991329339797643
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002752.34573665,
+          "sampled_alias_hz": 39997247.65426338,
+          "projected_power_codes2": 0.020453649796273857
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003145.53798473,
+          "sampled_alias_hz": 9996854.462015271,
+          "projected_power_codes2": 0.04710978748543055
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003538.73023283,
+          "sampled_alias_hz": 20003538.730232835,
+          "projected_power_codes2": 0.012766295839066754
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003931.92248094,
+          "sampled_alias_hz": 50003931.92248094,
+          "projected_power_codes2": 0.011566325873812913
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 1.4586450528054478
+        },
+        {
+          "hz": 152587.890625,
+          "peak_codes": 0.823267654777196
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.6666342722561899
+        },
+        {
+          "hz": 793457.03125,
+          "peak_codes": 0.5341635515112424
+        },
+        {
+          "hz": 549316.40625,
+          "peak_codes": 0.5339887514684287
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.91917839308004
+    },
+    {
+      "channel": 0,
+      "file": "dynamic_ila1_10.csv",
+      "sha256": "BDC8511DDE3CB6EE50C46C7283C2F15743D7AEAE69A728EC47041830134560E0",
+      "minimum": -496,
+      "maximum": 593,
+      "fitted_frequency_nominal_hz": 30000390.06391332,
+      "peak_dbfs": -23.74227878581126,
+      "peak_codes": 532.4465340397236,
+      "fit_sinad_db": 37.54669798901223,
+      "snr_excluding_h2_h10_db": 37.598042620417715,
+      "thd_h2_h10_projected_dbc": -56.845237720314884,
+      "sfdr_hann_bin_estimate_db": 53.887606822707134,
+      "residual_rms_codes": 4.9937420706230595,
+      "nonharmonic_residual_rms_codes": 4.964309793966961,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 1.0762066300105033,
+      "bin8_244khz_peak_codes": 1.0762066300105033,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000780.12782664,
+          "sampled_alias_hz": 60000780.12782663,
+          "projected_power_codes2": 0.00859222492004343
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001170.19173996,
+          "sampled_alias_hz": 34998829.80826002,
+          "projected_power_codes2": 0.07243126446059081
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001560.25565328,
+          "sampled_alias_hz": 4998439.744346738,
+          "projected_power_codes2": 0.032347062599866375
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001950.31956658,
+          "sampled_alias_hz": 25001950.319566578,
+          "projected_power_codes2": 0.06440448487171808
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002340.38347992,
+          "sampled_alias_hz": 55002340.38347992,
+          "projected_power_codes2": 0.04969345873150573
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002730.44739327,
+          "sampled_alias_hz": 39997269.5526067,
+          "projected_power_codes2": 0.046930899539114015
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003120.51130655,
+          "sampled_alias_hz": 9996879.488693476,
+          "projected_power_codes2": 0.0018390975202091319
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003510.57521987,
+          "sampled_alias_hz": 20003510.57521987,
+          "projected_power_codes2": 0.01550457928629009
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003900.63913316,
+          "sampled_alias_hz": 50003900.639133155,
+          "projected_power_codes2": 0.0013450655050583809
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 1.0762066300105033
+        },
+        {
+          "hz": 43701171.875,
+          "peak_codes": 0.5405929035280745
+        },
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.4979748874536247
+        },
+        {
+          "hz": 16632080.078125,
+          "peak_codes": 0.46812054637104666
+        },
+        {
+          "hz": 46936035.15625,
+          "peak_codes": 0.4606791667904429
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.944634217443893
+    },
+    {
+      "channel": 1,
+      "file": "dynamic_ila1_10.csv",
+      "sha256": "BDC8511DDE3CB6EE50C46C7283C2F15743D7AEAE69A728EC47041830134560E0",
+      "minimum": -538,
+      "maximum": 571,
+      "fitted_frequency_nominal_hz": 30000397.02106004,
+      "peak_dbfs": -23.564986854220198,
+      "peak_codes": 543.4262348607857,
+      "fit_sinad_db": 37.80531926330218,
+      "snr_excluding_h2_h10_db": 37.862828393162474,
+      "thd_h2_h10_projected_dbc": -56.61451724498896,
+      "sfdr_hann_bin_estimate_db": 55.6721556816398,
+      "residual_rms_codes": 4.947201959556573,
+      "nonharmonic_residual_rms_codes": 4.914554815577092,
+      "largest_residual_bin_hz": 244140.625,
+      "largest_residual_bin_peak_codes": 0.8944021135902708,
+      "bin8_244khz_peak_codes": 0.8944021135902708,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000794.04212008,
+          "sampled_alias_hz": 60000794.04212007,
+          "projected_power_codes2": 0.10625445985494812
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001191.0631801,
+          "sampled_alias_hz": 34998808.93681991,
+          "projected_power_codes2": 0.03255324919329225
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001588.08424015,
+          "sampled_alias_hz": 4998411.9157598615,
+          "projected_power_codes2": 0.012770969428740824
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150001985.1053002,
+          "sampled_alias_hz": 25001985.105300188,
+          "projected_power_codes2": 0.07995809689399072
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002382.1263602,
+          "sampled_alias_hz": 55002382.12636021,
+          "projected_power_codes2": 0.0025349628641394895
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002779.14742026,
+          "sampled_alias_hz": 39997220.85257971,
+          "projected_power_codes2": 0.0513612851835694
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003176.1684803,
+          "sampled_alias_hz": 9996823.831519723,
+          "projected_power_codes2": 0.010422794290117677
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003573.1895403,
+          "sampled_alias_hz": 20003573.189540327,
+          "projected_power_codes2": 0.0044025442933955244
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300003970.2106004,
+          "sampled_alias_hz": 50003970.210600376,
+          "projected_power_codes2": 0.02169983132621431
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 244140.625,
+          "peak_codes": 0.8944021135902708
+        },
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.8732949436825709
+        },
+        {
+          "hz": 22155761.71875,
+          "peak_codes": 0.46307609900951496
+        },
+        {
+          "hz": 45654296.875,
+          "peak_codes": 0.4461844277615655
+        },
+        {
+          "hz": 59997558.59375,
+          "peak_codes": 0.4453875623826711
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.9875945620103295
+    },
+    {
+      "channel": 2,
+      "file": "dynamic_ila2_10.csv",
+      "sha256": "3FB00D537B8F644AEF9645E6E5E278D18B48D665E76B7DC7419A421993BB5BCD",
+      "minimum": -511,
+      "maximum": 604,
+      "fitted_frequency_nominal_hz": 30000409.209613327,
+      "peak_dbfs": -23.53494681794466,
+      "peak_codes": 545.3089211683904,
+      "fit_sinad_db": 37.61614424855685,
+      "snr_excluding_h2_h10_db": 37.667333636313735,
+      "thd_h2_h10_projected_dbc": -56.92775756286216,
+      "sfdr_hann_bin_estimate_db": 55.927374947336716,
+      "residual_rms_codes": 5.073648690025302,
+      "nonharmonic_residual_rms_codes": 5.0438356052809805,
+      "largest_residual_bin_hz": 61035.15625,
+      "largest_residual_bin_peak_codes": 0.8715129712669558,
+      "bin8_244khz_peak_codes": 0.4439406711746432,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000818.419226654,
+          "sampled_alias_hz": 60000818.41922665,
+          "projected_power_codes2": 0.06141135418426285
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001227.62883997,
+          "sampled_alias_hz": 34998772.37116003,
+          "projected_power_codes2": 0.020771437364804086
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001636.83845331,
+          "sampled_alias_hz": 4998363.161546707,
+          "projected_power_codes2": 0.002812695363127427
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002046.04806665,
+          "sampled_alias_hz": 25002046.048066646,
+          "projected_power_codes2": 0.0013862280935164493
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002455.25767994,
+          "sampled_alias_hz": 55002455.25767994,
+          "projected_power_codes2": 0.022785060246016994
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002864.46729326,
+          "sampled_alias_hz": 39997135.53270674,
+          "projected_power_codes2": 0.001997846314077587
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003273.67690662,
+          "sampled_alias_hz": 9996726.323093414,
+          "projected_power_codes2": 8.225120913443133e-05
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003682.8865199,
+          "sampled_alias_hz": 20003682.88651991,
+          "projected_power_codes2": 0.16174075120211542
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004092.0961333,
+          "sampled_alias_hz": 50004092.09613329,
+          "projected_power_codes2": 0.02864579271825476
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 61035.15625,
+          "peak_codes": 0.8715129712669558
+        },
+        {
+          "hz": 183105.46875,
+          "peak_codes": 0.7603221381017651
+        },
+        {
+          "hz": 30303955.078125,
+          "peak_codes": 0.5495149452152381
+        },
+        {
+          "hz": 29876708.984375,
+          "peak_codes": 0.5492506231129295
+        },
+        {
+          "hz": 44403076.171875,
+          "peak_codes": 0.49933291223532056
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.956170140956288
+    },
+    {
+      "channel": 3,
+      "file": "dynamic_ila2_10.csv",
+      "sha256": "3FB00D537B8F644AEF9645E6E5E278D18B48D665E76B7DC7419A421993BB5BCD",
+      "minimum": -498,
+      "maximum": 600,
+      "fitted_frequency_nominal_hz": 30000401.86982688,
+      "peak_dbfs": -23.690544340176128,
+      "peak_codes": 535.6273277225996,
+      "fit_sinad_db": 37.25600580962635,
+      "snr_excluding_h2_h10_db": 37.313247245880504,
+      "thd_h2_h10_projected_dbc": -56.085332983156505,
+      "sfdr_hann_bin_estimate_db": 51.15087307955239,
+      "residual_rms_codes": 5.194544108003088,
+      "nonharmonic_residual_rms_codes": 5.160423763810202,
+      "largest_residual_bin_hz": 30517.578125,
+      "largest_residual_bin_peak_codes": 1.483607679408536,
+      "bin8_244khz_peak_codes": 0.3501615197836793,
+      "harmonics": [
+        {
+          "order": 2,
+          "nominal_hz": 60000803.73965376,
+          "sampled_alias_hz": 60000803.739653766,
+          "projected_power_codes2": 0.15451736538971927
+        },
+        {
+          "order": 3,
+          "nominal_hz": 90001205.60948063,
+          "sampled_alias_hz": 34998794.39051938,
+          "projected_power_codes2": 0.03473206082283534
+        },
+        {
+          "order": 4,
+          "nominal_hz": 120001607.47930752,
+          "sampled_alias_hz": 4998392.520692468,
+          "projected_power_codes2": 0.024393410863319396
+        },
+        {
+          "order": 5,
+          "nominal_hz": 150002009.34913442,
+          "sampled_alias_hz": 25002009.349134415,
+          "projected_power_codes2": 0.061477662514575156
+        },
+        {
+          "order": 6,
+          "nominal_hz": 180002411.21896127,
+          "sampled_alias_hz": 55002411.21896127,
+          "projected_power_codes2": 0.028906247868114028
+        },
+        {
+          "order": 7,
+          "nominal_hz": 210002813.08878815,
+          "sampled_alias_hz": 39997186.91121185,
+          "projected_power_codes2": 0.010370478822085343
+        },
+        {
+          "order": 8,
+          "nominal_hz": 240003214.95861503,
+          "sampled_alias_hz": 9996785.041384935,
+          "projected_power_codes2": 0.009836906701865532
+        },
+        {
+          "order": 9,
+          "nominal_hz": 270003616.8284419,
+          "sampled_alias_hz": 20003616.828441918,
+          "projected_power_codes2": 0.025692603060484542
+        },
+        {
+          "order": 10,
+          "nominal_hz": 300004018.69826883,
+          "sampled_alias_hz": 50004018.69826883,
+          "projected_power_codes2": 0.003388331849537989
+        }
+      ],
+      "top_residual_bins": [
+        {
+          "hz": 30517.578125,
+          "peak_codes": 1.483607679408536
+        },
+        {
+          "hz": 30303955.078125,
+          "peak_codes": 0.726305578409688
+        },
+        {
+          "hz": 274658.203125,
+          "peak_codes": 0.5398951260376345
+        },
+        {
+          "hz": 40222167.96875,
+          "peak_codes": 0.5184074466607279
+        },
+        {
+          "hz": 29693603.515625,
+          "peak_codes": 0.5113830663765393
+        }
+      ],
+      "uncorrected_enob_indicator_bits": 5.896346480004378
+    }
+  ],
+  "summary": [
+    {
+      "channel": 0,
+      "valid_records": 10,
+      "metrics": {
+        "peak_codes": {
+          "mean": 532.3896431141874,
+          "min": 532.0849701117978,
+          "max": 532.6528179480455
+        },
+        "peak_dbfs": {
+          "mean": -23.743207217819773,
+          "min": -23.74817904237217,
+          "max": -23.73891429351136
+        },
+        "fit_sinad_db": {
+          "mean": 37.429626404867285,
+          "min": 37.28627779435921,
+          "max": 37.571109627556844
+        },
+        "snr_excluding_h2_h10_db": {
+          "mean": 37.50127120292196,
+          "min": 37.336577864263134,
+          "max": 37.65159433204878
+        },
+        "thd_h2_h10_projected_dbc": {
+          "mean": -55.42371580077439,
+          "min": -57.320139689472356,
+          "max": -53.557919294328514
+        },
+        "sfdr_hann_bin_estimate_db": {
+          "mean": 53.919492792903995,
+          "min": 52.79280697416726,
+          "max": 54.95325280542655
+        },
+        "residual_rms_codes": {
+          "mean": 5.061265057150789,
+          "min": 4.97966110055964,
+          "max": 5.143623570332065
+        },
+        "bin8_244khz_peak_codes": {
+          "mean": 1.0616025288551663,
+          "min": 0.9518370308249213,
+          "max": 1.2204632269295312
+        },
+        "fitted_frequency_nominal_hz": {
+          "mean": 30000397.878332686,
+          "min": 30000389.59726646,
+          "max": 30000404.789470837
+        }
+      }
+    },
+    {
+      "channel": 1,
+      "valid_records": 10,
+      "metrics": {
+        "peak_codes": {
+          "mean": 543.2673960511376,
+          "min": 543.1104654958798,
+          "max": 543.4783197320138
+        },
+        "peak_dbfs": {
+          "mean": -23.56752625132744,
+          "min": -23.57003544195952,
+          "max": -23.564154392084063
+        },
+        "fit_sinad_db": {
+          "mean": 37.73338402695637,
+          "min": 37.50853671353978,
+          "max": 37.92000852493207
+        },
+        "snr_excluding_h2_h10_db": {
+          "mean": 37.797578936133334,
+          "min": 37.58640450168071,
+          "max": 37.98016274574735
+        },
+        "thd_h2_h10_projected_dbc": {
+          "mean": -56.08907942128897,
+          "min": -56.61451724498896,
+          "max": -55.011677161953685
+        },
+        "sfdr_hann_bin_estimate_db": {
+          "mean": 55.44623776811871,
+          "min": 52.89405129506419,
+          "max": 58.010143379067344
+        },
+        "residual_rms_codes": {
+          "mean": 4.987220911432289,
+          "min": 4.881891456803267,
+          "max": 5.117412825013496
+        },
+        "bin8_244khz_peak_codes": {
+          "mean": 0.8808418991060524,
+          "min": 0.5031799398351181,
+          "max": 1.2310897685691862
+        },
+        "fitted_frequency_nominal_hz": {
+          "mean": 30000398.2416331,
+          "min": 30000389.47953116,
+          "max": 30000406.0587931
+        }
+      }
+    },
+    {
+      "channel": 2,
+      "valid_records": 10,
+      "metrics": {
+        "peak_codes": {
+          "mean": 545.4156831237561,
+          "min": 545.133050032413,
+          "max": 545.6992910933332
+        },
+        "peak_dbfs": {
+          "mean": -23.533246858258995,
+          "min": -23.537748612686997,
+          "max": -23.52873108062451
+        },
+        "fit_sinad_db": {
+          "mean": 37.52997748303825,
+          "min": 37.404953786471204,
+          "max": 37.66528649958743
+        },
+        "snr_excluding_h2_h10_db": {
+          "mean": 37.60172206619592,
+          "min": 37.46907446342248,
+          "max": 37.748819578297976
+        },
+        "thd_h2_h10_projected_dbc": {
+          "mean": -55.58790087117831,
+          "min": -58.75343737476534,
+          "max": -53.89026228049178
+        },
+        "sfdr_hann_bin_estimate_db": {
+          "mean": 54.13064486900785,
+          "min": 51.05079588311775,
+          "max": 56.9071398158765
+        },
+        "residual_rms_codes": {
+          "mean": 5.125516480674305,
+          "min": 5.044441035955807,
+          "max": 5.198409976279342
+        },
+        "bin8_244khz_peak_codes": {
+          "mean": 0.5706399492186066,
+          "min": 0.36374411152960073,
+          "max": 0.8134370334813855
+        },
+        "fitted_frequency_nominal_hz": {
+          "mean": 30000399.778349806,
+          "min": 30000389.275134683,
+          "max": 30000409.209613327
+        }
+      }
+    },
+    {
+      "channel": 3,
+      "valid_records": 10,
+      "metrics": {
+        "peak_codes": {
+          "mean": 535.5962100800012,
+          "min": 535.4123159488047,
+          "max": 535.8437706363156
+        },
+        "peak_dbfs": {
+          "mean": -23.691049264352042,
+          "min": -23.69403173408202,
+          "max": -23.687035147459813
+        },
+        "fit_sinad_db": {
+          "mean": 37.34108236288261,
+          "min": 37.15403120372366,
+          "max": 37.53240569631873
+        },
+        "snr_excluding_h2_h10_db": {
+          "mean": 37.3885005112373,
+          "min": 37.17559039676361,
+          "max": 37.59055322873818
+        },
+        "thd_h2_h10_projected_dbc": {
+          "mean": -57.20685110445863,
+          "min": -60.206324442046586,
+          "max": -55.02449151298868
+        },
+        "sfdr_hann_bin_estimate_db": {
+          "mean": 49.88683495350833,
+          "min": 48.57929203376882,
+          "max": 51.29477467096634
+        },
+        "residual_rms_codes": {
+          "mean": 5.144119203696288,
+          "min": 5.030570848641845,
+          "max": 5.258012669622614
+        },
+        "bin8_244khz_peak_codes": {
+          "mean": 0.28983592972821653,
+          "min": 0.05037037334130854,
+          "max": 0.5095880716400742
+        },
+        "fitted_frequency_nominal_hz": {
+          "mean": 30000398.40120794,
+          "min": 30000385.39869781,
+          "max": 30000405.102000188
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "scientific_signoff": false,
+  "publication_authorized": false,
+  "limitations": [
+    "Generator settings only; voltage, clock and source purity not independently measured.",
+    "Same operator-reported cascaded splitter topology as Step61A; lower generator setting only. No calibrated gain/bandwidth or crosstalk claim.",
+    "SNR excludes sampled aliases of H2-H10; SFDR is Hann FFT bin estimate; ENOB not full-scale. Analog harmonic orders cannot be uniquely attributed to physical sources.",
+    "Both pairs captured sequentially, not synchronized across pairs.",
+    "Per-channel peak acceptance is a pilot guard, not hardware electrical protection."
+  ]
+}

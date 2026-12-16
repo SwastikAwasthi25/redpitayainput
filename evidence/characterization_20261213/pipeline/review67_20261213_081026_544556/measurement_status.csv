@@ -1,0 +1,15 @@
+task,status,limitation
+Frequency plan,measurement-level complete,Nominal 125 MS/s plan; not clock calibration
+Digital patterns,measurement-level complete,Previously verified digital patterns
+Timing margin,measurement-level complete,Common tap window; no absolute eye/BER claim
+Physical channel mapping,measurement-level complete,Four direct inputs
+Terminated noise,measurement-level complete,Two sessions; RMS in codes
+Dynamic metrics,pilot complete,Two low input levels; near-full-scale/source purity pending
+Gain and offset,partial,Digital DC and relative gain; measured input voltage required
+DNL/INL/missing codes,pending,"Calibrated ramp or sine histogram, full intended range, adequate sample count"
+Bandwidth,partial,Six-point combined path response; fixture de-embedding and finer sweep pending
+Jitter,pending,"Suitable high-frequency low-jitter source, reference and method needed"
+Crosstalk,pilot complete,"One frequency/level, observed ratios; floor/fixture qualification and frequency dependence pending"
+Channel matching,pilot complete,"Relative path amplitude, no calibrated gain/phase"
+Source purity,pending,Independent source spectral and level verification
+Repeatability,partial,Within-session records and two sessions; controlled restart/temperature/fixture protocol pending

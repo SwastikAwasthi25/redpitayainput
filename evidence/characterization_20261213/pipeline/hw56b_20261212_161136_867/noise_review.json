@@ -1,0 +1,1264 @@
+{
+    "classification":  "OPERATOR_CONFIRMED_TERMINATED_INPUT_ENGINEERING_MEASUREMENT",
+    "setup":  {
+                  "all_four_50ohm_operator_confirmed":  true,
+                  "generator_disconnected_operator_confirmed":  true,
+                  "operator_note":  "Step57A: Ethernet disconnected, original power adapter, JTAG connected, all four inputs 50 ohm terminated",
+                  "utc":  "2026-12-12T10:41:36.8714842Z",
+                  "release":  "corrected_202",
+                  "hardware_setup_independently_verified":  false
+              },
+    "capture_results":  [
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  1,
+                                "file":  "noise_ila1_01.csv",
+                                "sha256":  "32C4CD08A9E3BA98CE9675ADFCD6DC85E914B7449AD31E3BB0FF4F559C58F50F",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  59379,
+                                "last_counter":  63474,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.144287109375,
+                                                     "population_std_codes":  23.4690398529785,
+                                                     "min":  -6,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.804443359375,
+                                                     "population_std_codes":  31.036097459102884,
+                                                     "min":  -50,
+                                                     "max":  79,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  1,
+                                "file":  "noise_ila2_01.csv",
+                                "sha256":  "ECC23DF86E3EA51E08B326DC767A6BECBD37C609808BEC9FE7E76F5D6C8CF05D",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  22760,
+                                "last_counter":  26855,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  48.374755859375,
+                                                     "population_std_codes":  12.25266781532655,
+                                                     "min":  -2,
+                                                     "max":  83,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  52.651123046875,
+                                                     "population_std_codes":  5.6024821602530084,
+                                                     "min":  33,
+                                                     "max":  79,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  2,
+                                "file":  "noise_ila1_02.csv",
+                                "sha256":  "51EBD36B1CAF85C234596DDE25FF2B8181E5265CBF178D6CE06B7BEA9352CB6E",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  64155,
+                                "last_counter":  2714,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.227294921875,
+                                                     "population_std_codes":  23.455510727819696,
+                                                     "min":  -8,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.313232421875,
+                                                     "population_std_codes":  31.137685365213184,
+                                                     "min":  -55,
+                                                     "max":  88,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  2,
+                                "file":  "noise_ila2_02.csv",
+                                "sha256":  "5BEF2F4F6CA38E60F6883CC89BD93494DA25C03F85C78A978B02A80EFF6DFD5B",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  23285,
+                                "last_counter":  27380,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  52.2958984375,
+                                                     "population_std_codes":  11.945283080140255,
+                                                     "min":  11,
+                                                     "max":  85,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  55.943603515625,
+                                                     "population_std_codes":  5.6053470133146206,
+                                                     "min":  39,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  3,
+                                "file":  "noise_ila1_03.csv",
+                                "sha256":  "22CD4BCDEF4D017D4829E6504046BB78C2FA001E95E11B73FF531F119CED483F",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  46959,
+                                "last_counter":  51054,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  43.461669921875,
+                                                     "population_std_codes":  23.647775388080607,
+                                                     "min":  -10,
+                                                     "max":  97,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  13.994140625,
+                                                     "population_std_codes":  31.586446127239046,
+                                                     "min":  -59,
+                                                     "max":  81,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  3,
+                                "file":  "noise_ila2_03.csv",
+                                "sha256":  "77C814C3CA2E4DDB3FD4878FD9490B4910ABE68A8CA609E1AE277287049C5DD9",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  12136,
+                                "last_counter":  16231,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  48.0107421875,
+                                                     "population_std_codes":  11.355038367357361,
+                                                     "min":  5,
+                                                     "max":  80,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  51.18212890625,
+                                                     "population_std_codes":  5.7543320093654815,
+                                                     "min":  34,
+                                                     "max":  72,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  4,
+                                "file":  "noise_ila1_04.csv",
+                                "sha256":  "6790167256C862F6313035BB44B0965701A1A0CB993A973734A4F2934310AD9E",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  18399,
+                                "last_counter":  22494,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  49.268798828125,
+                                                     "population_std_codes":  23.287169195570414,
+                                                     "min":  -1,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  20.60107421875,
+                                                     "population_std_codes":  31.116708528173479,
+                                                     "min":  -55,
+                                                     "max":  85,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  4,
+                                "file":  "noise_ila2_04.csv",
+                                "sha256":  "D526FD72DC471ABC00471571E15E9AFB67F6632C9110F9E228D67D4F51AF70FD",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  31710,
+                                "last_counter":  35805,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.263916015625,
+                                                     "population_std_codes":  11.614197210841635,
+                                                     "min":  10,
+                                                     "max":  83,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.894775390625,
+                                                     "population_std_codes":  5.9031417125507737,
+                                                     "min":  35,
+                                                     "max":  81,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  5,
+                                "file":  "noise_ila1_05.csv",
+                                "sha256":  "95D3B3445B19F85ED6A8AEF6C16EBB444F241DF83B9E846A51EBD30C23C1FA84",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  23790,
+                                "last_counter":  27885,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.044189453125,
+                                                     "population_std_codes":  23.651620881857284,
+                                                     "min":  -5,
+                                                     "max":  101,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.713623046875,
+                                                     "population_std_codes":  31.306188079497062,
+                                                     "min":  -53,
+                                                     "max":  79,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  5,
+                                "file":  "noise_ila2_05.csv",
+                                "sha256":  "494FBD2E02957D1F8DDA49FBBA9881C9E32AE848CA3BC01C309E5A30390CF103",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  48439,
+                                "last_counter":  52534,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.226806640625,
+                                                     "population_std_codes":  11.530999072376314,
+                                                     "min":  11,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  54.015380859375,
+                                                     "population_std_codes":  5.9122826128991743,
+                                                     "min":  36,
+                                                     "max":  75,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  6,
+                                "file":  "noise_ila1_06.csv",
+                                "sha256":  "EE2F132F713A2A53E9C6F857E18E671BA6027669F10C4340FB026805FC7EDB75",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  24953,
+                                "last_counter":  29048,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.9658203125,
+                                                     "population_std_codes":  23.842834675069835,
+                                                     "min":  -3,
+                                                     "max":  101,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.238037109375,
+                                                     "population_std_codes":  31.329246838620065,
+                                                     "min":  -55,
+                                                     "max":  83,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  6,
+                                "file":  "noise_ila2_06.csv",
+                                "sha256":  "9639B4EF86D3377A6BE0EBA0DF5E0848F89ECAEF19874FA3306D72B2BFE66077",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  24241,
+                                "last_counter":  28336,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.505126953125,
+                                                     "population_std_codes":  11.786904854884579,
+                                                     "min":  10,
+                                                     "max":  83,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.519775390625,
+                                                     "population_std_codes":  5.7864503256682012,
+                                                     "min":  30,
+                                                     "max":  76,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  7,
+                                "file":  "noise_ila1_07.csv",
+                                "sha256":  "EA0B35FD85BC61C0778D10ABC21624D867C40A0C54763FB1A586474FEF4B6CDA",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  11433,
+                                "last_counter":  15528,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  43.119873046875,
+                                                     "population_std_codes":  23.633276815345727,
+                                                     "min":  -7,
+                                                     "max":  97,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  13.69140625,
+                                                     "population_std_codes":  31.140244515597672,
+                                                     "min":  -57,
+                                                     "max":  73,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  7,
+                                "file":  "noise_ila2_07.csv",
+                                "sha256":  "355FD3905774C7812951996A2870C2AD4E78F89577DAF3BF0177D7A96F83480D",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  54467,
+                                "last_counter":  58562,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.1044921875,
+                                                     "population_std_codes":  11.711073291238145,
+                                                     "min":  8,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.375,
+                                                     "population_std_codes":  5.806742780488042,
+                                                     "min":  34,
+                                                     "max":  78,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  8,
+                                "file":  "noise_ila1_08.csv",
+                                "sha256":  "B7EB3323E7EA04DF059ABF2F1810B00086E99FD627203A63735D0B649A8E10C8",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  44001,
+                                "last_counter":  48096,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  48.42041015625,
+                                                     "population_std_codes":  23.542577233610636,
+                                                     "min":  -5,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  19.129638671875,
+                                                     "population_std_codes":  31.354069532305203,
+                                                     "min":  -59,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  8,
+                                "file":  "noise_ila2_08.csv",
+                                "sha256":  "B0AF15CE444E4E57602F8812DCE25B17825CC9EC91FECE9D8E6660957922F692",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  12565,
+                                "last_counter":  16660,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.083984375,
+                                                     "population_std_codes":  11.517258506248606,
+                                                     "min":  10,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.0634765625,
+                                                     "population_std_codes":  5.8036200670153439,
+                                                     "min":  35,
+                                                     "max":  78,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  9,
+                                "file":  "noise_ila1_09.csv",
+                                "sha256":  "881C9B082F0FBB3C3AEDDA6EA7319783564ECEF631EFA7271CACF4E97D29F38D",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  34552,
+                                "last_counter":  38647,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  48.03662109375,
+                                                     "population_std_codes":  23.616858027990144,
+                                                     "min":  -5,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.609375,
+                                                     "population_std_codes":  31.444515711954843,
+                                                     "min":  -57,
+                                                     "max":  80,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  9,
+                                "file":  "noise_ila2_09.csv",
+                                "sha256":  "027E42B46F30BDA4FA3057C1797210E28DCD9618A3708281273384611A909399",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  59301,
+                                "last_counter":  63396,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.9423828125,
+                                                     "population_std_codes":  11.860130517186755,
+                                                     "min":  9,
+                                                     "max":  88,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  54.12353515625,
+                                                     "population_std_codes":  5.5492620570369793,
+                                                     "min":  36,
+                                                     "max":  75,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  10,
+                                "file":  "noise_ila1_10.csv",
+                                "sha256":  "2703F6B7A5C1642D37F289F9644661405C4010D8052E0A58E3DF8DBFC0DF94C3",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  813,
+                                "last_counter":  4908,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.5458984375,
+                                                     "population_std_codes":  23.559906247604957,
+                                                     "min":  -7,
+                                                     "max":  102,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.112548828125,
+                                                     "population_std_codes":  31.130384805715344,
+                                                     "min":  -55,
+                                                     "max":  82,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  10,
+                                "file":  "noise_ila2_10.csv",
+                                "sha256":  "28274FD0AAAC9EC108F179CF8F42EEFC44968B1B8EDC967310DBFB8E1711F5E8",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  15905,
+                                "last_counter":  20000,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  57.287353515625,
+                                                     "population_std_codes":  11.506905884519215,
+                                                     "min":  14,
+                                                     "max":  88,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  60.272705078125,
+                                                     "population_std_codes":  5.707605013246785,
+                                                     "min":  43,
+                                                     "max":  87,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  11,
+                                "file":  "noise_ila1_11.csv",
+                                "sha256":  "CAC7151E043755406A8A03F230BC1E983D4B90A98C3A8389AB9C4ADEE4F21BA8",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  17806,
+                                "last_counter":  21901,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.360595703125,
+                                                     "population_std_codes":  23.690944258925452,
+                                                     "min":  -8,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.202392578125,
+                                                     "population_std_codes":  31.166181405751249,
+                                                     "min":  -55,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  11,
+                                "file":  "noise_ila2_11.csv",
+                                "sha256":  "CBA8D5B33F31584CDD84435292B3A2E9E8EE98954F011DAAA80E1745639AFBCF",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  14324,
+                                "last_counter":  18419,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  49.48779296875,
+                                                     "population_std_codes":  11.968560189915831,
+                                                     "min":  6,
+                                                     "max":  83,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  52.93798828125,
+                                                     "population_std_codes":  6.9263397180969744,
+                                                     "min":  25,
+                                                     "max":  75,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  12,
+                                "file":  "noise_ila1_12.csv",
+                                "sha256":  "540CEFBEDEEDE5E0EA7B21244F022C4FF85FE0FF318E7F99B3AAD6ACEDA40494",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  49441,
+                                "last_counter":  53536,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.784423828125,
+                                                     "population_std_codes":  23.637152991075187,
+                                                     "min":  -5,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  17.775146484375,
+                                                     "population_std_codes":  31.177407520905842,
+                                                     "min":  -55,
+                                                     "max":  79,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  12,
+                                "file":  "noise_ila2_12.csv",
+                                "sha256":  "313D94BD611D29B62761C068D07EACD4A48741F53274FFCFED361E85CFE2AF5E",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  63144,
+                                "last_counter":  1703,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.818115234375,
+                                                     "population_std_codes":  11.680787425732845,
+                                                     "min":  10,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.39697265625,
+                                                     "population_std_codes":  5.5739112774549815,
+                                                     "min":  34,
+                                                     "max":  76,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  13,
+                                "file":  "noise_ila1_13.csv",
+                                "sha256":  "C1C0A82B9802345F0BF6804A0CE51C1E1F49CD2AC601239016C076E24C41371F",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  62397,
+                                "last_counter":  956,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  48.3935546875,
+                                                     "population_std_codes":  23.463181710031289,
+                                                     "min":  -2,
+                                                     "max":  98,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  19.0458984375,
+                                                     "population_std_codes":  31.240753988015157,
+                                                     "min":  -54,
+                                                     "max":  80,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  13,
+                                "file":  "noise_ila2_13.csv",
+                                "sha256":  "EE9B20BB203A90811DEB74DC77B9AA6336749BD21BF3C2CC4C8A1F9F1F5DCA76",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  40410,
+                                "last_counter":  44505,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  58.0859375,
+                                                     "population_std_codes":  11.82805017727325,
+                                                     "min":  17,
+                                                     "max":  95,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  61.2578125,
+                                                     "population_std_codes":  5.7137048698584136,
+                                                     "min":  39,
+                                                     "max":  83,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  14,
+                                "file":  "noise_ila1_14.csv",
+                                "sha256":  "4C735F742D827A4C048CE63B6B3F3CA8DD9D85BE27504B9FCC24CBA902C67C38",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  3623,
+                                "last_counter":  7718,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  45.1748046875,
+                                                     "population_std_codes":  23.582048214875822,
+                                                     "min":  -10,
+                                                     "max":  102,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  15.780029296875,
+                                                     "population_std_codes":  31.413808194990331,
+                                                     "min":  -61,
+                                                     "max":  79,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  14,
+                                "file":  "noise_ila2_14.csv",
+                                "sha256":  "10E7A4D7C878C614B8105720DA00D967A4C8A11132A014987C8536C7BF715C6D",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  27524,
+                                "last_counter":  31619,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.253662109375,
+                                                     "population_std_codes":  11.635678952037669,
+                                                     "min":  8,
+                                                     "max":  81,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.743408203125,
+                                                     "population_std_codes":  5.6488064372397693,
+                                                     "min":  35,
+                                                     "max":  76,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  15,
+                                "file":  "noise_ila1_15.csv",
+                                "sha256":  "A57E6541AC99D354D9A30373A46BA952C4615182E242092985527342EAD30A5F",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  21422,
+                                "last_counter":  25517,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  44.47119140625,
+                                                     "population_std_codes":  23.484123421525151,
+                                                     "min":  -6,
+                                                     "max":  97,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  14.58642578125,
+                                                     "population_std_codes":  31.3506870332906,
+                                                     "min":  -59,
+                                                     "max":  79,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  15,
+                                "file":  "noise_ila2_15.csv",
+                                "sha256":  "22613C1392909ED63CF305E9772278A382CC5250359BD025A2CEC3AF4996D861",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  23452,
+                                "last_counter":  27547,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  55.099853515625,
+                                                     "population_std_codes":  11.69351616456925,
+                                                     "min":  15,
+                                                     "max":  91,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  57.974853515625,
+                                                     "population_std_codes":  6.3931346293268829,
+                                                     "min":  38,
+                                                     "max":  81,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  16,
+                                "file":  "noise_ila1_16.csv",
+                                "sha256":  "E86152AEFBAEF84C85D98731B43BFDA86E42266068C37EE3FF05A23152B7F66E",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  64240,
+                                "last_counter":  2799,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  52.028076171875,
+                                                     "population_std_codes":  23.595290570772757,
+                                                     "min":  -8,
+                                                     "max":  106,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  22.64794921875,
+                                                     "population_std_codes":  31.030716348844113,
+                                                     "min":  -49,
+                                                     "max":  86,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  16,
+                                "file":  "noise_ila2_16.csv",
+                                "sha256":  "A446857F30AE6F908CB045E00AB50317EE5E78E61B8F4736AEA6F7BA86EFDD73",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  7902,
+                                "last_counter":  11997,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  47.54296875,
+                                                     "population_std_codes":  11.129107799157731,
+                                                     "min":  8,
+                                                     "max":  80,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  51.322021484375,
+                                                     "population_std_codes":  6.0704734466700305,
+                                                     "min":  33,
+                                                     "max":  74,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  17,
+                                "file":  "noise_ila1_17.csv",
+                                "sha256":  "E8BADC8594AEEDCB904A8D7F112F6282C7FFDFDB1416687F8DF5460EC034DAFF",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  16731,
+                                "last_counter":  20826,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.720703125,
+                                                     "population_std_codes":  23.614149316524514,
+                                                     "min":  -5,
+                                                     "max":  101,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  17.2919921875,
+                                                     "population_std_codes":  31.169171943202773,
+                                                     "min":  -51,
+                                                     "max":  83,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  17,
+                                "file":  "noise_ila2_17.csv",
+                                "sha256":  "5B227F9DE59431AA6EA8F43FCF32BCC6E75C8370A9AC661E842D4CADC50FF723",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  36235,
+                                "last_counter":  40330,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  49.33984375,
+                                                     "population_std_codes":  11.513419241556173,
+                                                     "min":  9,
+                                                     "max":  82,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.01513671875,
+                                                     "population_std_codes":  5.7195837319900722,
+                                                     "min":  35,
+                                                     "max":  75,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  18,
+                                "file":  "noise_ila1_18.csv",
+                                "sha256":  "3DA2CF913B133F3C548535FCD896F7F2769E66280A7FAA3B9C40A3C8A675ED0E",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  30172,
+                                "last_counter":  34267,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.751953125,
+                                                     "population_std_codes":  23.5727865496753,
+                                                     "min":  -8,
+                                                     "max":  100,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.86962890625,
+                                                     "population_std_codes":  31.229440040655778,
+                                                     "min":  -51,
+                                                     "max":  85,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  18,
+                                "file":  "noise_ila2_18.csv",
+                                "sha256":  "9AA672FC0F594E41473A86C76D0AA754D0865E44D20A7FAD60BA778BEA8D5CBE",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  30142,
+                                "last_counter":  34237,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  48.213134765625,
+                                                     "population_std_codes":  11.649534482107299,
+                                                     "min":  6,
+                                                     "max":  82,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  52.1884765625,
+                                                     "population_std_codes":  5.5444866357615279,
+                                                     "min":  37,
+                                                     "max":  72,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  19,
+                                "file":  "noise_ila1_19.csv",
+                                "sha256":  "004FB60D91814459FF6351A8623D6DBC6AD7CA621E863761A56A0AFDF2A6F152",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  9849,
+                                "last_counter":  13944,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  47.61865234375,
+                                                     "population_std_codes":  23.516306753826644,
+                                                     "min":  -7,
+                                                     "max":  101,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  18.578369140625,
+                                                     "population_std_codes":  31.370925577021914,
+                                                     "min":  -53,
+                                                     "max":  82,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  19,
+                                "file":  "noise_ila2_19.csv",
+                                "sha256":  "EEFE2D8AE588650B023D08E7AD7B6E48994E665336EAF28A88170ABF7BBEC2BA",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  24469,
+                                "last_counter":  28564,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  49.09619140625,
+                                                     "population_std_codes":  11.60652619599696,
+                                                     "min":  9,
+                                                     "max":  81,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  52.63623046875,
+                                                     "population_std_codes":  5.7288585395028,
+                                                     "min":  35,
+                                                     "max":  74,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  1,
+                                "uuid":  "988CAB086EA150AEA790D0B6E6393671",
+                                "record":  20,
+                                "file":  "noise_ila1_20.csv",
+                                "sha256":  "16E37516932F16A3FDE57E45509FD4D3622DF0B1C3ABB1A745EB8561C48BB170",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  38554,
+                                "last_counter":  42649,
+                                "channels":  [
+                                                 {
+                                                     "channel":  0,
+                                                     "mean_codes":  53.77685546875,
+                                                     "population_std_codes":  23.163123378404158,
+                                                     "min":  -4,
+                                                     "max":  105,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  1,
+                                                     "mean_codes":  24.512939453125,
+                                                     "population_std_codes":  30.97708686586834,
+                                                     "min":  -46,
+                                                     "max":  89,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            },
+                            {
+                                "ila":  2,
+                                "uuid":  "A089B1EF51C85A4EA456C16053509ABB",
+                                "record":  20,
+                                "file":  "noise_ila2_20.csv",
+                                "sha256":  "62BB54D5DC6062EFF8112A424F3528495C07BAB30CAD128BDAAED75DEA03D80B",
+                                "samples":  4096,
+                                "counter_errors":  0,
+                                "status_errors":  0,
+                                "first_counter":  33634,
+                                "last_counter":  37729,
+                                "channels":  [
+                                                 {
+                                                     "channel":  2,
+                                                     "mean_codes":  50.10107421875,
+                                                     "population_std_codes":  11.520470012755734,
+                                                     "min":  10,
+                                                     "max":  84,
+                                                     "mapping_errors":  0
+                                                 },
+                                                 {
+                                                     "channel":  3,
+                                                     "mean_codes":  53.25634765625,
+                                                     "population_std_codes":  5.8503229027665755,
+                                                     "min":  35,
+                                                     "max":  74,
+                                                     "mapping_errors":  0
+                                                 }
+                                             ]
+                            }
+                        ],
+    "channel_summary":  [
+                            {
+                                "channel":  0,
+                                "records":  20,
+                                "samples":  81920,
+                                "within_record_rms_codes":  23.551707973206838,
+                                "min_record_std_codes":  23.163123378404158,
+                                "max_record_std_codes":  23.842834675069835,
+                                "mean_dc_codes":  47.565783691406253,
+                                "min_record_mean_codes":  43.119873046875,
+                                "max_record_mean_codes":  53.77685546875
+                            },
+                            {
+                                "channel":  1,
+                                "records":  20,
+                                "samples":  81920,
+                                "within_record_rms_codes":  31.235758878775258,
+                                "min_record_std_codes":  30.97708686586834,
+                                "max_record_std_codes":  31.586446127239046,
+                                "mean_dc_codes":  18.274914550781251,
+                                "min_record_mean_codes":  13.69140625,
+                                "max_record_mean_codes":  24.512939453125
+                            },
+                            {
+                                "channel":  2,
+                                "records":  20,
+                                "samples":  81920,
+                                "within_record_rms_codes":  11.667657853139277,
+                                "min_record_std_codes":  11.129107799157731,
+                                "max_record_std_codes":  12.25266781532655,
+                                "mean_dc_codes":  50.80670166015625,
+                                "min_record_mean_codes":  47.54296875,
+                                "max_record_mean_codes":  58.0859375
+                            },
+                            {
+                                "channel":  3,
+                                "records":  20,
+                                "samples":  81920,
+                                "within_record_rms_codes":  5.8386580582098757,
+                                "min_record_std_codes":  5.5444866357615279,
+                                "max_record_std_codes":  6.9263397180969744,
+                                "mean_dc_codes":  54.18853759765625,
+                                "min_record_mean_codes":  51.18212890625,
+                                "max_record_mean_codes":  61.2578125
+                            }
+                        ],
+    "total_channel_samples":  327680,
+    "simultaneous_four_channel_alignment_verified":  false,
+    "calibrated_noise_verified":  false,
+    "scientific_signoff":  false,
+    "publication_authorized":  false
+}

@@ -1,0 +1,664 @@
+{
+  "classification": "DERIVED_UNCALIBRATED_SYSTEM_MATCHING_AND_HISTORICAL_LEAKAGE",
+  "sources": {
+    "dynamic": [
+      "review63a_fix1_20261213_072214_230506/review.json",
+      "05E41A8149DC24F5F7E4645FCC1CB094177E303FC19ED2BF44F9730B6F36B9FA"
+    ],
+    "noise": [
+      "review64a_20261213_073634_119830/review.json",
+      "2618DAC8362F6ACA702BBA27637A1AA8A8F97E4D49322748AF7E4C74E4ECE777"
+    ],
+    "mapping": [
+      "review58b_20261212_171437_509/mapping_review.json",
+      "6F554B41A9587D3540280444B62F7D34F56320174657203A89E7AF5C04F9916E"
+    ]
+  },
+  "relative_gain": [
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 1000000,
+      "channel": 0,
+      "peak_codes": 558.3461631462883,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.4761558842128001,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 1000000,
+      "channel": 1,
+      "peak_codes": 564.2353689471622,
+      "relative_to_ch0_db": 0.09113540435614229,
+      "peak_to_peak_channel_spread_db": 0.4761558842128001,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 1000000,
+      "channel": 2,
+      "peak_codes": 537.5680221932231,
+      "relative_to_ch0_db": -0.32940219494699563,
+      "peak_to_peak_channel_spread_db": 0.4761558842128001,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 1000000,
+      "channel": 3,
+      "peak_codes": 534.1368145812473,
+      "relative_to_ch0_db": -0.3850204798566576,
+      "peak_to_peak_channel_spread_db": 0.4761558842128001,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 5000000,
+      "channel": 0,
+      "peak_codes": 552.8453705763527,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.3611983516159583,
+      "relative_to_same_channel_1mhz_db": -0.08599717696415828
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 5000000,
+      "channel": 1,
+      "peak_codes": 560.220651753184,
+      "relative_to_ch0_db": 0.11510874400084123,
+      "peak_to_peak_channel_spread_db": 0.3611983516159583,
+      "relative_to_same_channel_1mhz_db": -0.06202383731945822
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 5000000,
+      "channel": 2,
+      "peak_codes": 541.2688368059083,
+      "relative_to_ch0_db": -0.18381307297762545,
+      "peak_to_peak_channel_spread_db": 0.3611983516159583,
+      "relative_to_same_channel_1mhz_db": 0.0595919450052123
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 5000000,
+      "channel": 3,
+      "peak_codes": 537.4018991359952,
+      "relative_to_ch0_db": -0.24608960761511586,
+      "peak_to_peak_channel_spread_db": 0.3611983516159583,
+      "relative_to_same_channel_1mhz_db": 0.05293369527738415
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 10000000,
+      "channel": 0,
+      "peak_codes": 509.10638825372774,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.3080157829682716,
+      "relative_to_same_channel_1mhz_db": -0.8018997900785378
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 10000000,
+      "channel": 1,
+      "peak_codes": 517.1272461127029,
+      "relative_to_ch0_db": 0.1357774730716101,
+      "peak_to_peak_channel_spread_db": 0.3080157829682716,
+      "relative_to_same_channel_1mhz_db": -0.7572577213630683
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 10000000,
+      "channel": 2,
+      "peak_codes": 503.7808728878644,
+      "relative_to_ch0_db": -0.0913374405166706,
+      "peak_to_peak_channel_spread_db": 0.3080157829682716,
+      "relative_to_same_channel_1mhz_db": -0.5638350356482131
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 10000000,
+      "channel": 3,
+      "peak_codes": 499.1104134532813,
+      "relative_to_ch0_db": -0.17223830989666178,
+      "peak_to_peak_channel_spread_db": 0.3080157829682716,
+      "relative_to_same_channel_1mhz_db": -0.5891176201185414
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 20000000,
+      "channel": 0,
+      "peak_codes": 610.4320846485922,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.17634155926339323,
+      "relative_to_same_channel_1mhz_db": 0.7746763242802168
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 20000000,
+      "channel": 1,
+      "peak_codes": 617.9187418088237,
+      "relative_to_ch0_db": 0.10588030989915476,
+      "peak_to_peak_channel_spread_db": 0.17634155926339323,
+      "relative_to_same_channel_1mhz_db": 0.7894212298232286
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 20000000,
+      "channel": 2,
+      "peak_codes": 612.7929483507878,
+      "relative_to_ch0_db": 0.03352813501468745,
+      "peak_to_peak_channel_spread_db": 0.17634155926339323,
+      "relative_to_same_channel_1mhz_db": 1.1376066542418992
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 20000000,
+      "channel": 3,
+      "peak_codes": 605.5001984778067,
+      "relative_to_ch0_db": -0.07046124936423867,
+      "peak_to_peak_channel_spread_db": 0.17634155926339323,
+      "relative_to_same_channel_1mhz_db": 1.089235554772635
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 30000000,
+      "channel": 0,
+      "peak_codes": 532.3896431141874,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.20996046758885975,
+      "relative_to_same_channel_1mhz_db": -0.4134787558003964
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 30000000,
+      "channel": 1,
+      "peak_codes": 543.2673960511376,
+      "relative_to_ch0_db": 0.17568087052292458,
+      "peak_to_peak_channel_spread_db": 0.20996046758885975,
+      "relative_to_same_channel_1mhz_db": -0.3289332896336149
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 30000000,
+      "channel": 2,
+      "peak_codes": 545.4156831237561,
+      "relative_to_ch0_db": 0.20996046758885975,
+      "peak_to_peak_channel_spread_db": 0.20996046758885975,
+      "relative_to_same_channel_1mhz_db": 0.1258839067354567
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 30000000,
+      "channel": 3,
+      "peak_codes": 535.5962100800012,
+      "relative_to_ch0_db": 0.05215793896724745,
+      "peak_to_peak_channel_spread_db": 0.20996046758885975,
+      "relative_to_same_channel_1mhz_db": 0.023699663023509305
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 60000000,
+      "channel": 0,
+      "peak_codes": 312.01050227825334,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.7598279744479186,
+      "relative_to_same_channel_1mhz_db": -5.054686469359673
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 60000000,
+      "channel": 1,
+      "peak_codes": 338.39306890899815,
+      "relative_to_ch0_db": 0.7050449291161873,
+      "peak_to_peak_channel_spread_db": 0.7598279744479186,
+      "relative_to_same_channel_1mhz_db": -4.440776944599628
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 60000000,
+      "channel": 2,
+      "peak_codes": 340.53410317830816,
+      "relative_to_ch0_db": 0.7598279744479186,
+      "peak_to_peak_channel_spread_db": 0.7598279744479186,
+      "relative_to_same_channel_1mhz_db": -3.9654562999647576
+    },
+    {
+      "generator_dbm": -10,
+      "frequency_hz": 60000000,
+      "channel": 3,
+      "peak_codes": 318.8420598400926,
+      "relative_to_ch0_db": 0.1881278709990586,
+      "peak_to_peak_channel_spread_db": 0.7598279744479186,
+      "relative_to_same_channel_1mhz_db": -4.4815381185039564
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 1000000,
+      "channel": 0,
+      "peak_codes": 1124.0494601120295,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.4794752696353809,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 1000000,
+      "channel": 1,
+      "peak_codes": 1137.162620500729,
+      "relative_to_ch0_db": 0.10074308533316985,
+      "peak_to_peak_channel_spread_db": 0.4794752696353809,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 1000000,
+      "channel": 2,
+      "peak_codes": 1082.7776207425502,
+      "relative_to_ch0_db": -0.3249230066002817,
+      "peak_to_peak_channel_spread_db": 0.4794752696353809,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 1000000,
+      "channel": 3,
+      "peak_codes": 1076.0905366535455,
+      "relative_to_ch0_db": -0.3787321843022102,
+      "peak_to_peak_channel_spread_db": 0.4794752696353809,
+      "relative_to_same_channel_1mhz_db": 0.0
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 5000000,
+      "channel": 0,
+      "peak_codes": 1103.2064605179964,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.3621022675505968,
+      "relative_to_same_channel_1mhz_db": -0.16257249798781573
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 5000000,
+      "channel": 1,
+      "peak_codes": 1118.1329369962202,
+      "relative_to_ch0_db": 0.11673288550387717,
+      "peak_to_peak_channel_spread_db": 0.3621022675505968,
+      "relative_to_same_channel_1mhz_db": -0.14658269781710823
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 5000000,
+      "channel": 2,
+      "peak_codes": 1079.7726278923317,
+      "relative_to_ch0_db": -0.18648964995816183,
+      "peak_to_peak_channel_spread_db": 0.3621022675505968,
+      "relative_to_same_channel_1mhz_db": -0.024139141345696193
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 5000000,
+      "channel": 3,
+      "peak_codes": 1072.4778399689742,
+      "relative_to_ch0_db": -0.24536938204671913,
+      "peak_to_peak_channel_spread_db": 0.3621022675505968,
+      "relative_to_same_channel_1mhz_db": -0.029209695732323987
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 10000000,
+      "channel": 0,
+      "peak_codes": 1004.792786706632,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.2998937699172762,
+      "relative_to_same_channel_1mhz_db": -0.9741782541017863
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 10000000,
+      "channel": 1,
+      "peak_codes": 1020.3436532896628,
+      "relative_to_ch0_db": 0.13339917572293034,
+      "peak_to_peak_channel_spread_db": 0.2998937699172762,
+      "relative_to_same_channel_1mhz_db": -0.9415221637120252
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 10000000,
+      "channel": 2,
+      "peak_codes": 994.2215282236798,
+      "relative_to_ch0_db": -0.09186691639274185,
+      "peak_to_peak_channel_spread_db": 0.2998937699172762,
+      "relative_to_same_channel_1mhz_db": -0.7411221638942461
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 10000000,
+      "channel": 3,
+      "peak_codes": 985.7159385518924,
+      "relative_to_ch0_db": -0.1664945941943451,
+      "peak_to_peak_channel_spread_db": 0.2998937699172762,
+      "relative_to_same_channel_1mhz_db": -0.761940663993921
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 20000000,
+      "channel": 0,
+      "peak_codes": 1227.1532470179677,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.18230067348592668,
+      "relative_to_same_channel_1mhz_db": 0.7622675898526938
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 20000000,
+      "channel": 1,
+      "peak_codes": 1244.572689679172,
+      "relative_to_ch0_db": 0.12242931893680913,
+      "peak_to_peak_channel_spread_db": 0.18230067348592668,
+      "relative_to_same_channel_1mhz_db": 0.783953823456333
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 20000000,
+      "channel": 2,
+      "peak_codes": 1233.8639727316352,
+      "relative_to_ch0_db": 0.0473696542562172,
+      "peak_to_peak_channel_spread_db": 0.18230067348592668,
+      "relative_to_same_channel_1mhz_db": 1.1345602507091934
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 20000000,
+      "channel": 3,
+      "peak_codes": 1218.7236336906026,
+      "relative_to_ch0_db": -0.05987135454911785,
+      "peak_to_peak_channel_spread_db": 0.18230067348592668,
+      "relative_to_same_channel_1mhz_db": 1.081128419605786
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 30000000,
+      "channel": 0,
+      "peak_codes": 1050.7826333370958,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.2135825059859569,
+      "relative_to_same_channel_1mhz_db": -0.5854506985305705
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 30000000,
+      "channel": 1,
+      "peak_codes": 1072.2941577483111,
+      "relative_to_ch0_db": 0.17602106734789258,
+      "peak_to_peak_channel_spread_db": 0.2135825059859569,
+      "relative_to_same_channel_1mhz_db": -0.5101727165158481
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 30000000,
+      "channel": 2,
+      "peak_codes": 1076.9412492621034,
+      "relative_to_ch0_db": 0.2135825059859569,
+      "peak_to_peak_channel_spread_db": 0.2135825059859569,
+      "relative_to_same_channel_1mhz_db": -0.04694518594433248
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 30000000,
+      "channel": 3,
+      "peak_codes": 1057.2504860693107,
+      "relative_to_ch0_db": 0.053300141062668935,
+      "peak_to_peak_channel_spread_db": 0.2135825059859569,
+      "relative_to_same_channel_1mhz_db": -0.1534183731656909
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 60000000,
+      "channel": 0,
+      "peak_codes": 624.1027624557968,
+      "relative_to_ch0_db": 0.0,
+      "peak_to_peak_channel_spread_db": 0.7670393173452756,
+      "relative_to_same_channel_1mhz_db": -5.110586329258945
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 60000000,
+      "channel": 1,
+      "peak_codes": 677.337821584336,
+      "relative_to_ch0_db": 0.7109844355271737,
+      "peak_to_peak_channel_spread_db": 0.7670393173452756,
+      "relative_to_same_channel_1mhz_db": -4.500344979064942
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 60000000,
+      "channel": 2,
+      "peak_codes": 681.723195071851,
+      "relative_to_ch0_db": 0.7670393173452756,
+      "peak_to_peak_channel_spread_db": 0.7670393173452756,
+      "relative_to_same_channel_1mhz_db": -4.018624005313387
+    },
+    {
+      "generator_dbm": -4,
+      "frequency_hz": 60000000,
+      "channel": 3,
+      "peak_codes": 638.8147222116187,
+      "relative_to_ch0_db": 0.20237622992508056,
+      "peak_to_peak_channel_spread_db": 0.7670393173452756,
+      "relative_to_same_channel_1mhz_db": -4.529477915031653
+    }
+  ],
+  "historical_leakage": [
+    {
+      "driven_input": "IN1",
+      "driven_channel": 0,
+      "victim_channel": 1,
+      "driven_mean_peak_codes": 734.7596630410839,
+      "victim_mean_peak_codes": 1.0684146666128573,
+      "observed_mean_tone_ratio_db": -56.74810930338826,
+      "observed_max_over_min_ratio_db": -54.452430288720336,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN1",
+      "driven_channel": 0,
+      "victim_channel": 2,
+      "driven_mean_peak_codes": 734.7596630410839,
+      "victim_mean_peak_codes": 0.30245668428713857,
+      "observed_mean_tone_ratio_db": -67.70964238935194,
+      "observed_max_over_min_ratio_db": -63.85666352380816,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN1",
+      "driven_channel": 0,
+      "victim_channel": 3,
+      "driven_mean_peak_codes": 734.7596630410839,
+      "victim_mean_peak_codes": 0.2592572443372238,
+      "observed_mean_tone_ratio_db": -69.04828811486115,
+      "observed_max_over_min_ratio_db": -66.63695807293485,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN2",
+      "driven_channel": 1,
+      "victim_channel": 0,
+      "driven_mean_peak_codes": 742.2614924289738,
+      "victim_mean_peak_codes": 1.0309597565033253,
+      "observed_mean_tone_ratio_db": -57.14630435123279,
+      "observed_max_over_min_ratio_db": -54.75507792336834,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN2",
+      "driven_channel": 1,
+      "victim_channel": 2,
+      "driven_mean_peak_codes": 742.2614924289738,
+      "victim_mean_peak_codes": 0.6710874543923874,
+      "observed_mean_tone_ratio_db": -60.87555621000905,
+      "observed_max_over_min_ratio_db": -59.143941164837315,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN2",
+      "driven_channel": 1,
+      "victim_channel": 3,
+      "driven_mean_peak_codes": 742.2614924289738,
+      "victim_mean_peak_codes": 0.339705267041375,
+      "observed_mean_tone_ratio_db": -66.78909299907201,
+      "observed_max_over_min_ratio_db": -65.6879678863523,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN3",
+      "driven_channel": 2,
+      "victim_channel": 0,
+      "driven_mean_peak_codes": 720.2450594492439,
+      "victim_mean_peak_codes": 0.5576281951172318,
+      "observed_mean_tone_ratio_db": -62.22271126418881,
+      "observed_max_over_min_ratio_db": -59.240376282714266,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN3",
+      "driven_channel": 2,
+      "victim_channel": 1,
+      "driven_mean_peak_codes": 720.2450594492439,
+      "victim_mean_peak_codes": 1.4369838524168221,
+      "observed_mean_tone_ratio_db": -54.000567999325796,
+      "observed_max_over_min_ratio_db": -52.69445401869528,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN3",
+      "driven_channel": 2,
+      "victim_channel": 3,
+      "driven_mean_peak_codes": 720.2450594492439,
+      "victim_mean_peak_codes": 0.3631564345907661,
+      "observed_mean_tone_ratio_db": -65.94773088570383,
+      "observed_max_over_min_ratio_db": -63.70969425451691,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN4",
+      "driven_channel": 3,
+      "victim_channel": 0,
+      "driven_mean_peak_codes": 715.7844325666969,
+      "victim_mean_peak_codes": 0.5989924333914446,
+      "observed_mean_tone_ratio_db": -61.54721824934269,
+      "observed_max_over_min_ratio_db": -58.65209540386466,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN4",
+      "driven_channel": 3,
+      "victim_channel": 1,
+      "driven_mean_peak_codes": 715.7844325666969,
+      "victim_mean_peak_codes": 1.873486996649645,
+      "observed_mean_tone_ratio_db": -51.64263131322013,
+      "observed_max_over_min_ratio_db": -51.36693323596715,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    },
+    {
+      "driven_input": "IN4",
+      "driven_channel": 3,
+      "victim_channel": 2,
+      "driven_mean_peak_codes": 715.7844325666969,
+      "victim_mean_peak_codes": 0.897370666568149,
+      "observed_mean_tone_ratio_db": -58.036207593206335,
+      "observed_max_over_min_ratio_db": -56.31668191936386,
+      "session": "historical_pre_restoration",
+      "generator_dbm": -16,
+      "nominal_frequency_hz": 1007080
+    }
+  ],
+  "offset_comparison": [
+    {
+      "channel": 0,
+      "old_rms_codes": 23.5410677696036,
+      "new_rms_codes": 5.97789684783553,
+      "rms_reduction_percent": 74.60651782518448,
+      "old_dc_codes": 45.91861572265625,
+      "new_dc_codes": 46.3677001953125,
+      "new_dc_min_codes": 41.142578125,
+      "new_dc_max_codes": 52.167724609375,
+      "old_bin8_band_power_codes2": 332.2059513605108,
+      "new_bin8_band_power_codes2": 0.24856144512352113,
+      "old_bin8_band_fraction": 0.5591353228229529,
+      "new_bin8_band_fraction": 0.0069534741984227265
+    },
+    {
+      "channel": 1,
+      "old_rms_codes": 31.201301356708097,
+      "new_rms_codes": 6.082814939720357,
+      "rms_reduction_percent": 80.50461142572635,
+      "old_dc_codes": 17.03082275390625,
+      "new_dc_codes": 10.572509765625,
+      "new_dc_min_codes": 6.046875,
+      "new_dc_max_codes": 16.661865234375,
+      "old_bin8_band_power_codes2": 663.0690125245891,
+      "new_bin8_band_power_codes2": 0.31239464006365647,
+      "old_bin8_band_fraction": 0.7671903664571216,
+      "new_bin8_band_fraction": 0.008461204294284333
+    },
+    {
+      "channel": 2,
+      "old_rms_codes": 11.648022809184942,
+      "new_rms_codes": 6.648964037143971,
+      "rms_reduction_percent": 42.917659537024676,
+      "old_dc_codes": 48.577197265625,
+      "new_dc_codes": 44.69241943359375,
+      "new_dc_min_codes": 37.4638671875,
+      "new_dc_max_codes": 50.4501953125,
+      "old_bin8_band_power_codes2": 5.106070063110285,
+      "new_bin8_band_power_codes2": 0.3495498091072623,
+      "old_bin8_band_fraction": 0.11013278039419154,
+      "new_bin8_band_fraction": 0.008271149553326166
+    },
+    {
+      "channel": 3,
+      "old_rms_codes": 5.9873046412084525,
+      "new_rms_codes": 6.5171245937288385,
+      "rms_reduction_percent": -8.849056199242433,
+      "old_dc_codes": 52.8416748046875,
+      "new_dc_codes": 48.91986083984375,
+      "new_dc_min_codes": 41.5087890625,
+      "new_dc_max_codes": 54.780029296875,
+      "old_bin8_band_power_codes2": 1.2743553643201107,
+      "new_bin8_band_power_codes2": 0.2579122661104636,
+      "old_bin8_band_fraction": 0.03456353331235405,
+      "new_bin8_band_fraction": 0.006373154805556374
+    }
+  ],
+  "scientific_signoff": false,
+  "publication_authorized": false,
+  "raw_csv_recheck_performed": false,
+  "limitations": [
+    "Report hashes verified; previous raw rechecks relied upon, not repeated.",
+    "Relative gain includes splitter/cable/generator differences; no calibrated input voltage.",
+    "Historical leakage is observed tone ratio in prior session, not calibrated isolation or current-state crosstalk. No subtraction of noise floor or attribution to ADC.",
+    "Sequential ILA records do not establish inter-pair phase matching."
+  ]
+}

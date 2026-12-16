@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "baseline": 120,
+    "crosstalk": 80,
+    "dynamic": 240,
+    "ethernet_comparison": 40,
+    "mapping": 24,
+    "noise": 80,
+    "support": 0,
+    "checkerboard_snapshot_csv": 98
+  },
+  "primary_csv_count": 400,
+  "scope": "Original pinned captures and review reports; supporting derived tables hashed at transfer; no scientific signoff."
+}

@@ -1,0 +1,21 @@
+{
+    "physical_input":  "IN2",
+    "direct_connection_no_splitter_operator_confirmed":  true,
+    "other_three_50ohm_operator_confirmed":  true,
+    "safe_input_range_operator_confirmed":  true,
+    "generator_settings_operator_confirmed":  true,
+    "generator_set_dbm":  -16,
+    "generator_set_offset_v":  0,
+    "generator_set_frequency_hz":  1007080,
+    "scope_connected":  false,
+    "measured_vpp":  null,
+    "measured_offset_v":  null,
+    "measured_frequency_hz":  null,
+    "nominal_sample_rate_hz":  125000000,
+    "tone_bin":  33,
+    "operator_note":  "Current post-restoration session, IN2 directly driven, IN1 IN3 IN4 terminated, no scope",
+    "utc":  "2026-12-13T07:58:43.4560397Z",
+    "release":  "corrected_202",
+    "hardware_setup_independently_verified":  false,
+    "classification":  "CURRENT_SINGLE_INPUT_LEAKAGE_PILOT"
+}

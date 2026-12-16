@@ -1,0 +1,21 @@
+{
+    "physical_inputs":  [
+                            "IN1",
+                            "IN2",
+                            "IN3",
+                            "IN4"
+                        ],
+    "topology":  "QualifiedFourWaySplitter",
+    "generator_set_dbm":  -10,
+    "generator_set_offset_v":  0,
+    "generator_set_frequency_hz":  1000000,
+    "scope_connected":  false,
+    "measured_vpp":  null,
+    "measured_offset_v":  null,
+    "measured_frequency_hz":  null,
+    "safe_input_and_termination_operator_confirmed":  true,
+    "operator_note":  "Cascaded splitters, all four inputs, 1 MHz, -10 dBm, no scope",
+    "utc":  "2026-12-13T06:31:59.9413050Z",
+    "release":  "corrected_202",
+    "classification":  "UNCALIBRATED_FOUR_CHANNEL_SYSTEM_LOW_LEVEL_PILOT"
+}
