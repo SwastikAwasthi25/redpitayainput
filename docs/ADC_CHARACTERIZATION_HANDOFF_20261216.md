@@ -63,6 +63,8 @@ The original SSA3032X broad-sweep archive is named `A (1).zip` and has SHA-256 `
 | 30 | -12.19 | -6.24 | 1 MHz |
 | 60 | -12.28 | -6.29 | 1 MHz |
 
+Additional trace audit: in the nominal -10 dBm files at 5, 10, 20, 30 and 60 MHz, the largest recorded point occurs at the lower sweep boundary (100 kHz), at -9.93, -8.73, -8.72, -8.70 and -8.69 dBm respectively. The table above describes the expected fundamental region, not the global maximum. The boundary feature requires a controlled narrow-span/attenuation check; it is not yet established to be a real generator spur. Do not use these broad traces alone to certify source purity.
+
 The broad sweep does not establish weak-harmonic source purity. Narrow-RBW harmonic checks, actual board-input voltage measurement, calibrated dynamic performance and bandwidth, linearity, jitter, phase/delay matching and separate-session repeatability remain open. The oscilloscope archive B.zip contained empty CSVs and is not a voltage measurement.
 
 The earlier approximate engineering workload estimate is not a formal percentage of completed IEEE 1241 tests. Use the actual evidence and measurement scope to decide which tests need further work.
