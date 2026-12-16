@@ -62,6 +62,18 @@ Before attributing distortion to an ADC, characterize the stimulus separately us
 - Use one driven input and terminate the other inputs during leakage tests. Preserve absolute victim tone estimates, aggressor amplitude, background floor and record-to-record spread; distinguish measured system leakage from intrinsic converter isolation.
 - Retain rejected captures and their reasons separately. Do not combine results from mismatched stimulus levels or changed hardware configurations without qualification.
 
+## Session-change log and private evidence handoff
+
+Record actual range-jumper positions, driven-input load and unused-input terminations, source/filter and splitter part numbers, cable arrangement, adapter and interface state, and programmed JTAG frequency with readback. Record whether a power cycle, volatile FPGA image reload, or software-session restart occurred; these are different events. Mark unrecorded settings as unknown instead of reconstructing them from nominal source settings or ADC amplitude. A before/after observation alone does not establish a causal mechanism.
+
+When handing off measurements to an authorized collaborator:
+
+- Supply original accepted capture files together with their original review reports, analysis scripts, setup metadata and capture logs. Identify rejected and historical runs separately.
+- Preserve the capture directory structure and file identities. Check existing report and capture hashes against the original manifest before transfer; generate a separate manifest of relative paths, byte counts and SHA-256 hashes for the transferred copy.
+- Have the recipient check the transfer manifest and confirm missing or unmatched files before reanalysis. A successful hash check establishes file identity, not measurement validity.
+- Record the analyzer version and original path dependencies. Do not assume that a copied review script can run unmodified on a different workstation.
+- Keep nonpublic captures and lab-specific material in approved private storage. Public documentation may describe the method without publishing the evidence or implying scientific qualification.
+
 ## Summary
 
 | Metric / units | Estimate | Spread / uncertainty | Record IDs | Qualification or limitation |
