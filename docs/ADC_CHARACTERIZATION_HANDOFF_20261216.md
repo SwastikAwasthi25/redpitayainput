@@ -78,3 +78,15 @@ Additional trace audit: in the nominal -10 dBm files at 5, 10, 20, 30 and 60 MHz
 The broad sweep does not establish weak-harmonic source purity. Narrow-RBW harmonic checks, actual board-input voltage measurement, calibrated dynamic performance and bandwidth, linearity, jitter, phase/delay matching and separate-session repeatability remain open. The oscilloscope archive B.zip contained empty CSVs and is not a voltage measurement.
 
 The earlier approximate engineering workload estimate is not a formal percentage of completed IEEE 1241 tests. Use the actual evidence and measurement scope to decide which tests need further work.
+
+## 17 December — repeated scope voltage check (Step 68B Fix1)
+
+The three-file rehearsal archive `PartB_rehersed_68B.zip` (SHA-256 `FA3106FC71B6D839BFB691972C9683D534877D8AD045D026BE401B1F5F88237F`) was inspected offline. Each trace declares 64000 positions, 1 GSa/s, 100 mV amplitude scale and 4 mV resolution. The operator reports that an external 50-ohm terminator was connected throughout; its resistance, location and RF behavior have not been independently verified.
+
+| Setting | Fitted fundamental Vpp | Fitted frequency | Disposition |
+| --- | ---: | ---: | --- |
+| 1 MHz, -10 dBm | 414.233 mV | 1000003 Hz | Repeatable but absolute reference unresolved |
+| 60 MHz, -10 dBm | 743.954 mV | 60000241 Hz | Repeatable but absolute reference unresolved |
+| 60 MHz, -4 dBm | Not accepted | Not fitted | 16644 nonnumeric positions and 17057 samples at -524 mV |
+
+The complete numeric traces were fitted by least squares to a sinusoid plus DC offset, refining frequency near the FFT peak using the nominal exported sample interval. A nominal -10 dBm sine delivered into 50 ohms corresponds to 200 mVpp. The observed disagreement is +6.32 dB at 1 MHz and +11.41 dB at 60 MHz. Do not infer generator output power from the scope readings until the load and scaling are verified. Next: controlled same-cable comparison against the spectrum analyzer at 1 MHz, test the scope with and without a known RF termination, confirm 1x channel scaling, and only then repeat the 60 MHz check with sufficient vertical headroom. Absolute board-input voltage and source qualification remain on HOLD. Raw rehearsal traces are not included in this documentation commit.
