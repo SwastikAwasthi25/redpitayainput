@@ -26,3 +26,13 @@ Validate finite samples and monotonic timestamps; infer the exported sample spac
 Use the measured board-input amplitude and a qualified reference for absolute gain or full-scale metrics. An unknown source/measurement discrepancy is an explicit hold, not a numeric correction factor. Keep dynamic pilot results, noise, gain, linearity, bandwidth, jitter, crosstalk, phase/delay matching and controlled repeatability as separate acceptance gates. Record the evidence each gate actually supports and leave unsupported claims open.
 
 Raw lab traces, hardware configurations and unpublished numerical results are outside the scope of this checklist.
+
+## Derived-record reconciliation
+
+Before requesting new acquisitions, verify the digest of each report and cross-reference each derived record to its original capture identity. Check that the condition grid is complete, channels are mapped to the expected capture interface, repeated records are unique, and summary CSVs agree with their canonical report. Recompute group means, extrema, relative level changes and channel spread from the record-level metrics; preserve the original averaging convention (for example, mean of record dB values versus pooled linear powers).
+
+For a sine fit with peak amplitude A and residual RMS r, the signal power estimate is A²/2 and the SINAD estimate is 10 log10(A²/(2r²)). When a harmonic projection partitions residual power into harmonic and non-harmonic components, check the identity 10^(-SINAD/10) = 10^(-SNR/10) + 10^(THD_dBc/10) at record level, with consistent units and reference. This identity tests arithmetic consistency, not the validity of the original spectral algorithm or raw samples.
+
+Use an explicit full-scale code reference for dBFS. An ENOB indicator computed as (SINAD - 1.76)/6.02 from a low-amplitude tone must not be presented as a measured full-scale ENOB. For nominal sample rate Fs, fold an analog harmonic h*f0 into [0, Fs/2] when inspecting sampled data. Do not equate source harmonic dBc with aggregate sampled THD or with a largest-bin SFDR estimate. A comparison between direct-source and system-path response taken at different reference planes or sessions is a diagnostic flag, not a calibrated de-embedding.
+
+If a scalar report cannot identify the relevant spectral peak or harmonic, select only the necessary existing raw captures, verify their original hashes and audit the time-domain decode and spectrum before scheduling new experiments. Report-level checks and raw-data checks are separate evidence grades.
