@@ -51,4 +51,17 @@ When comparing sessions, separate changes in stimulus level from changes in hard
 
 Keep unresolved timing/CDC findings, intermittent debug connectivity and analog interference as separate engineering risks. Do not reopen RTL or reroute without a concrete defect relevant to the measurement. See [digital pattern protocol](DIGITAL_PATTERN_VALIDATION_PROTOCOL.md), [November four-channel validation](FOUR_CHANNEL_VALIDATION_20261112.md) and [experimental alignment report](SINGLE_ILA_8CYCLE_ALIGNMENT_20261112.md).
 
+## Firmware-candidate qualification protocol
+
+Use this as a general checklist for any future initialization or capture firmware change. It is not a report of a new build or measurement.
+
+- Keep the known-working bitstream and matching probe file unchanged; record their file identities separately from those of the candidate.
+- Review the exact changed source and verify reset/restart behavior in simulation before implementation. Track the expected transaction sequence, frame boundaries and reset-state behavior.
+- Review routed timing by path class, not only the global worst slack. In particular, distinguish ADC input timing from internal debug-memory timing. An unconstrained output is not a demonstrated passing interface.
+- For an external timing assessment, account for source clock insertion, data-path delay, sampling edge, board propagation and uncertainty. A sensitivity sweep with widened input delays is not a measured board timing budget.
+- Prepare a matching bitstream/probe pair from the reviewed implementation. Confirm the device and debug-core identity before any capture.
+- Use a targeted comparison of the known-working and candidate images under one unchanged, previously qualified stimulus fixture. Verify data schema, counter continuity, status, raw-to-signed mapping and repeatability. Keep independent ILA triggers explicitly separate.
+- If a test fails, stop and check instrument settings, cables, termination and firmware identity before repeating measurements. Retain failed evidence and keep the tested baseline available for rollback.
+- Distinguish engineering functional qualification from calibrated converter characterization and production signoff. A new image must not silently inherit the earlier image's measured performance.
+
 Publication gate: obtain applicable clearance before releasing new measurement tables, raw data, diagnostic RTL, bitstreams or lab-specific reports. This document does not authorize their release.
