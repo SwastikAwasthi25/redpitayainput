@@ -20,6 +20,12 @@ This public documentation records the workflow and qualitative progress only. Ne
 - Investigated an upper-band monitor-amplitude discrepancy using a direct matched-load reference, termination substitution and finer frequency steps. The affected higher-level capture remains on hold when its verified voltage-reference screen fails. Scope-only observations are not new ADC captures.
 - Consolidated the local handoff with calculated indicators, plots, provenance and open qualification gates. Detailed bench results remain in the authorized review material.
 
+## Operating-level sweep closure and weak-signal pilot
+
+The existing operating-level dynamic sweep is closed as an engineering work package by the repository owner. Retain the earlier accepted frequency/level conditions and the held upper-band condition as distinct evidence; do not repeat the whole sweep solely to change its status. Near-full-scale dynamic qualification and a calibrated input-plane reference remain open where required by acceptance criteria.
+
+The next work package is a descending-source-level known-tone acquisition screen. Use the verified baseline, RF-off references and a strong-tone anchor to establish the fitted frequency, then freeze the frequency when assessing weak captures. Compare independently acquired weak records to RF-off fitted amplitude and residual noise; do not search the noise spectrum for an apparent best-fit tone. Record source settings separately from input-plane power. A provisional detection screen does not establish an absolute sensitivity, false-alarm rate or transient detection threshold. Treat this as planned until hardware evidence is reviewed.
+
 ## Characterization checklist (IEEE 1241-oriented)
 
 | Task | Status |
