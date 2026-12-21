@@ -1,5 +1,7 @@
 # Red Pitaya 4-Channel ADC — Complete FPGA Architecture & Reproducible Validation
 
+> **Characterization handoff — 21 December 2026:** Local engineering review now includes sequential multi-frequency dynamic measurements, partial-range histogram screening, controlled restart, candidate/baseline comparison and an upper-band reference-plane investigation. See the [measurement handoff and remaining checklist](docs/ADC_CHARACTERIZATION_HANDOFF.md), [RF stimulus review](docs/RF_STIMULUS_EVIDENCE_REVIEW.md) and [digital-pattern protocol](docs/DIGITAL_PATTERN_VALIDATION_PROTOCOL.md). New numerical bench results and internal artifacts remain private pending publication clearance; calibrated full-scale characterization and production qualification remain open.
+
 > **Experimental variant added — 12 November 2026:** In addition to the original two-ILA source snapshot and release, this repository includes a separately selectable **single-ILA four-channel two's-complement overlay** with an experimental **8-ADC0-clock CH0/CH1 register delay**. It was synthesized, routed and tested over HS3 JTAG on the Red Pitaya 4-input board. At 1 MHz, CH2/CH3's apparent lag versus CH0 moved from +7.767/+7.744 samples to -0.274/-0.253 samples after compensation. This is **observed sinusoidal phase alignment**, not proven simultaneous ADC sampling or absolute FIFO latency. See the **[alignment hardware report](docs/SINGLE_ILA_8CYCLE_ALIGNMENT_20261112.md)**, [sample extrema CSV](evidence/analysis/adc_1mhz_before_after_min_max_summary.csv), and [analysis script](scripts/analyze_single_ila_alignment.py). **The original release artifacts and default exported RTL snapshot have not been replaced.** CDC, ADC I/O timing and long-term FIFO stability remain open before production deployment.
 
 **Technical documentation, RTL architecture, reproducibility and experimental validation.**  
@@ -9,15 +11,27 @@
 >
 > **Newly verified (12 November 2026):** All four logical ADC channels produced 5 MHz-consistent sinusoidal data in two separate, 4,096-sample Vivado ILA captures. Both sample counters incremented continuously, ready/status flags stayed `0xF`, and the exact 14-bit raw-to-signed RTL mapping was confirmed. [Measured results and provenance](docs/FOUR_CHANNEL_VALIDATION_20261112.md).
 >
-> **Not yet proven for the baseline release:** Controlled physical connector-to-logical channel mapping, simultaneous four-channel acquisition, calibrated ADC performance, final PCB/ADC timing sign-off, a second-computer rebuild, or a hardware retest conclusively attributed to the separately rebuilt bitstream.
+> **Not yet proven in the original published baseline report:** Controlled physical connector-to-logical channel mapping, simultaneous four-channel acquisition, calibrated ADC performance, final PCB/ADC timing sign-off, a second-computer rebuild, or a hardware retest conclusively attributed to the separately rebuilt bitstream.
 >
 > **Self-contained design:** No PuzzleFW download, earlier firmware project, original PC folders or external project Tcl is needed. The actual RTL, IP configurations, Block Design, constraints, tested build Tcl, two recorded bitstream/probe pairs, CSVs and reports are in this repository. Building/programming still requires Vivado and suitable physical hardware.
 
 ![Original versus corrected 5 MHz hardware ILA capture](evidence/plots/before_after_hardware.png)
 
+## Start here
+
+| If you want to… | Read this first |
+| --- | --- |
+| Understand ADCs, FPGAs and ILAs from scratch | [Beginner guide and offline exercises](docs/BEGINNER_GUIDE.md) |
+| Study the actual firmware and why it works | [Architecture](#3-full-architecture) and [module hierarchy](#4-the-actual-module-hierarchy) |
+| Reproduce analysis without a board | [Clone and run the existing analysis](#12-clone-test-and-rebuild-a-bitstream) |
+| Check digital and analog evidence | [Digital-pattern protocol](docs/DIGITAL_PATTERN_VALIDATION_PROTOCOL.md), [RF stimulus review](docs/RF_STIMULUS_EVIDENCE_REVIEW.md) |
+| Learn what is qualified and how a candidate is reviewed | [Characterization handoff](docs/ADC_CHARACTERIZATION_HANDOFF.md), [release review and evidence template](docs/ENGINEERING_RELEASE_REVIEW.md) |
+
+The checked-in source and released artifacts described below are the **published baseline and experimental variants**. The review guidance does not replace that baseline or constitute a new firmware release. Engineering functionality, calibrated characterization and production qualification are distinct scopes.
+
 ## Documentation index
 
-1. [Goal and basic concepts](#1-goal-and-basic-concepts)
+1. [Objectives and system fundamentals](#1-objectives-and-system-fundamentals)
 2. [Hardware: what connects to what](#2-hardware-what-connects-to-what)
 3. [Full architecture](#3-full-architecture)
 4. [The actual module hierarchy](#4-the-actual-module-hierarchy)
@@ -32,8 +46,8 @@
 13. [Program hardware and capture samples](#13-program-hardware-and-capture-samples)
 14. [Repository files and portability](#14-repository-files-and-portability)
 15. [Troubleshooting](#15-troubleshooting)
-16. [What is verified and what remains](#16-what-is-verified-and-what-remains)
-17. [Step-by-step learning order and glossary](#17-step-by-step-learning-order-and-glossary)
+16. [Verification status and outstanding work](#16-verification-status-and-outstanding-work)
+17. [Architecture review sequence and terminology](#17-architecture-review-sequence-and-terminology)
 18. [Licenses and optional references](#18-licenses-and-optional-references)
 
 ---
@@ -530,7 +544,7 @@ A new computer must still have its own legally installed toolchain, confirm that
 
 **New evidence — 12 November 2026:** Four logical ADC channels (CH0–CH3) now have separate 4,096-sample ILA captures with 5 MHz-consistent fitted sinusoids, raw/signed bit-exact conversions, continuous sample counters and ready status `0xF`. This is **four-channel digital capture observation**, not proof of calibrated or simultaneously acquired four-channel analog performance. Full results and artifact SHA-256 fingerprints: [Four-channel ILA measurement report](docs/FOUR_CHANNEL_VALIDATION_20261112.md).
 
-**Pending:** Physical IN1–IN4/SMA-to-RTL mapping, independently controlled source levels per channel, calibrated input amplitude/performance, simultaneous four-channel acquisition evidence, production external setup/hold model, wider CDC review, repeat build on a separate PC, and confirmation that the *freshly rebuilt* bitstream was programmed for the new captures.
+**Pending in the original published hardware report:** Physical IN1–IN4/SMA-to-RTL mapping, independently controlled source levels per channel, calibrated input amplitude/performance, simultaneous four-channel acquisition evidence, production external setup/hold model, wider CDC review, repeat build on a separate PC, and confirmation that the *freshly rebuilt* bitstream was programmed for the new captures.
 
 **Do not claim** that this sandbox already includes VDIF, DMA, Ethernet or a full production acquisition system. Those are separate future integration stages.
 
