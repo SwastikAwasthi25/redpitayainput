@@ -1,6 +1,6 @@
 # ADC characterization: engineering progress and measurement handoff
 
-**Status checkpoint: 13 December 2026.** Standalone four-input ADC / ILA project; not the ADC–VDIF recorder.
+**Status checkpoint: 21 December 2026.** Standalone four-input ADC / ILA project; not the ADC–VDIF recorder.
 
 This public documentation records the workflow and qualitative progress only. New numerical bench results, captures, lab-specific implementation changes, build products and detailed internal evidence remain local until applicable publication clearance is established. No IEEE conformance, deployment or scientific signoff is claimed.
 
@@ -14,6 +14,12 @@ This public documentation records the workflow and qualitative progress only. Ne
 - Completed local connector mapping, a two-level frequency-response pilot, a terminated-input offset/noise comparison, and a single-driven-input leakage pilot. Independently rechecked accepted captures; rejected runs remain separate. These are system-path engineering measurements, not calibrated converter specifications.
 - Preserved prior evidence separately from new runs. The normal release and public source snapshot have not been replaced by the experimental diagnostic implementation.
 
+- Reviewed a targeted baseline/candidate hardware comparison and rollback. The later measurements use the known-working baseline; a functional A/B result does not transfer calibration or qualify the candidate for production.
+- Expanded sequential single-input dynamic measurements across multiple frequencies at recorded source settings, compared record-to-record repeatability and retained previous accepted conditions separately.
+- Reviewed partial-range sine code-density screens, relative gain/offset, directed leakage, within-domain phase, and a controlled restart. These are bounded engineering observations only.
+- Investigated an upper-band monitor-amplitude discrepancy using a direct matched-load reference, termination substitution and finer frequency steps. The affected higher-level capture remains on hold when its verified voltage-reference screen fails. Scope-only observations are not new ADC captures.
+- Consolidated the local handoff with calculated indicators, plots, provenance and open qualification gates. Detailed bench results remain in the authorized review material.
+
 ## Characterization checklist (IEEE 1241-oriented)
 
 | Task | Status |
@@ -23,25 +29,25 @@ This public documentation records the workflow and qualitative progress only. Ne
 | Input-delay margin | Local common-setting sweep reviewed |
 | Connector-to-logical-channel mapping | Local mapping reviewed |
 | Terminated-input noise | Measured locally; interpretation and uncertainty remain |
-| SNR, SINAD, THD, SFDR, ENOB | Multi-frequency/level engineering pilot reviewed; calibrated qualification open |
+| SNR, SINAD, THD, SFDR, ENOB | Expanded sequential multi-frequency pilot reviewed at applied levels; near-full-scale qualification open |
 | Gain and offset | Relative response and digital offset reviewed; absolute calibration open |
-| DNL, INL, missing codes | Open |
-| Analog bandwidth | System-path frequency response reviewed; calibrated bandwidth open |
-| Clock/aperture jitter | Open |
-| Crosstalk | Single-input leakage pilot reviewed; uncertainty and calibrated isolation open |
-| Channel matching | Combined-path amplitude matching reviewed; path de-embedding open |
-| Generator purity | Open |
-| Separate-day repeatability | Open |
-| Final results and uncertainty report | Open |
+| DNL, INL, missing codes | Partial-range grouped code-density screen reviewed; per-code full-range qualification open |
+| Analog bandwidth | System-path response and finer scope-only upper-band sweep reviewed; disputed reference and calibrated bandwidth open |
+| Clock/aperture jitter | Noise-equivalent calculation only; independent jitter measurement open |
+| Crosstalk | Directed single-input leakage screens reviewed; uncertainty and calibrated isolation open |
+| Channel matching | Combined-path amplitude and within-domain phase reviewed; de-embedding and cross-domain timing open |
+| Generator purity | Limited source-path harmonic screen reviewed; independent source/instrument qualification open |
+| Separate-day repeatability | Bounded repeated measurements and controlled restart reviewed; qualified near-full-scale and long-term repeatability open |
+| Final results and uncertainty report | Local engineering handoff completed; scientific uncertainty budget and acceptance decision open |
 
-## Remaining measurement sequence
+## Remaining measurement sequence (conditional on acceptance scope)
 
 1. Record board revision, safe input range, source/load settings, physical connector, instrument calibration and capture identity. With the generator output disabled, change only the intended input connection.
 2. Reuse accepted connector mapping and capture evidence unless a configuration change requires revalidation.
 3. Qualify the source and input voltage before extending the existing dynamic pilot to calibrated levels; avoid calling a source-limited result ADC-only performance.
 4. Collect adequate code-density records for gain, offset, DNL and INL; report coverage and uncertainty. Never exceed the verified safe input rating.
 5. Sweep analog bandwidth using measured input amplitude. Measure crosstalk and within-domain matching; cross-domain absolute timing needs independent synchronization evidence.
-6. Repeat representative measurements on a separate day after a controlled restart. Record uncertainty, deviations and limitations.
+6. Reuse existing controlled-restart and independent-repeat evidence. If qualification requires additional evidence, agree on acceptance limits and collect only the missing conditions. Record uncertainty, deviations and limitations.
 
 ## Evidence and review gates
 
