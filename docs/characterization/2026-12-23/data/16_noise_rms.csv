@@ -1,0 +1,13 @@
+condition,input,rms_mean_codes,rms_max_codes,records,evidence
+normal 50,1,4.709191132961123,4.846483972592005,50,archive summary
+normal 50,2,4.75988478766868,4.909479912523791,50,archive summary
+normal 50,3,4.801907310119773,4.980215932375769,50,archive summary
+normal 50,4,4.640034821084956,4.783409671833337,50,archive summary
+single ILA 10,1,4.725616,4.826355,10,Step92B terminal output
+single ILA 10,2,4.754808,4.916861,10,Step92B terminal output
+single ILA 10,3,4.824585,5.013732,10,Step92B terminal output
+single ILA 10,4,4.660106,4.965537,10,Step92B terminal output
+rollback 10,1,4.704453,4.784173,10,Step92B terminal output
+rollback 10,2,4.789803,4.906055,10,Step92B terminal output
+rollback 10,3,4.817712,4.919961,10,Step92B terminal output
+rollback 10,4,4.650417,4.742213,10,Step92B terminal output

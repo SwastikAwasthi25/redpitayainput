@@ -1,0 +1,5 @@
+input,code_response_db,scope_plane_normalized_response_db,high_frequency_noise_equivalent_timing_ps,amplitude_match_within_half_db,note
+1,0.1756983181646266,8.577694290328289,14.730618785437958,True,"Fixture inclusive; noise-equivalent timing is conditional on jitter-only model, not aperture jitter."
+2,0.7594975197913785,9.278872165237003,13.763847757674478,False,"Fixture inclusive; noise-equivalent timing is conditional on jitter-only model, not aperture jitter."
+3,0.874675397175944,9.33516242968594,14.310059426983011,False,"Fixture inclusive; noise-equivalent timing is conditional on jitter-only model, not aperture jitter."
+4,0.5328417083253089,8.993328740835306,14.540642674506842,False,"Fixture inclusive; noise-equivalent timing is conditional on jitter-only model, not aperture jitter."

@@ -1,0 +1,7 @@
+record,harmonic,target_hz,peak_bin_hz,trace_peak_dbm,trace_relative_dbc,local_noise_median_dbm,peak_above_local_floor_db,disposition,note
+68E_wide,2,120000000.0,120000000.0,-59.27,-53.620000000000005,-61.025000000000006,1.7550000000000026,not_reliably_quantified,Peak-detector swept bucket; frequency grid is not precise tone frequency. No correction for analyzer distortion.
+68E_wide,3,180000000.0,180333333.0,-60.37,-54.72,-60.905,0.5350000000000037,not_reliably_quantified,Peak-detector swept bucket; frequency grid is not precise tone frequency. No correction for analyzer distortion.
+68E_repeat1,2,120000000.0,120000000.0,-62.65,-56.78,-81.86500000000001,19.21500000000001,resolved_for_screening,Peak-detector swept bucket; frequency grid is not precise tone frequency. No correction for analyzer distortion.
+68E_repeat1,3,180000000.0,179840000.0,-69.04,-63.17000000000001,-81.72999999999999,12.689999999999984,resolved_for_screening,Peak-detector swept bucket; frequency grid is not precise tone frequency. No correction for analyzer distortion.
+68E_repeat2,2,120000000.0,120000000.0,-62.73,-56.9,-81.63,18.9,resolved_for_screening,Peak-detector swept bucket; frequency grid is not precise tone frequency. No correction for analyzer distortion.
+68E_repeat2,3,180000000.0,180000000.0,-69.18,-63.35000000000001,-81.595,12.414999999999992,resolved_for_screening,Peak-detector swept bucket; frequency grid is not precise tone frequency. No correction for analyzer distortion.

@@ -1,0 +1,3 @@
+input,frequency_hz,source_dbm,peak_codes,tone_to_residual_db,source
+1,10000117.3,-40,46.1877330511,16.7782999746,"corrected swapped labels, terminal output"
+2,10000117.9,-40,47.220458513,16.8579717376,"corrected swapped labels, terminal output"

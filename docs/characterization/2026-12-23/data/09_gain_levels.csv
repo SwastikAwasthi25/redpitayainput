@@ -1,0 +1,4 @@
+vpp_mv_scope,min_mv_scope,max_mv_scope,source_set_dbm,frequency_hz,scope_ohm,reference,label,peak_codes_mean,offset_codes_mean,scope_plane_codes_per_mv
+101.5,-50.53,50.53,-16.0,1007080.0,50,tee scope plane; not calibrated ADC pin,low,337.8550829775029,46.71373591239279,6.657243014335032
+397.0,-198.0,199.0,-4.0,1007080.0,50,tee scope plane; not calibrated ADC pin,middle,1339.5731651857998,47.03345212857897,6.748479421590931
+1021.0,-512.0,510.0,4.0,1007080.0,50,tee scope plane; not calibrated ADC pin,highest_safe,3405.7220408262715,46.63893549681171,6.671345819444214
