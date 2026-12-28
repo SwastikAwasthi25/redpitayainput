@@ -1,0 +1,49 @@
+{
+  "status": "HOLD_PARTIAL",
+  "phase": "T1-A",
+  "records_per_ILA": 10,
+  "firmware": "corrected_202",
+  "operator_action": "KEEP_NORMAL",
+  "sample_rate_nominal_hz": 125000000.0,
+  "full_T1_complete": false,
+  "cross_pair_physical_alignment_proven": false,
+  "channels": {
+    "IN1": {
+      "records": 10,
+      "samples": 40960,
+      "mean_codes": 48.9255615234375,
+      "rms_mean_codes": 9.582887689011528,
+      "rms_max_codes": 10.170167767984521,
+      "mean_record_skew": 0.7922191130814522,
+      "mean_record_excess_kurtosis": 0.4588561632955761
+    },
+    "IN2": {
+      "records": 10,
+      "samples": 40960,
+      "mean_codes": 12.641943359375,
+      "rms_mean_codes": 13.54424316999384,
+      "rms_max_codes": 13.743080747719532,
+      "mean_record_skew": -0.5630155152765685,
+      "mean_record_excess_kurtosis": 0.6186937147890874
+    },
+    "IN3": {
+      "records": 10,
+      "samples": 40960,
+      "mean_codes": 41.2339111328125,
+      "rms_mean_codes": 10.51946505842184,
+      "rms_max_codes": 11.14737882713391,
+      "mean_record_skew": 0.12116896253140244,
+      "mean_record_excess_kurtosis": -0.20560629940702357
+    },
+    "IN4": {
+      "records": 10,
+      "samples": 40960,
+      "mean_codes": 42.717431640625,
+      "rms_mean_codes": 12.25190290658087,
+      "rms_max_codes": 13.173890734524475,
+      "mean_record_skew": 0.20315268109504095,
+      "mean_record_excess_kurtosis": -0.7371346666997463
+    }
+  },
+  "hold": "STOP_NOISE_SCREEN_ABOVE_7P5_RETAIN_RAW"
+}
