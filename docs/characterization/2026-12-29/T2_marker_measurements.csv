@@ -1,0 +1,23 @@
+fixture,splitter_count,generator_frequency_mhz,generator_set_dbm,analyzer_atten_db,fundamental_dbm,h2_dbm,h3_dbm,h4_dbm,h5_dbm,h2_dbc,note
+direct,0,5,8.5,40,6.81,-38.3,-61.73,ND,ND,-45.11,initial harmonic pilot
+direct,0,5,8.5,30,6.82,-38.02,-62.4,ND,ND,-44.84,initial harmonic pilot
+direct,0,1,8.5,40,6.6,ND,ND,ND,ND,ND,frequency sweep
+direct,0,1,8.5,30,6.68,ND,ND,ND,ND,ND,frequency sweep
+direct,0,5,8.5,40,6.66,-37.42,ND,ND,ND,-44.08,operator corrected source setting from -4 to +8.5
+direct,0,5,8.5,30,6.7,-38,ND,ND,ND,-44.70,operator corrected source setting from -4 to +8.5
+direct,0,10,8.5,40,6.8,-37.8,ND,ND,ND,-44.60,frequency sweep
+direct,0,10,8.5,30,6.42,-38.83,ND,ND,ND,-45.25,frequency sweep
+direct,0,30,8.5,40,6.67,-38.4,ND,ND,ND,-45.07,attenuation dependent
+direct,0,30,8.5,30,6.62,-40.04,ND,ND,ND,-46.66,attenuation dependent
+direct,0,50,8.5,40,6.56,-38.9,ND,ND,ND,-45.46,operator corrected source setting from +7 to +8.5
+direct,0,50,8.5,30,6.54,-40.9,ND,ND,ND,-47.44,operator corrected source setting from +7 to +8.5
+direct,0,5,-4,20,-5.46,ND,,,,ND,verified lower source setting
+direct,0,5,-4,30,-5.45,ND,,,,ND,verified lower source setting
+direct,0,30,8.5,45,6.99,-34.73,,,,-41.72,attenuation dependent
+direct,0,50,8.5,45,6.86,-35,,,,-41.86,attenuation dependent
+splitter,1,5,8.5,30,3.47,-42,,,,-45.47,one splitter
+splitter,1,30,8.5,30,3.29,-43.69,,,,-46.98,one splitter
+splitter,1,50,8.5,30,3.15,-45.37,,,,-48.52,one splitter
+splitter,2,5,8.5,30,-0.02,-45.05,,,,-45.03,two cascaded splitters
+splitter,2,30,8.5,30,-0.19,-47,,,,-46.81,two cascaded splitters
+splitter,2,50,8.5,30,-0.57,-47.5,,,,-46.93,two cascaded splitters
