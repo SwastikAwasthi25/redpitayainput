@@ -1,0 +1,5 @@
+filename,reported_frequency_MHz,generator_dBm_estimate,level_evidence,min_code,max_code,peak_codes,sha256
+IN4_plus2dBm_1797855866456.csv,5.007,+3,inferred; not independently confirmed,-2996,3063,3029.5,06b137a0e71dcfebf86c3f912da6e355ad180614134636bb142e6ba34d1e55fe
+IN4_plus2dBm_1797855931124.csv,5.007,+5,inferred; not independently confirmed,-3785,3843,3814.0,6ffbe658ba8eadcce61e77285b06dfdbf9adb675063f920afb1ab8f5f302761f
+IN4_plus2dBm_1797856151846.csv,5.007,+7,operator explicitly confirmed,-4781,4817,4799.0,720e7bcbc1518b34e3e1fb5d30496bb5e147bbdefdbaa3a64f74ca61e9e6ac0e
+IN4_plus2dBm_1797856269481.csv,5.007,+8,inferred; not independently confirmed,-5373,5409,5391.0,02bb089ec80e634e2f4bebfab298cc1d9e6f1151d564e31b8939e8b706a030b0
