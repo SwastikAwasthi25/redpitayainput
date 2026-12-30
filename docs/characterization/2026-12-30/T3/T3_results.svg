@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="830" viewBox="0 0 1080 830"><rect width="1080" height="830" fill="white"/><g font-family="Arial,sans-serif" fill="#182637"><text x="34" y="36" font-size="24" font-weight="bold">T3 • IN4 splitter and harmonic tests</text><text x="34" y="60" font-size="13">29–30 Dec 2026 | RF-on: n=10, mean ± sample SD | Engineering results</text>
+<text x="28" y="103" font-size="17" font-weight="bold">A. ADC fundamental amplitude</text>
+<path d="M76 366H520" stroke="#d9e3ed"/><text x="68" y="370" text-anchor="end" font-size="11">0</text>
+<path d="M76 320.72727272727275H520" stroke="#d9e3ed"/><text x="68" y="324.72727272727275" text-anchor="end" font-size="11">1000</text>
+<path d="M76 275.45454545454544H520" stroke="#d9e3ed"/><text x="68" y="279.45454545454544" text-anchor="end" font-size="11">2000</text>
+<path d="M76 230.1818181818182H520" stroke="#d9e3ed"/><text x="68" y="234.1818181818182" text-anchor="end" font-size="11">3000</text>
+<path d="M76 184.9090909090909H520" stroke="#d9e3ed"/><text x="68" y="188.9090909090909" text-anchor="end" font-size="11">4000</text>
+<path d="M76 139.63636363636365H520" stroke="#d9e3ed"/><text x="68" y="143.63636363636365" text-anchor="end" font-size="11">5000</text>
+<path d="M76 117V366H520" stroke="#64748b" fill="none"/><text x="25" y="117" font-size="11">codes</text>
+<text x="150" y="385" text-anchor="middle" font-size="12">0</text>
+<text x="298" y="385" text-anchor="middle" font-size="12">1</text>
+<text x="446" y="385" text-anchor="middle" font-size="12">2 splitters</text>
+<path d="M136.5 150.55592313087902V150.61370051442358M132.5 150.55592313087902h8M132.5 150.61370051442358h8" stroke="#136eaa" stroke-width="2"/><circle cx="136.5" cy="150.58481182265132" r="5" fill="#136eaa"/><text x="129.5" y="141.58481182265132" text-anchor="end" font-size="11" fill="#136eaa">4758</text>
+<path d="M284.5 219.03144976005956V219.07678427672653M280.5 219.03144976005956h8M280.5 219.07678427672653h8" stroke="#136eaa" stroke-width="2"/><circle cx="284.5" cy="219.05411701839304" r="5" fill="#136eaa"/><text x="277.5" y="210.05411701839304" text-anchor="end" font-size="11" fill="#136eaa">3246</text>
+<path d="M432.5 266.3074189632306V266.3287793266182M428.5 266.3074189632306h8M428.5 266.3287793266182h8" stroke="#136eaa" stroke-width="2"/><circle cx="432.5" cy="266.3180991449244" r="5" fill="#136eaa"/><text x="425.5" y="257.3180991449244" text-anchor="end" font-size="11" fill="#136eaa">2202</text>
+<circle cx="76" cy="404" r="4" fill="#136eaa"/><text x="86" y="408" font-size="11">5 MHz (+7 dBm)</text>
+<path d="M163.5 207.52959106198114V207.57319828960598M159.5 207.52959106198114h8M159.5 207.57319828960598h8" stroke="#c65b23" stroke-width="2"/><circle cx="163.5" cy="207.55139467579355" r="5" fill="#c65b23"/><text x="170.5" y="198.55139467579355" text-anchor="start" font-size="11" fill="#c65b23">3500</text>
+<path d="M311.5 259.3759822473885V259.41329369814986M307.5 259.3759822473885h8M307.5 259.41329369814986h8" stroke="#c65b23" stroke-width="2"/><circle cx="311.5" cy="259.39463797276915" r="5" fill="#c65b23"/><text x="318.5" y="250.39463797276915" text-anchor="start" font-size="11" fill="#c65b23">2355</text>
+<path d="M459.5 293.95984806371797V293.9863924450542M455.5 293.95984806371797h8M455.5 293.9863924450542h8" stroke="#c65b23" stroke-width="2"/><circle cx="459.5" cy="293.97312025438606" r="5" fill="#c65b23"/><text x="466.5" y="284.97312025438606" text-anchor="start" font-size="11" fill="#c65b23">1591</text>
+<circle cx="261" cy="404" r="4" fill="#c65b23"/><text x="271" y="408" font-size="11">30 MHz (+5 dBm)</text>
+<text x="558" y="103" font-size="17" font-weight="bold">B. Second harmonic</text>
+<path d="M606 338.3333333333333H1050" stroke="#d9e3ed"/><text x="598" y="342.3333333333333" text-anchor="end" font-size="11">-56</text>
+<path d="M606 283H1050" stroke="#d9e3ed"/><text x="598" y="287" text-anchor="end" font-size="11">-52</text>
+<path d="M606 227.66666666666666H1050" stroke="#d9e3ed"/><text x="598" y="231.66666666666666" text-anchor="end" font-size="11">-48</text>
+<path d="M606 172.33333333333334H1050" stroke="#d9e3ed"/><text x="598" y="176.33333333333334" text-anchor="end" font-size="11">-44</text>
+<path d="M606 117H1050" stroke="#d9e3ed"/><text x="598" y="121" text-anchor="end" font-size="11">-40</text>
+<path d="M606 117V366H1050" stroke="#64748b" fill="none"/><text x="555" y="117" font-size="11">dBc</text>
+<text x="680" y="385" text-anchor="middle" font-size="12">0</text>
+<text x="828" y="385" text-anchor="middle" font-size="12">1</text>
+<text x="976" y="385" text-anchor="middle" font-size="12">2 splitters</text>
+<path d="M666.5 172.29334770732348V173.30325781834793M662.5 172.29334770732348h8M662.5 173.30325781834793h8" stroke="#136eaa" stroke-width="2"/><circle cx="666.5" cy="172.7983027628357" r="5" fill="#136eaa"/><text x="659.5" y="163.7983027628357" text-anchor="end" font-size="11" fill="#136eaa">-44.03</text>
+<path d="M814.5 182.22888239409767V183.59706245886719M810.5 182.22888239409767h8M810.5 183.59706245886719h8" stroke="#136eaa" stroke-width="2"/><circle cx="814.5" cy="182.9129724264824" r="5" fill="#136eaa"/><text x="807.5" y="173.9129724264824" text-anchor="end" font-size="11" fill="#136eaa">-44.76</text>
+<path d="M962.5 188.34461956414847V190.14778808457194M958.5 188.34461956414847h8M958.5 190.14778808457194h8" stroke="#136eaa" stroke-width="2"/><circle cx="962.5" cy="189.2462038243602" r="5" fill="#136eaa"/><text x="955.5" y="180.2462038243602" text-anchor="end" font-size="11" fill="#136eaa">-45.22</text>
+<circle cx="606" cy="404" r="4" fill="#136eaa"/><text x="616" y="408" font-size="11">5 MHz (+7 dBm)</text>
+<path d="M693.5 302.184955636859V308.8360005909372M689.5 302.184955636859h8M689.5 308.8360005909372h8" stroke="#c65b23" stroke-width="2"/><circle cx="693.5" cy="305.5104781138981" r="5" fill="#c65b23"/><text x="700.5" y="296.5104781138981" text-anchor="start" font-size="11" fill="#c65b23">-53.63</text>
+<path d="M841.5 315.7764364200496V320.3011811440904M837.5 315.7764364200496h8M837.5 320.3011811440904h8" stroke="#c65b23" stroke-width="2"/><circle cx="841.5" cy="318.03880878207" r="5" fill="#c65b23"/><text x="848.5" y="309.03880878207" text-anchor="start" font-size="11" fill="#c65b23">-54.53</text>
+<path d="M989.5 317.42545039640555V325.5664842657315M985.5 317.42545039640555h8M985.5 325.5664842657315h8" stroke="#c65b23" stroke-width="2"/><circle cx="989.5" cy="321.4959673310685" r="5" fill="#c65b23"/><text x="996.5" y="312.4959673310685" text-anchor="start" font-size="11" fill="#c65b23">-54.78</text>
+<circle cx="791" cy="404" r="4" fill="#c65b23"/><text x="801" y="408" font-size="11">30 MHz (+5 dBm)</text>
+<text x="28" y="462" font-size="17" font-weight="bold">C. Matched-amplitude H2 (5 MHz)</text>
+<path d="M76 725H520" stroke="#d9e3ed"/><text x="68" y="729" text-anchor="end" font-size="11">-50</text>
+<path d="M76 662.75H520" stroke="#d9e3ed"/><text x="68" y="666.75" text-anchor="end" font-size="11">-48</text>
+<path d="M76 600.5H520" stroke="#d9e3ed"/><text x="68" y="604.5" text-anchor="end" font-size="11">-46</text>
+<path d="M76 538.25H520" stroke="#d9e3ed"/><text x="68" y="542.25" text-anchor="end" font-size="11">-44</text>
+<path d="M76 476H520" stroke="#d9e3ed"/><text x="68" y="480" text-anchor="end" font-size="11">-42</text>
+<path d="M76 476V725H520" stroke="#64748b" fill="none"/><text x="25" y="476" font-size="11">dBc</text>
+<text x="187" y="744" text-anchor="middle" font-size="12">Match 1</text>
+<text x="409" y="744" text-anchor="middle" font-size="12">Match 2</text>
+<path d="M173.5 560.5149853867198V563.5933905324512M169.5 560.5149853867198h8M169.5 563.5933905324512h8" stroke="#136eaa" stroke-width="2"/><circle cx="173.5" cy="562.0541879595855" r="5" fill="#136eaa"/><text x="166.5" y="553.0541879595855" text-anchor="end" font-size="11" fill="#136eaa">-44.76</text>
+<path d="M395.5 574.275394019334V578.3325231902869M391.5 574.275394019334h8M391.5 578.3325231902869h8" stroke="#136eaa" stroke-width="2"/><circle cx="395.5" cy="576.3039586048105" r="5" fill="#136eaa"/><text x="388.5" y="567.3039586048105" text-anchor="end" font-size="11" fill="#136eaa">-45.22</text>
+<circle cx="76" cy="763" r="4" fill="#136eaa"/><text x="86" y="767" font-size="11">With splitter</text>
+<path d="M200.5 611.6889416268845V618.9636868201615M196.5 611.6889416268845h8M196.5 618.9636868201615h8" stroke="#c65b23" stroke-width="2"/><circle cx="200.5" cy="615.326314223523" r="5" fill="#c65b23"/><text x="207.5" y="606.326314223523" text-anchor="start" font-size="11" fill="#c65b23">-46.48</text>
+<path d="M422.5 656.3545932383186V667.3311924528226M418.5 656.3545932383186h8M418.5 667.3311924528226h8" stroke="#c65b23" stroke-width="2"/><circle cx="422.5" cy="661.8428928455706" r="5" fill="#c65b23"/><text x="429.5" y="652.8428928455706" text-anchor="start" font-size="11" fill="#c65b23">-47.97</text>
+<circle cx="261" cy="763" r="4" fill="#c65b23"/><text x="271" y="767" font-size="11">Direct lower power</text>
+<text x="558" y="462" font-size="17" font-weight="bold">D. RF-off noise (means only)</text>
+<path d="M606 725H1050" stroke="#d9e3ed"/><text x="598" y="729" text-anchor="end" font-size="11">0</text>
+<path d="M606 683.5H1050" stroke="#d9e3ed"/><text x="598" y="687.5" text-anchor="end" font-size="11">2</text>
+<path d="M606 642H1050" stroke="#d9e3ed"/><text x="598" y="646" text-anchor="end" font-size="11">4</text>
+<path d="M606 600.5H1050" stroke="#d9e3ed"/><text x="598" y="604.5" text-anchor="end" font-size="11">6</text>
+<path d="M606 559H1050" stroke="#d9e3ed"/><text x="598" y="563" text-anchor="end" font-size="11">8</text>
+<path d="M606 517.5H1050" stroke="#d9e3ed"/><text x="598" y="521.5" text-anchor="end" font-size="11">10</text>
+<path d="M606 476H1050" stroke="#d9e3ed"/><text x="598" y="480" text-anchor="end" font-size="11">12</text>
+<path d="M606 476V725H1050" stroke="#64748b" fill="none"/><text x="555" y="476" font-size="11">codes</text>
+<text x="661.5" y="744" text-anchor="middle" font-size="12">IN1</text>
+<text x="772.5" y="744" text-anchor="middle" font-size="12">IN2</text>
+<text x="883.5" y="744" text-anchor="middle" font-size="12">IN3</text>
+<text x="994.5" y="744" text-anchor="middle" font-size="12">IN4</text>
+<path d="M648 522.0218646947551V522.0218646947551M644 522.0218646947551h8M644 522.0218646947551h8" stroke="#136eaa" stroke-width="2"/><circle cx="648" cy="522.0218646947551" r="5" fill="#136eaa"/><text x="641" y="513.0218646947551" text-anchor="end" font-size="11" fill="#136eaa">9.78</text>
+<path d="M759 592.0305637090414V592.0305637090414M755 592.0305637090414h8M755 592.0305637090414h8" stroke="#136eaa" stroke-width="2"/><circle cx="759" cy="592.0305637090414" r="5" fill="#136eaa"/><text x="752" y="583.0305637090414" text-anchor="end" font-size="11" fill="#136eaa">6.41</text>
+<path d="M870 599.1064065353313V599.1064065353313M866 599.1064065353313h8M866 599.1064065353313h8" stroke="#136eaa" stroke-width="2"/><circle cx="870" cy="599.1064065353313" r="5" fill="#136eaa"/><text x="863" y="590.1064065353313" text-anchor="end" font-size="11" fill="#136eaa">6.07</text>
+<path d="M981 595.9924182794416V595.9924182794416M977 595.9924182794416h8M977 595.9924182794416h8" stroke="#136eaa" stroke-width="2"/><circle cx="981" cy="595.9924182794416" r="5" fill="#136eaa"/><text x="974" y="586.9924182794416" text-anchor="end" font-size="11" fill="#136eaa">6.22</text>
+<circle cx="606" cy="763" r="4" fill="#136eaa"/><text x="616" y="767" font-size="11">Before</text>
+<path d="M675 622.8932241967976V622.8932241967976M671 622.8932241967976h8M671 622.8932241967976h8" stroke="#c65b23" stroke-width="2"/><circle cx="675" cy="622.8932241967976" r="5" fill="#c65b23"/><text x="682" y="613.8932241967976" text-anchor="start" font-size="11" fill="#c65b23">4.92</text>
+<path d="M786 621.5470524677698V621.5470524677698M782 621.5470524677698h8M782 621.5470524677698h8" stroke="#c65b23" stroke-width="2"/><circle cx="786" cy="621.5470524677698" r="5" fill="#c65b23"/><text x="793" y="612.5470524677698" text-anchor="start" font-size="11" fill="#c65b23">4.99</text>
+<path d="M897 620.5731564406253V620.5731564406253M893 620.5731564406253h8M893 620.5731564406253h8" stroke="#c65b23" stroke-width="2"/><circle cx="897" cy="620.5731564406253" r="5" fill="#c65b23"/><text x="904" y="611.5731564406253" text-anchor="start" font-size="11" fill="#c65b23">5.03</text>
+<path d="M1008 624.051451214223V624.051451214223M1004 624.051451214223h8M1004 624.051451214223h8" stroke="#c65b23" stroke-width="2"/><circle cx="1008" cy="624.051451214223" r="5" fill="#c65b23"/><text x="1015" y="615.051451214223" text-anchor="start" font-size="11" fill="#c65b23">4.86</text>
+<circle cx="791" cy="763" r="4" fill="#c65b23"/><text x="801" y="767" font-size="11">After</text>
+<text x="34" y="800" font-size="12" fill="#526477">Error bars: repeatability, not systematic uncertainty. Before/after sessions differ. No calibrated voltage or full-scale ENOB claim.</text></g></svg>
