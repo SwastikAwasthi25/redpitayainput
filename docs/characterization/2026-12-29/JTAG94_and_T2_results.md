@@ -2,6 +2,8 @@
 
 **Status:** engineering evidence; not calibrated ADC or production sign-off. This update records RF-off captures from 28 December and manually transcribed analyzer marker readings reported on 28–29 December 2026. No raw ILA captures, instrument trace files, unpublished test plan, or bitstreams are added here.
 
+**31 December follow-up:** the requested 40 B/C raw records are now [published with original capture manifests](../2026-12-28/JTAG94_trigger_diagnostics/) at commit `65d9649a624df477672c21cfbc86071b82a2abad`. The historical report below retains its original acquisition status; condition A's raw files are not asserted to be published. T3 has been completed as engineering evidence; see the [current handoff](../2026-12-31/HANDOFF_STATUS.md). The high-Q source-filter model is [here](../2026-12-31/BPF/README.md), not measured hardware.
+
 ## 1. JTAG trigger diagnostic (Step94A)
 
 Normal corrected_202 firmware, nominal 125 MS/s, 4096 samples per record, RF disconnected, all four inputs terminated. Ten records per ILA per condition (20 CSVs per condition; 60 total). Condition A was reused after its 20 source-file hashes and parser checks passed. Conditions B and C were acquired in the resumed run with the same reported hardware configuration. The earlier B setup error was a read-only trigger control; the resumed run verified the fixed control values and configured the counter comparator.
@@ -26,7 +28,7 @@ Normal corrected_202 firmware, nominal 125 MS/s, 4096 samples per record, RF dis
 - For each record, subtract its DC mean. The repeating template is the average of the ten centered traces. Held-out residuals use the mean of the other nine traces for each record, not that record itself. This is a diagnostic of repeatable pickup, not a correction to the original evidence.
 - At 250 kHz the expected half-clock interval is 2 us; at 125 kHz it is 4 us. A/C strongest derivative-correlation lags within restricted target neighborhoods were 1.904/3.928 (IN1), 2.000/4.056 (IN2), 2.000/4.000 (IN3), 2.000/4.000 us (IN4). Absolute correlations were weak (<=0.092). Because the lag search was constrained near the predicted spacing, the result is supportive, not independent confirmation that the step spacing doubled.
 - The data support acquisition-associated repeatable interference; the physical coupling mechanism remains unresolved. A fixed counter equality alone does not guarantee a JTAG-quiet acquisition window. Do not infer cross-pair simultaneous phase from the two separate ILAs.
-- Reported derived-only archive SHA-256: `250dc4779282a76c8207138a57f26883f754609403ff2da71018a13122ec83ab`. The archive and raw data remain local; the digest is a provenance pointer, not a new byte-level verification by this commit.
+- Reported derived-only archive SHA-256: `250dc4779282a76c8207138a57f26883f754609403ff2da71018a13122ec83ab`. At the time of this report the archive and raw data were local; the digest is a provenance pointer, not a new byte-level verification by this report. B/C raw records were subsequently published as noted above.
 
 ## 2. T2 generator and splitter harmonic marker measurements
 

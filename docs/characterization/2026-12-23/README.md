@@ -1,7 +1,7 @@
 # Four-input ADC characterization: graph atlas and acquisition index
 **23 December 2026 | STEMlab 125-14 4-IN | engineering evidence, not production signoff**
 
-This is the standalone ADC/ILA characterization, not the ADC-to-VDIF integration.
+This is the standalone ADC/ILA characterization, not the ADC-to-VDIF integration. **31 December follow-up:** see the [current engineering handoff and raw-data links](../2026-12-31/HANDOFF_STATUS.md) for subsequent evidence, T2/T3 results and filtered-source work still pending. Historical figures retain their original provenance and limits.
 Start with [the figure index](FIGURE_INDEX.csv), then [acquisition-to-figure map](ACQUISITION_MAP.csv).
 Every numbered graph has its corresponding numeric table(s) under `data/`. Graphs are individually downloadable under `graphs/`. The acquisition index identifies source archives, raw filenames or verified patterns, setup, instrument, image, conditions, and evidence boundary. Relative lab locations are for the authorized collaborator; no absolute personal paths, raw ILA streams, bitstreams, or hardware logs are required on the public repository.
 

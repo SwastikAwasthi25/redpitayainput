@@ -9,7 +9,7 @@ Standalone STEMlab 125-14 4-IN characterization (not CAL10/VDIF).
 ## Evidence and verification
 
 - Derived ZIP SHA-256: `4b677d9dfc510f4855c9d6173e83fc394b4f83b52c087596119b66980240886b` (matched operator console).
-- Archive summary.json and records.csv cross-checked: 122 unique accepted capture paths, corresponding SHA-256 values and peak/H2 or RF-off RMS figures agree. Raw ILA files remain on the lab laptop; raw sample hashes were checked during acquisition resume, not independently recomputed from the derived archive.
+- Archive summary.json and records.csv cross-checked: 122 unique accepted capture paths, corresponding SHA-256 values and peak/H2 or RF-off RMS figures agree. Raw sample hashes were checked during acquisition resume, not independently recomputed from the derived archive. **30 December publication update:** all 122 accepted raw waveform CSVs were subsequently hash-verified against the accepted-record table in the Git index and published in commit `65d9649a624df477672c21cfbc86071b82a2abad`. See [raw acquisition index](raw/RAW_INDEX.csv); the original lab copies also remain retained.
 - 80 accepted RF-on records (8 conditions × 10), 20 RF-off before, 2 after baseline restart, 20 RF-off after. Mislabeled duplicate and partial pilots excluded from accepted statistics, not deleted. Operator corrected swapped fixture labels; actual two-splitter condition recovered via hash verification; correct one-splitter condition subsequently acquired. Original capture path names retained for provenance; corrected condition column is authoritative.
 - Board power-cycled overnight and corrected_202 verified original volatile image restored. 5 MHz fixed-source measurements and subsequent matching controls span sessions. No flash or PS write reported.
 
@@ -50,6 +50,6 @@ Before and after: IN1–3 direct terminated, IN4 retains local tee and shunt, ge
 
 ## Conclusion and next steps
 
-T3 revised acquisition complete, engineering evidence only. No further T3 capture requested at this milestone. Hold T4/T5 pending generator low-pass filtering and approval. Calibrated full-scale ENOB, absolute input voltage, systematic uncertainty and four-channel physical timing alignment remain separate scientific requirements; neither this report nor the capture script is production/scientific sign-off.
+T3 revised acquisition complete, engineering evidence only. No further T3 capture requested at this milestone. Hold T4/T5 pending verified source filtering and approval. The revised high-Q band-pass candidate and model are [documented here](../../2026-12-31/BPF/README.md); hardware performance is not yet measured. The dedicated 2 MHz span / 1 kHz RBW near-signal RF-on/off analyzer trace is pending. See the [current handoff](../../2026-12-31/HANDOFF_STATUS.md). Calibrated full-scale ENOB, absolute input voltage, systematic uncertainty and four-channel physical timing alignment remain separate scientific requirements; neither this report nor the capture script is production/scientific sign-off.
 
 [Accepted record-wise metrics with source capture identifiers and hashes](T3_accepted_records.csv) (derived subset, not raw ILA samples).
